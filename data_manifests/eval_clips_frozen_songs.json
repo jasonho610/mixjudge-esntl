@@ -1,0 +1,12 @@
+{
+  "note": "The 23-song spine every published eval4 result was scored against before masking's stem-persistence work (2026-08-12). Captured from eval_clips/manifest.json before it was accidentally regenerated against drywet_pairs' full (38-song) pool. Use with prepare_eval_clips.py --restrict-songs to keep clip_spine_hash pinned at 251767e61739 while adding stems.",
+  "songs": [
+    "AlexanderRoss_GoodbyeBolero", "BarefootSisters_RedJetta", "CassandraJenkins_PerfectDay",
+    "ClaraBerryAndWooldog_WaltzForMyVictims", "DahkaBand_SoldierMan", "FruitCathedral_KeepMeRunnin",
+    "LittleTybee_TheAlchemist", "MatthewEntwistle_DontYouEver", "MusicDelta_80sRock",
+    "MusicDelta_Country1", "MusicDelta_Country2", "MusicDelta_Disco", "MusicDelta_Gospel",
+    "MusicDelta_Grunge", "MusicDelta_Hendrix", "MusicDelta_Punk", "MusicDelta_Reggae",
+    "MusicDelta_Rock", "MusicDelta_Rockabilly", "PeterMatthewBauer_YouAlwaysLookForSomeoneLost",
+    "PurlingHiss_Lolita", "TheScarletBrand_LesFleursDuMal", "TrevorAndTheSoundwaves_AloneAndSad"
+  ]
+}
