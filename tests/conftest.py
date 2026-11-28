@@ -55,9 +55,57 @@ def dsp_versions_match(name: str) -> tuple[bool, str]:
     return True, "numpy/scipy/pedalboard match the freeze"
 
 
+#: Environment variables pointing at the released weights. The model tests
+#: skip without them, because the weights are a 2.5 GB download and the rest of
+#: the suite is deliberately built to need nothing of the kind.
+CLAP_CKPT_ENV = "MIXJUDGE_CLAP_CKPT"
+MODEL_CKPT_ENV = "MIXJUDGE_MODEL_CKPT"
+
+
+def checkpoint_paths() -> tuple[Path, Path] | None:
+    """`(clap_backbone, mixjudge_checkpoint)` if both are available."""
+    import os
+    clap = os.environ.get(CLAP_CKPT_ENV)
+    model = os.environ.get(MODEL_CKPT_ENV)
+    if not clap or not model:
+        return None
+    clap, model = Path(clap), Path(model)
+    if not clap.is_file() or not model.is_file():
+        return None
+    return clap, model
+
+
 @pytest.fixture(scope="session")
 def signals():
     return _signals
+
+
+@pytest.fixture(scope="session")
+def checkpoints():
+    paths = checkpoint_paths()
+    if paths is None:
+        pytest.skip(
+            f"set {CLAP_CKPT_ENV} and {MODEL_CKPT_ENV} to the released "
+            f"checkpoints to run the model tests; see README")
+    return paths
+
+
+@pytest.fixture(scope="session")
+def mixjudge_model(checkpoints):
+    """The trained model, loaded once for the whole session."""
+    from mixjudge.model.mixjudge import MixJudge
+    clap, model = checkpoints
+    return MixJudge.from_checkpoint(model, clap, device="cpu")
+
+
+@pytest.fixture(scope="session")
+def golden_model() -> dict:
+    return load_golden("model")
+
+
+@pytest.fixture(scope="session")
+def golden_selection() -> dict:
+    return load_golden("selection")
 
 
 @pytest.fixture(scope="session")

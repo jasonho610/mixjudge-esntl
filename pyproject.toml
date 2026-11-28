@@ -49,7 +49,16 @@ dependencies = [
 [project.optional-dependencies]
 # CLAP audio and text encoders. Needed only to load a checkpoint and score
 # audio; the curriculum, losses, and evidence arithmetic do not import it.
-model = ["laion-clap>=1.1.4"]
+#
+# torchvision and torchaudio are listed because laion-clap needs them and does
+# not declare them: it imports torchvision.ops at module load, and the 44.1 to
+# 48 kHz resampling at the model boundary goes through torchaudio specifically
+# — a SciPy resampler would feed the encoder different audio.
+model = [
+  "laion-clap>=1.1.4",
+  "torchvision>=0.15",
+  "torchaudio>=2.0",
+]
 # The machine-learned dereverb behind `too_dry_dereverb`'s end-to-end path.
 # Not needed to use or test that recipe, which accepts a dry signal directly.
 dereverb = ["audio-separator>=0.44"]

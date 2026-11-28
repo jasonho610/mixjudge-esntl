@@ -705,6 +705,196 @@ def freeze_inference(src: Path) -> dict:
     }
 
 
+# ── group 7: trained-model scores (needs the released checkpoints) ──────────
+
+#: The fixture states the model golden scores: the clean pair, plus one
+#: accepted degraded state per recipe family that the synthetic fixtures reach.
+MODEL_STATES = [
+    ("clean", None, None, None),
+    ("muddy", "muddy_tone", "severe", None),
+    ("thin", "thin_presence_tilt", "severe", None),
+    ("harsh", "harsh_sibilance", "severe", None),
+    ("dull", "dull_air", "severe", None),
+    ("too_wet", "too_wet_quantity", "severe", None),
+    ("too_loud", "too_loud_level", "medium", None),
+    ("too_quiet", "too_quiet_level", "severe", None),
+    ("over_compressed", "over_compressed", "severe", "vocal_dynamic"),
+    ("under_compressed", "under_compressed_fader", "severe", None),
+]
+
+
+def _tidy_arg(value):
+    """Strip an absolute path down to its last two components."""
+    if isinstance(value, Path):
+        value = str(value)
+    if isinstance(value, str) and value.startswith("/"):
+        parts = [p for p in value.split("/") if p]
+        return ".../" + "/".join(parts[-2:]) if parts else value
+    return value
+
+
+def freeze_model(src: Path) -> dict:
+    """Score fixture states with the released checkpoint, through the source.
+
+    Needs MIXJUDGE_CLAP_CKPT and MIXJUDGE_MODEL_CKPT. Unlike every other
+    group, this one cannot be regenerated without the weights — which is why
+    the other groups were deliberately built to avoid needing them.
+    """
+    import torch
+    clap_ckpt = os.environ.get("MIXJUDGE_CLAP_CKPT")
+    model_ckpt = os.environ.get("MIXJUDGE_MODEL_CKPT")
+    if not clap_ckpt or not model_ckpt:
+        raise SystemExit(
+            "the model group needs MIXJUDGE_CLAP_CKPT (the CLAP backbone) and "
+            "MIXJUDGE_MODEL_CKPT (a MixJudge checkpoint)")
+
+    sys.path.insert(0, str(src / "scripts"))
+    import eval4_common as e4
+    from eval_mixjudge import load_fusion_ckpt
+    from mixstate.dsp import apply_recipe
+
+    arm = load_fusion_ckpt(clap_ckpt, model_ckpt, "cpu")
+    backbone = e4.panel_backbone(arm)
+    panel, clean_anchor = e4.embed_panel(backbone)
+
+    checkpoint = torch.load(model_ckpt, map_location="cpu", weights_only=False)
+    cargs = checkpoint.get("args") or {}
+    sr = signals.SR
+
+    def _hash(t):
+        return hashlib.sha256(np.ascontiguousarray(
+            t.detach().cpu().numpy(), dtype=np.float32).tobytes()).hexdigest()
+
+    states = []
+    for issue, recipe, severity, vocal_name in MODEL_STATES:
+        vocal = signals.signal(vocal_name or "vocal_full")
+        backing = signals.signal("backing_full")
+        if recipe is not None:
+            vocal, backing, ok, reason = apply_recipe(
+                issue, recipe, vocal, backing, sr, severity, seed=0)
+            if not ok:
+                raise SystemExit(
+                    f"{recipe}/{severity} was rejected on the fixture "
+                    f"({reason}); the model golden needs accepted states")
+        z = e4.judge_embed(arm, np.asarray(vocal), np.asarray(backing))
+        per_issue = e4.per_anchor_scores(z, panel)
+        clean_similarity = float(clean_anchor @ z)
+        states.append({
+            "issue": issue, "recipe": recipe, "severity": severity,
+            "vocal": vocal_name or "vocal_full", "backing": "backing_full",
+            "state_embedding_sha256": _hash(z),
+            "state_embedding_head": rounded(z[:8].tolist()),
+            "state_embedding_norm": round(float(z.norm()), 10),
+            "per_issue_similarity": rounded(per_issue),
+            "clean_similarity": round(clean_similarity, 10),
+            "all_criteria": rounded(e4.all_criteria(per_issue,
+                                                    clean_similarity)),
+        })
+
+    return {
+        "checkpoint_sha256": file_sha256(Path(model_ckpt)),
+        "clap_backbone_sha256": file_sha256(Path(clap_ckpt)),
+        # The checkpoint records the GPU server's own absolute paths. The
+        # identifying part is the tail — which corpus, which run directory —
+        # and the filesystem root is both private and useless to a reader, so
+        # only the tail is kept.
+        "checkpoint_args": {k: _tidy_arg(v) for k, v in sorted(cargs.items())},
+        "checkpoint_extra_params": checkpoint.get("extra_params"),
+        "state_dict_keys": sorted(checkpoint["model_state"]),
+        "n_state_dict_tensors": len(checkpoint["model_state"]),
+        "state_dict_shapes": {k: list(v.shape) for k, v in
+                              sorted(checkpoint["model_state"].items())},
+        "anchor_names": list(e4.ANCHOR_NAMES),
+        "anchor_panel_sha256": _hash(panel),
+        "clean_anchor_sha256": _hash(clean_anchor),
+        "clean_sentence": e4.CLEAN_SENTENCE,
+        "embed_dim": int(panel.shape[1]),
+        "states": states,
+    }
+
+
+# ── group 8: end-to-end menu selection (needs the released checkpoints) ─────
+
+def freeze_selection(src: Path) -> dict:
+    """Score the full 31-candidate menu with the released checkpoint.
+
+    The strongest available check on Phase 7: it records which candidate the
+    research implementation picks under each policy, the whole menu's
+    aggregates, and the grading against a stand-in professional version.
+    """
+    clap_ckpt = os.environ.get("MIXJUDGE_CLAP_CKPT")
+    model_ckpt = os.environ.get("MIXJUDGE_MODEL_CKPT")
+    if not clap_ckpt or not model_ckpt:
+        raise SystemExit(
+            "the selection group needs MIXJUDGE_CLAP_CKPT and "
+            "MIXJUDGE_MODEL_CKPT")
+
+    sys.path.insert(0, str(src / "scripts"))
+    import eval4_common as e4
+    from eval_mixjudge import load_fusion_ckpt
+    from eval4d_selection import CRITERIA, build_grid
+
+    arm = load_fusion_ckpt(clap_ckpt, model_ckpt, "cpu")
+    scorer = e4.make_scorer("clap", arm=arm)
+
+    vocal = signals.signal("vocal_full")
+    backing = signals.signal("backing_full")
+    professional = signals.signal("vocal_reverberant")
+    sr = signals.SR
+
+    bell_hz = e4.bell_hz_for(vocal)
+    candidates = build_grid(vocal, bell_hz)
+    names = sorted(candidates)
+
+    per_issue, clean_similarity, criteria = {}, {}, {}
+    for name in names:
+        issue_scores, clean = scorer.score(candidates[name], backing)
+        per_issue[name] = issue_scores
+        clean_similarity[name] = float(clean)
+        criteria[name] = e4.all_criteria(issue_scores, float(clean))
+
+    distances = {n: float(e4.D_wet(candidates[n], professional))
+                 for n in names}
+    oracle = min(distances, key=lambda n: (distances[n], n))
+    d_no_edit = distances["no_edit"]
+    denominator = d_no_edit - distances[oracle]
+
+    picks = {}
+    for criterion in CRITERIA:
+        pick = min(names, key=lambda n: (criteria[n][criterion], n))
+        d_pick = distances[pick]
+        picks[criterion] = {
+            "pick": pick,
+            "distance_of_pick": round(d_pick, 10),
+            "closer": bool(d_pick < d_no_edit - 1e-9),
+            "recovery": (round((d_no_edit - d_pick) / denominator, 10)
+                         if abs(denominator) > 1e-9 else None),
+            "oracle_rank": sorted(
+                names, key=lambda n: (criteria[n][criterion], n)
+            ).index(oracle) + 1,
+        }
+
+    return {
+        "vocal": "vocal_full", "backing": "backing_full",
+        "professional": "vocal_reverberant",
+        "note": "the professional version is a synthetic stand-in; this pins "
+                "the selection PATH, not any quality claim",
+        "checkpoint_sha256": file_sha256(Path(model_ckpt)),
+        "clap_backbone_sha256": file_sha256(Path(clap_ckpt)),
+        "bell_hz": round(float(bell_hz), 10),
+        "n_candidates": len(names),
+        "candidate_names": names,
+        "per_issue_similarity": rounded(per_issue),
+        "clean_similarity": rounded(clean_similarity),
+        "aggregates": rounded(criteria),
+        "distances": rounded(distances),
+        "oracle": oracle,
+        "distance_of_no_edit": round(d_no_edit, 10),
+        "recovery_denominator": round(denominator, 10),
+        "picks": picks,
+    }
+
+
 # ── driver ──────────────────────────────────────────────────────────────────
 
 GROUPS = {
@@ -714,6 +904,8 @@ GROUPS = {
     "losses": freeze_losses,
     "fusion": freeze_fusion,
     "inference": freeze_inference,
+    "model": freeze_model,
+    "selection": freeze_selection,
 }
 
 # Source files the goldens are read out of, hashed into the manifest so a
@@ -757,7 +949,10 @@ def main() -> int:
     src = source_root()
     sys.path.insert(0, str(src))
 
-    wanted = sorted(GROUPS) if args.groups == "all" else args.groups.split(",")
+    # "all" excludes the model group, which needs the released weights; ask
+    # for it by name once MIXJUDGE_CLAP_CKPT and MIXJUDGE_MODEL_CKPT are set.
+    wanted = ([g for g in sorted(GROUPS) if g not in ("model", "selection")]
+              if args.groups == "all" else args.groups.split(","))
     for name in wanted:
         if name not in GROUPS:
             raise SystemExit(f"unknown group {name!r}; known: {sorted(GROUPS)}")

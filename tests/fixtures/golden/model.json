@@ -1,0 +1,852 @@
+{
+ "golden": {
+  "anchor_names": [
+   "too_loud",
+   "too_quiet",
+   "muddy",
+   "thin",
+   "harsh",
+   "dull",
+   "too_wet",
+   "too_dry",
+   "over_compressed",
+   "under_compressed",
+   "masking"
+  ],
+  "anchor_panel_sha256": "92957ea7e1655913ebb74fab83f34a54d6dd5fb4cc218b108b9b17996ba85fb8",
+  "checkpoint_args": {
+   "audio_lr": 3e-05,
+   "blend_w": 0.5,
+   "cache_dir": ".../v3_train_new/emb_cache",
+   "ckpt": ".../checkpoints/music_audioset_epoch_15_esc_90.14.pt",
+   "device": "cuda",
+   "dim_balance": true,
+   "encoder_dim": null,
+   "epochs": 60,
+   "external_encoder": "",
+   "fusion_hidden": 2048,
+   "fusion_variant": "full",
+   "groups_per_batch": 12,
+   "lam_comp": 0.1,
+   "lam_ord": 0.3,
+   "lam_rnc": 0.0,
+   "lam_sel": 0.1,
+   "lora_alpha": 16,
+   "lora_dropout": 0.0,
+   "lora_r": 0,
+   "loss": "siglip",
+   "lr": 0.0003,
+   "mix_anchor_prob": 0.0,
+   "mix_anchor_start_epoch": 1,
+   "out": ".../v3_runs_recap/b2_joint_stage3_text2",
+   "records": ".../v3_train_new/records.jsonl",
+   "seed": 42,
+   "text_lr": 3e-05,
+   "unfreeze_audio_layers": 1,
+   "unfreeze_text_layers": 2,
+   "warm_start": ""
+  },
+  "checkpoint_extra_params": null,
+  "checkpoint_sha256": "e644dd4d6ce71d56e0dcf4649de14991a5567d0603c4777fe47b6f66af20f68f",
+  "clap_backbone_sha256": "fae3e9c087f2909c28a09dc31c8dfcdacbc42ba44c70e972b58c1bd1caf6dedd",
+  "clean_anchor_sha256": "e65275728060a77b6d8b27acc7f513697099ce42f76fe42d7d0c867b2d8412fc",
+  "clean_sentence": "The lead vocal sits cleanly and the mix is balanced.",
+  "embed_dim": 512,
+  "n_state_dict_tensors": 80,
+  "state_dict_keys": [
+   "backbone.clap.model.audio_branch.layers.3.blocks.0.attn.proj.bias",
+   "backbone.clap.model.audio_branch.layers.3.blocks.0.attn.proj.weight",
+   "backbone.clap.model.audio_branch.layers.3.blocks.0.attn.qkv.bias",
+   "backbone.clap.model.audio_branch.layers.3.blocks.0.attn.qkv.weight",
+   "backbone.clap.model.audio_branch.layers.3.blocks.0.attn.relative_position_bias_table",
+   "backbone.clap.model.audio_branch.layers.3.blocks.0.mlp.fc1.bias",
+   "backbone.clap.model.audio_branch.layers.3.blocks.0.mlp.fc1.weight",
+   "backbone.clap.model.audio_branch.layers.3.blocks.0.mlp.fc2.bias",
+   "backbone.clap.model.audio_branch.layers.3.blocks.0.mlp.fc2.weight",
+   "backbone.clap.model.audio_branch.layers.3.blocks.0.norm1.bias",
+   "backbone.clap.model.audio_branch.layers.3.blocks.0.norm1.weight",
+   "backbone.clap.model.audio_branch.layers.3.blocks.0.norm2.bias",
+   "backbone.clap.model.audio_branch.layers.3.blocks.0.norm2.weight",
+   "backbone.clap.model.audio_branch.layers.3.blocks.1.attn.proj.bias",
+   "backbone.clap.model.audio_branch.layers.3.blocks.1.attn.proj.weight",
+   "backbone.clap.model.audio_branch.layers.3.blocks.1.attn.qkv.bias",
+   "backbone.clap.model.audio_branch.layers.3.blocks.1.attn.qkv.weight",
+   "backbone.clap.model.audio_branch.layers.3.blocks.1.attn.relative_position_bias_table",
+   "backbone.clap.model.audio_branch.layers.3.blocks.1.mlp.fc1.bias",
+   "backbone.clap.model.audio_branch.layers.3.blocks.1.mlp.fc1.weight",
+   "backbone.clap.model.audio_branch.layers.3.blocks.1.mlp.fc2.bias",
+   "backbone.clap.model.audio_branch.layers.3.blocks.1.mlp.fc2.weight",
+   "backbone.clap.model.audio_branch.layers.3.blocks.1.norm1.bias",
+   "backbone.clap.model.audio_branch.layers.3.blocks.1.norm1.weight",
+   "backbone.clap.model.audio_branch.layers.3.blocks.1.norm2.bias",
+   "backbone.clap.model.audio_branch.layers.3.blocks.1.norm2.weight",
+   "backbone.clap.model.audio_projection.0.bias",
+   "backbone.clap.model.audio_projection.0.weight",
+   "backbone.clap.model.audio_projection.2.bias",
+   "backbone.clap.model.audio_projection.2.weight",
+   "backbone.clap.model.text_branch.encoder.layer.10.attention.output.LayerNorm.bias",
+   "backbone.clap.model.text_branch.encoder.layer.10.attention.output.LayerNorm.weight",
+   "backbone.clap.model.text_branch.encoder.layer.10.attention.output.dense.bias",
+   "backbone.clap.model.text_branch.encoder.layer.10.attention.output.dense.weight",
+   "backbone.clap.model.text_branch.encoder.layer.10.attention.self.key.bias",
+   "backbone.clap.model.text_branch.encoder.layer.10.attention.self.key.weight",
+   "backbone.clap.model.text_branch.encoder.layer.10.attention.self.query.bias",
+   "backbone.clap.model.text_branch.encoder.layer.10.attention.self.query.weight",
+   "backbone.clap.model.text_branch.encoder.layer.10.attention.self.value.bias",
+   "backbone.clap.model.text_branch.encoder.layer.10.attention.self.value.weight",
+   "backbone.clap.model.text_branch.encoder.layer.10.intermediate.dense.bias",
+   "backbone.clap.model.text_branch.encoder.layer.10.intermediate.dense.weight",
+   "backbone.clap.model.text_branch.encoder.layer.10.output.LayerNorm.bias",
+   "backbone.clap.model.text_branch.encoder.layer.10.output.LayerNorm.weight",
+   "backbone.clap.model.text_branch.encoder.layer.10.output.dense.bias",
+   "backbone.clap.model.text_branch.encoder.layer.10.output.dense.weight",
+   "backbone.clap.model.text_branch.encoder.layer.11.attention.output.LayerNorm.bias",
+   "backbone.clap.model.text_branch.encoder.layer.11.attention.output.LayerNorm.weight",
+   "backbone.clap.model.text_branch.encoder.layer.11.attention.output.dense.bias",
+   "backbone.clap.model.text_branch.encoder.layer.11.attention.output.dense.weight",
+   "backbone.clap.model.text_branch.encoder.layer.11.attention.self.key.bias",
+   "backbone.clap.model.text_branch.encoder.layer.11.attention.self.key.weight",
+   "backbone.clap.model.text_branch.encoder.layer.11.attention.self.query.bias",
+   "backbone.clap.model.text_branch.encoder.layer.11.attention.self.query.weight",
+   "backbone.clap.model.text_branch.encoder.layer.11.attention.self.value.bias",
+   "backbone.clap.model.text_branch.encoder.layer.11.attention.self.value.weight",
+   "backbone.clap.model.text_branch.encoder.layer.11.intermediate.dense.bias",
+   "backbone.clap.model.text_branch.encoder.layer.11.intermediate.dense.weight",
+   "backbone.clap.model.text_branch.encoder.layer.11.output.LayerNorm.bias",
+   "backbone.clap.model.text_branch.encoder.layer.11.output.LayerNorm.weight",
+   "backbone.clap.model.text_branch.encoder.layer.11.output.dense.bias",
+   "backbone.clap.model.text_branch.encoder.layer.11.output.dense.weight",
+   "backbone.clap.model.text_projection.0.bias",
+   "backbone.clap.model.text_projection.0.weight",
+   "backbone.clap.model.text_projection.2.bias",
+   "backbone.clap.model.text_projection.2.weight",
+   "dim_head.bias",
+   "dim_head.weight",
+   "fusion.net.0.bias",
+   "fusion.net.0.weight",
+   "fusion.net.3.bias",
+   "fusion.net.3.weight",
+   "fusion.net.6.bias",
+   "fusion.net.6.weight",
+   "log_temp",
+   "role_blend",
+   "role_stem",
+   "role_sub",
+   "severity_head.bias",
+   "severity_head.weight"
+  ],
+  "state_dict_shapes": {
+   "backbone.clap.model.audio_branch.layers.3.blocks.0.attn.proj.bias": [
+    1024
+   ],
+   "backbone.clap.model.audio_branch.layers.3.blocks.0.attn.proj.weight": [
+    1024,
+    1024
+   ],
+   "backbone.clap.model.audio_branch.layers.3.blocks.0.attn.qkv.bias": [
+    3072
+   ],
+   "backbone.clap.model.audio_branch.layers.3.blocks.0.attn.qkv.weight": [
+    3072,
+    1024
+   ],
+   "backbone.clap.model.audio_branch.layers.3.blocks.0.attn.relative_position_bias_table": [
+    225,
+    32
+   ],
+   "backbone.clap.model.audio_branch.layers.3.blocks.0.mlp.fc1.bias": [
+    4096
+   ],
+   "backbone.clap.model.audio_branch.layers.3.blocks.0.mlp.fc1.weight": [
+    4096,
+    1024
+   ],
+   "backbone.clap.model.audio_branch.layers.3.blocks.0.mlp.fc2.bias": [
+    1024
+   ],
+   "backbone.clap.model.audio_branch.layers.3.blocks.0.mlp.fc2.weight": [
+    1024,
+    4096
+   ],
+   "backbone.clap.model.audio_branch.layers.3.blocks.0.norm1.bias": [
+    1024
+   ],
+   "backbone.clap.model.audio_branch.layers.3.blocks.0.norm1.weight": [
+    1024
+   ],
+   "backbone.clap.model.audio_branch.layers.3.blocks.0.norm2.bias": [
+    1024
+   ],
+   "backbone.clap.model.audio_branch.layers.3.blocks.0.norm2.weight": [
+    1024
+   ],
+   "backbone.clap.model.audio_branch.layers.3.blocks.1.attn.proj.bias": [
+    1024
+   ],
+   "backbone.clap.model.audio_branch.layers.3.blocks.1.attn.proj.weight": [
+    1024,
+    1024
+   ],
+   "backbone.clap.model.audio_branch.layers.3.blocks.1.attn.qkv.bias": [
+    3072
+   ],
+   "backbone.clap.model.audio_branch.layers.3.blocks.1.attn.qkv.weight": [
+    3072,
+    1024
+   ],
+   "backbone.clap.model.audio_branch.layers.3.blocks.1.attn.relative_position_bias_table": [
+    225,
+    32
+   ],
+   "backbone.clap.model.audio_branch.layers.3.blocks.1.mlp.fc1.bias": [
+    4096
+   ],
+   "backbone.clap.model.audio_branch.layers.3.blocks.1.mlp.fc1.weight": [
+    4096,
+    1024
+   ],
+   "backbone.clap.model.audio_branch.layers.3.blocks.1.mlp.fc2.bias": [
+    1024
+   ],
+   "backbone.clap.model.audio_branch.layers.3.blocks.1.mlp.fc2.weight": [
+    1024,
+    4096
+   ],
+   "backbone.clap.model.audio_branch.layers.3.blocks.1.norm1.bias": [
+    1024
+   ],
+   "backbone.clap.model.audio_branch.layers.3.blocks.1.norm1.weight": [
+    1024
+   ],
+   "backbone.clap.model.audio_branch.layers.3.blocks.1.norm2.bias": [
+    1024
+   ],
+   "backbone.clap.model.audio_branch.layers.3.blocks.1.norm2.weight": [
+    1024
+   ],
+   "backbone.clap.model.audio_projection.0.bias": [
+    512
+   ],
+   "backbone.clap.model.audio_projection.0.weight": [
+    512,
+    1024
+   ],
+   "backbone.clap.model.audio_projection.2.bias": [
+    512
+   ],
+   "backbone.clap.model.audio_projection.2.weight": [
+    512,
+    512
+   ],
+   "backbone.clap.model.text_branch.encoder.layer.10.attention.output.LayerNorm.bias": [
+    768
+   ],
+   "backbone.clap.model.text_branch.encoder.layer.10.attention.output.LayerNorm.weight": [
+    768
+   ],
+   "backbone.clap.model.text_branch.encoder.layer.10.attention.output.dense.bias": [
+    768
+   ],
+   "backbone.clap.model.text_branch.encoder.layer.10.attention.output.dense.weight": [
+    768,
+    768
+   ],
+   "backbone.clap.model.text_branch.encoder.layer.10.attention.self.key.bias": [
+    768
+   ],
+   "backbone.clap.model.text_branch.encoder.layer.10.attention.self.key.weight": [
+    768,
+    768
+   ],
+   "backbone.clap.model.text_branch.encoder.layer.10.attention.self.query.bias": [
+    768
+   ],
+   "backbone.clap.model.text_branch.encoder.layer.10.attention.self.query.weight": [
+    768,
+    768
+   ],
+   "backbone.clap.model.text_branch.encoder.layer.10.attention.self.value.bias": [
+    768
+   ],
+   "backbone.clap.model.text_branch.encoder.layer.10.attention.self.value.weight": [
+    768,
+    768
+   ],
+   "backbone.clap.model.text_branch.encoder.layer.10.intermediate.dense.bias": [
+    3072
+   ],
+   "backbone.clap.model.text_branch.encoder.layer.10.intermediate.dense.weight": [
+    3072,
+    768
+   ],
+   "backbone.clap.model.text_branch.encoder.layer.10.output.LayerNorm.bias": [
+    768
+   ],
+   "backbone.clap.model.text_branch.encoder.layer.10.output.LayerNorm.weight": [
+    768
+   ],
+   "backbone.clap.model.text_branch.encoder.layer.10.output.dense.bias": [
+    768
+   ],
+   "backbone.clap.model.text_branch.encoder.layer.10.output.dense.weight": [
+    768,
+    3072
+   ],
+   "backbone.clap.model.text_branch.encoder.layer.11.attention.output.LayerNorm.bias": [
+    768
+   ],
+   "backbone.clap.model.text_branch.encoder.layer.11.attention.output.LayerNorm.weight": [
+    768
+   ],
+   "backbone.clap.model.text_branch.encoder.layer.11.attention.output.dense.bias": [
+    768
+   ],
+   "backbone.clap.model.text_branch.encoder.layer.11.attention.output.dense.weight": [
+    768,
+    768
+   ],
+   "backbone.clap.model.text_branch.encoder.layer.11.attention.self.key.bias": [
+    768
+   ],
+   "backbone.clap.model.text_branch.encoder.layer.11.attention.self.key.weight": [
+    768,
+    768
+   ],
+   "backbone.clap.model.text_branch.encoder.layer.11.attention.self.query.bias": [
+    768
+   ],
+   "backbone.clap.model.text_branch.encoder.layer.11.attention.self.query.weight": [
+    768,
+    768
+   ],
+   "backbone.clap.model.text_branch.encoder.layer.11.attention.self.value.bias": [
+    768
+   ],
+   "backbone.clap.model.text_branch.encoder.layer.11.attention.self.value.weight": [
+    768,
+    768
+   ],
+   "backbone.clap.model.text_branch.encoder.layer.11.intermediate.dense.bias": [
+    3072
+   ],
+   "backbone.clap.model.text_branch.encoder.layer.11.intermediate.dense.weight": [
+    3072,
+    768
+   ],
+   "backbone.clap.model.text_branch.encoder.layer.11.output.LayerNorm.bias": [
+    768
+   ],
+   "backbone.clap.model.text_branch.encoder.layer.11.output.LayerNorm.weight": [
+    768
+   ],
+   "backbone.clap.model.text_branch.encoder.layer.11.output.dense.bias": [
+    768
+   ],
+   "backbone.clap.model.text_branch.encoder.layer.11.output.dense.weight": [
+    768,
+    3072
+   ],
+   "backbone.clap.model.text_projection.0.bias": [
+    512
+   ],
+   "backbone.clap.model.text_projection.0.weight": [
+    512,
+    768
+   ],
+   "backbone.clap.model.text_projection.2.bias": [
+    512
+   ],
+   "backbone.clap.model.text_projection.2.weight": [
+    512,
+    512
+   ],
+   "dim_head.bias": [
+    12
+   ],
+   "dim_head.weight": [
+    12,
+    512
+   ],
+   "fusion.net.0.bias": [
+    2048
+   ],
+   "fusion.net.0.weight": [
+    2048,
+    2560
+   ],
+   "fusion.net.3.bias": [
+    1024
+   ],
+   "fusion.net.3.weight": [
+    1024,
+    2048
+   ],
+   "fusion.net.6.bias": [
+    512
+   ],
+   "fusion.net.6.weight": [
+    512,
+    1024
+   ],
+   "log_temp": [],
+   "role_blend": [
+    512
+   ],
+   "role_stem": [
+    512
+   ],
+   "role_sub": [
+    512
+   ],
+   "severity_head.bias": [
+    1
+   ],
+   "severity_head.weight": [
+    1,
+    512
+   ]
+  },
+  "states": [
+   {
+    "all_criteria": {
+     "margin": 0.5827692747,
+     "maxfault": 0.6498227119,
+     "mean": 0.1511388592,
+     "mean_margin": 0.084085422
+    },
+    "backing": "backing_full",
+    "clean_similarity": 0.0670534372,
+    "issue": "clean",
+    "per_issue_similarity": {
+     "dull": -0.0948028192,
+     "harsh": 0.5165375471,
+     "masking": -0.1154979095,
+     "muddy": -0.2727621198,
+     "over_compressed": 0.4308526814,
+     "thin": 0.4389864206,
+     "too_dry": -0.0402388796,
+     "too_loud": 0.6498227119,
+     "too_quiet": -0.2439541966,
+     "too_wet": 0.3626301289,
+     "under_compressed": 0.030953886
+    },
+    "recipe": null,
+    "severity": null,
+    "state_embedding_head": [
+     0.0213194396,
+     0.0145866359,
+     -0.0217362475,
+     -0.0226483271,
+     -0.0506004207,
+     -0.1008873656,
+     0.01841552,
+     0.0128904441
+    ],
+    "state_embedding_norm": 0.9999999404,
+    "state_embedding_sha256": "1b061cd3ad55653c7ca7086816e3dd624533e63a79f10215355779756b7ce4f0",
+    "vocal": "vocal_full"
+   },
+   {
+    "all_criteria": {
+     "margin": 0.645457156,
+     "maxfault": 0.7209889889,
+     "mean": 0.1666834483,
+     "mean_margin": 0.0911516154
+    },
+    "backing": "backing_full",
+    "clean_similarity": 0.0755318329,
+    "issue": "muddy",
+    "per_issue_similarity": {
+     "dull": -0.0983993784,
+     "harsh": 0.5416816473,
+     "masking": -0.1217732057,
+     "muddy": -0.1834694892,
+     "over_compressed": 0.4321981668,
+     "thin": 0.3229047358,
+     "too_dry": -0.019528538,
+     "too_loud": 0.7209889889,
+     "too_quiet": -0.2567038536,
+     "too_wet": 0.3925075531,
+     "under_compressed": 0.1031113043
+    },
+    "recipe": "muddy_tone",
+    "severity": "severe",
+    "state_embedding_head": [
+     0.0260014143,
+     0.0120553924,
+     -0.0319422185,
+     -0.0308684632,
+     -0.0449027456,
+     -0.1005738378,
+     0.0271009114,
+     0.0185343735
+    ],
+    "state_embedding_norm": 1.0,
+    "state_embedding_sha256": "8a4a94131392ec1220ff3e14c4a827ac9f122eac341141ddfac8123a1c100a6a",
+    "vocal": "vocal_full"
+   },
+   {
+    "all_criteria": {
+     "margin": 0.6505796686,
+     "maxfault": 0.6831626296,
+     "mean": 0.174179171,
+     "mean_margin": 0.14159621
+    },
+    "backing": "backing_full",
+    "clean_similarity": 0.032582961,
+    "issue": "thin",
+    "per_issue_similarity": {
+     "dull": -0.0059576761,
+     "harsh": 0.5883287191,
+     "masking": -0.1290063858,
+     "muddy": -0.2515794635,
+     "over_compressed": 0.372371316,
+     "thin": 0.4559724927,
+     "too_dry": 0.0082448376,
+     "too_loud": 0.6831626296,
+     "too_quiet": -0.2366981804,
+     "too_wet": 0.3444247842,
+     "under_compressed": 0.0867078081
+    },
+    "recipe": "thin_presence_tilt",
+    "severity": "severe",
+    "state_embedding_head": [
+     0.0154149672,
+     0.0118287504,
+     -0.02345993,
+     -0.0149180107,
+     -0.0488002263,
+     -0.1029007435,
+     0.0255591087,
+     0.0093263285
+    ],
+    "state_embedding_norm": 0.9999999404,
+    "state_embedding_sha256": "f9b7f164b0d04e03608a43a45e6fad0aafd0fbd5613514e41e4fa5d75d497553",
+    "vocal": "vocal_full"
+   },
+   {
+    "all_criteria": {
+     "margin": 0.8512185365,
+     "maxfault": 0.7139552832,
+     "mean": 0.3022014334,
+     "mean_margin": 0.4394646867
+    },
+    "backing": "backing_full",
+    "clean_similarity": -0.1372632533,
+    "issue": "harsh",
+    "per_issue_similarity": {
+     "dull": 0.0802857578,
+     "harsh": 0.641938448,
+     "masking": 0.1167535558,
+     "muddy": -0.0641217977,
+     "over_compressed": 0.3994613588,
+     "thin": 0.5023352504,
+     "too_dry": 0.0449585617,
+     "too_loud": 0.7139552832,
+     "too_quiet": 0.0082244324,
+     "too_wet": 0.5955259204,
+     "under_compressed": 0.2848989964
+    },
+    "recipe": "harsh_sibilance",
+    "severity": "severe",
+    "state_embedding_head": [
+     0.0025164052,
+     0.0170291383,
+     -0.0454484932,
+     -0.0376360938,
+     -0.0406917259,
+     -0.0783522129,
+     0.0304904766,
+     -0.0210183989
+    ],
+    "state_embedding_norm": 0.9999999404,
+    "state_embedding_sha256": "6e2ec651120cc09425b7ed969db4a40ad82718cc896a07421f4a49bd2f9b0be9",
+    "vocal": "vocal_full"
+   },
+   {
+    "all_criteria": {
+     "margin": 0.6265030652,
+     "maxfault": 0.6934775114,
+     "mean": 0.1569000896,
+     "mean_margin": 0.0899256434
+    },
+    "backing": "backing_full",
+    "clean_similarity": 0.0669744462,
+    "issue": "dull",
+    "per_issue_similarity": {
+     "dull": -0.0326148942,
+     "harsh": 0.5545791984,
+     "masking": -0.1466550827,
+     "muddy": -0.2365757525,
+     "over_compressed": 0.4110061228,
+     "thin": 0.3962544799,
+     "too_dry": -0.070006609,
+     "too_loud": 0.6934775114,
+     "too_quiet": -0.2781530023,
+     "too_wet": 0.3795152605,
+     "under_compressed": 0.055073753
+    },
+    "recipe": "dull_air",
+    "severity": "severe",
+    "state_embedding_head": [
+     0.0169427246,
+     0.016330421,
+     -0.0238462538,
+     -0.0208077282,
+     -0.0505155362,
+     -0.1022966057,
+     0.0277355798,
+     0.0101500144
+    ],
+    "state_embedding_norm": 0.9999998808,
+    "state_embedding_sha256": "bb2b3984f555c5fab8ed55c28a96585c48c5fb7895c3e64362a63b421f28e36b",
+    "vocal": "vocal_full"
+   },
+   {
+    "all_criteria": {
+     "margin": 0.9202785864,
+     "maxfault": 0.8443568945,
+     "mean": 0.2505287586,
+     "mean_margin": 0.3264504505
+    },
+    "backing": "backing_full",
+    "clean_similarity": -0.075921692,
+    "issue": "too_wet",
+    "per_issue_similarity": {
+     "dull": 0.1190426946,
+     "harsh": 0.6252148747,
+     "masking": -0.0458683074,
+     "muddy": 0.0181381069,
+     "over_compressed": 0.3047668934,
+     "thin": 0.2356434911,
+     "too_dry": -0.1243523434,
+     "too_loud": 0.8443568945,
+     "too_quiet": -0.1667062938,
+     "too_wet": 0.6384278536,
+     "under_compressed": 0.3071524799
+    },
+    "recipe": "too_wet_quantity",
+    "severity": "severe",
+    "state_embedding_head": [
+     -0.006303018,
+     0.0160014667,
+     -0.0447030477,
+     -0.0302942228,
+     -0.0342146046,
+     -0.0923048183,
+     0.0620082058,
+     -0.017403774
+    ],
+    "state_embedding_norm": 1.0,
+    "state_embedding_sha256": "dc09311918fb2098eda48f737d5c468ff00605f478fd720af02d6b26306640d6",
+    "vocal": "vocal_full"
+   },
+   {
+    "all_criteria": {
+     "margin": 0.9415856153,
+     "maxfault": 0.8325656056,
+     "mean": 0.2666571316,
+     "mean_margin": 0.3756771413
+    },
+    "backing": "backing_full",
+    "clean_similarity": -0.1090200096,
+    "issue": "too_loud",
+    "per_issue_similarity": {
+     "dull": 0.1572182477,
+     "harsh": 0.703425169,
+     "masking": -0.0723250061,
+     "muddy": -0.0555440485,
+     "over_compressed": 0.3073686957,
+     "thin": 0.3634293973,
+     "too_dry": 0.0831898153,
+     "too_loud": 0.8325656056,
+     "too_quiet": -0.1463347673,
+     "too_wet": 0.4738843739,
+     "under_compressed": 0.2863509655
+    },
+    "recipe": "too_loud_level",
+    "severity": "medium",
+    "state_embedding_head": [
+     0.0049576196,
+     0.006039504,
+     -0.0444166884,
+     -0.0227391254,
+     -0.0387577452,
+     -0.1009769216,
+     0.0464368053,
+     -0.0069217319
+    ],
+    "state_embedding_norm": 0.9999999404,
+    "state_embedding_sha256": "aba9414186ca09d03bc4089798420ef1d51ee4e422ffcda3d2d245898e17f5ca",
+    "vocal": "vocal_full"
+   },
+   {
+    "all_criteria": {
+     "margin": 1.0132662952,
+     "maxfault": 0.8064065576,
+     "mean": 0.32301591,
+     "mean_margin": 0.5298756476
+    },
+    "backing": "backing_full",
+    "clean_similarity": -0.2068597376,
+    "issue": "too_quiet",
+    "per_issue_similarity": {
+     "dull": 0.2643577456,
+     "harsh": 0.0818917975,
+     "masking": 0.768378973,
+     "muddy": 0.2291066349,
+     "over_compressed": 0.2946593165,
+     "thin": 0.7143032551,
+     "too_dry": 0.3212639093,
+     "too_loud": -0.2998453677,
+     "too_quiet": 0.8064065576,
+     "too_wet": 0.2150743306,
+     "under_compressed": 0.1575778574
+    },
+    "recipe": "too_quiet_level",
+    "severity": "severe",
+    "state_embedding_head": [
+     -0.049742721,
+     0.0243886672,
+     -0.0141692357,
+     -0.0542647019,
+     -0.0446167253,
+     0.0566808991,
+     -0.038618803,
+     -0.1039408669
+    ],
+    "state_embedding_norm": 1.0,
+    "state_embedding_sha256": "e17a7a57b6b44733bb5ad04a3fbd5d63aa280dc5c69734bfcf03e1eaac86ef41",
+    "vocal": "vocal_full"
+   },
+   {
+    "all_criteria": {
+     "margin": 0.8792261779,
+     "maxfault": 0.7355977297,
+     "mean": 0.4731565213,
+     "mean_margin": 0.6167849695
+    },
+    "backing": "backing_full",
+    "clean_similarity": -0.1436284482,
+    "issue": "over_compressed",
+    "per_issue_similarity": {
+     "dull": 0.6277911663,
+     "harsh": 0.6837233305,
+     "masking": 0.6320726871,
+     "muddy": 0.3719611168,
+     "over_compressed": 0.0514879599,
+     "thin": 0.7355977297,
+     "too_dry": 0.5635051727,
+     "too_loud": 0.06424696,
+     "too_quiet": 0.6620761752,
+     "too_wet": 0.1803335547,
+     "under_compressed": 0.6319258809
+    },
+    "recipe": "over_compressed",
+    "severity": "severe",
+    "state_embedding_head": [
+     -0.0663292855,
+     0.0212147553,
+     -0.0475954674,
+     -0.0178807545,
+     -0.0279784855,
+     0.0305269752,
+     0.0216382816,
+     -0.0804324448
+    ],
+    "state_embedding_norm": 1.0,
+    "state_embedding_sha256": "5d7c28f4083b258b8c1e501324466a0c78c7e16d8b9641e9abd230d36f303acf",
+    "vocal": "vocal_dynamic"
+   },
+   {
+    "all_criteria": {
+     "margin": 0.998569116,
+     "maxfault": 0.8023247123,
+     "mean": 0.3565183008,
+     "mean_margin": 0.5527627045
+    },
+    "backing": "backing_full",
+    "clean_similarity": -0.1962444037,
+    "issue": "under_compressed",
+    "per_issue_similarity": {
+     "dull": 0.2618668079,
+     "harsh": 0.8023247123,
+     "masking": 0.1103094816,
+     "muddy": 0.0644460022,
+     "over_compressed": 0.1660105437,
+     "thin": 0.4239889979,
+     "too_dry": 0.147014454,
+     "too_loud": 0.7883942127,
+     "too_quiet": 0.0458640121,
+     "too_wet": 0.5761542916,
+     "under_compressed": 0.5353277922
+    },
+    "recipe": "under_compressed_fader",
+    "severity": "severe",
+    "state_embedding_head": [
+     -0.0163753685,
+     0.0070319027,
+     -0.053478539,
+     -0.0173729938,
+     -0.0192552395,
+     -0.0723935291,
+     0.0612128116,
+     -0.0240736715
+    ],
+    "state_embedding_norm": 1.0,
+    "state_embedding_sha256": "ea767852ec218998cbba0c193ac9d68b741d055c465c67a2040fe3a6d6e8bd47",
+    "vocal": "vocal_full"
+   }
+  ]
+ },
+ "provenance": {
+  "environment": {
+   "numpy": "1.26.4",
+   "pedalboard": "0.9.26",
+   "platform": "macOS-14.2-arm64-arm-64bit-Mach-O",
+   "python": "3.13.14",
+   "scipy": "1.17.1",
+   "torch": "2.15.0"
+  },
+  "generated_from": "source research implementation",
+  "source_file_sha256": {
+   "mixstate/data/captions.py": "9cf2d18b483c27f299bdcc4ba6f2d42e056e8825d1b6c69b13c14f798115be2e",
+   "mixstate/data/eval_templates.py": "835de3fa13e4e1f148835f9124ebe3763371d0dc75d98288595183e41204b852",
+   "mixstate/data/frames.py": "ebed999c1dfeb2799f258b25c9af347923329dc1c54a99d9f89d657401963e4e",
+   "mixstate/dsp/__init__.py": "559f84fac506d3b124e53a7f8c5615f011973f8d0749ae45e295fe7b0b33e47e",
+   "mixstate/dsp/dull.py": "5b703285777d6385811153be4d82c10447bc35a4ed16dc188b3ed74825f18e4e",
+   "mixstate/dsp/eq.py": "755b67aad4fc196f6b62fd85f4a231ec62a2ed1cd2cefe4c1f42cb7ecc06e244",
+   "mixstate/dsp/harsh.py": "54f3f77afced91c4f9072a6274151125899f03586cb6026f7f24d2d0a54f266d",
+   "mixstate/dsp/masking.py": "e0f6343002702366ab5b8bda4c0085101b7a21ca345150c11efe27217c402a2c",
+   "mixstate/dsp/muddy.py": "ac48c30e0bb4bbf310d84241951f9b4c72d69f669932f9fa02285c1e3fae330c",
+   "mixstate/dsp/over_compressed.py": "f2820cb456e489393a6213911bb62ba8309719d4d459e97305441ac3714327e2",
+   "mixstate/dsp/thin.py": "365496266748068707c44085173ab0e158bae74a8eab4902bd7f9199384fe97c",
+   "mixstate/dsp/too_dry.py": "7e99a18c4c41f3893891611c2727fd492af9c8fcc9db0f701cf6ab9887a0ab20",
+   "mixstate/dsp/too_loud.py": "ca22f0cb35ea92a2054d1edb2cde8ccd25361ded4db659eaea389ba48086ee23",
+   "mixstate/dsp/too_quiet.py": "1b634da0dc23685839cbe1a536aa51fa4c6c3160cea0ae7c0b438af5c66771c4",
+   "mixstate/dsp/too_wet.py": "72b3de588cd208113b9a2de8670dd09d25759ff6374aa735cc6670808086b6e0",
+   "mixstate/dsp/under_compressed.py": "56dec720181138200a30cd777fb613314660ba2dd6c6d8ee91607391aeb3a01e",
+   "mixstate/dsp/utils.py": "750c7368f4d42032c8d211d512bc914938058cb17a0c27753b7436c64b38740e",
+   "mixstate/models/backbone.py": "53f0279f2b1ba2fca8aebd71052e73eefafbb6d699e8157ac36c0f72a0f45f82",
+   "mixstate/models/fusion.py": "32c0b6979902e67aac74537c150599ada29b51a003aae604b51ca2af0d515048",
+   "scripts/build_frame_captions.py": "6b343dd00cee1ebd84742716e0c95760e2e7604d54fd6c851ac519c0fdde3183",
+   "scripts/eval4_common.py": "9fa0dced368f4099009b99b5d4922328fe45893fe87038d82f53c920d4304a5f",
+   "scripts/eval4d_selection.py": "d7394f3cc8b9ce6879d225e2c93f6becdb1426074b8c501191f0138b9e9f7ae2",
+   "scripts/eval_dry2wet.py": "4469f21263ba434084ba066280f746b3b4893bc1b75719bc7504bfafe51e3ddd",
+   "scripts/eval_mixjudge.py": "4aec41cff83bb75cac45ff21b6cfc32167009aa5434c41cfb3a26452af59b04a",
+   "scripts/train_structured.py": "752305a581f5080f628d2067c2063a1c16735d48ac9dc15c35325f52b9e24f45"
+  },
+  "source_files_missing": [],
+  "source_git": {
+   "commit": "f65f5966430fd5ee96818013eac528825b010cdc",
+   "dirty_paths": [
+    "?? artifacts/mixjudge_netlify_bundle/audio/",
+    "?? artifacts/release_cleanup/HF_CHECKPOINT_TIERS.md",
+    "?? artifacts/release_cleanup/HF_MODEL_CARD.md",
+    "?? docs/PUBLIC_REPO_REBUILD_PLAN.md",
+    "?? scripts/recover_eval4d_demo_audio.py"
+   ]
+  },
+  "source_repository": "private MixJudge research repository"
+ }
+}
