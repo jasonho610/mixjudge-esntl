@@ -41,13 +41,12 @@
  },
  "git": {
   "branch": "main",
-  "commit": "df0c15a679ed61ba0c68baeafaaef91eb9145eeb",
+  "commit": "984cf6a8291e9ffb9e91f8b7e7931e6efd8654c3",
   "dirty_paths": [
-   "?? RELEASE_MANIFEST.json",
-   "?? docs/rebuild_reports/phase_9.md",
-   "?? scripts/build_release_manifest.py"
+   "M assets/batch_construction.svg",
+   " M scripts/self_test.sh"
   ],
-  "n_tracked_files": 97
+  "n_tracked_files": 100
  },
  "golden_provenance": {
   "environment": {
@@ -133,8 +132,8 @@
     "sha256": "7e56372638f7b9b06b582fa5a15a0b64c77f7f5a6c161e65d434a9f5a3cd6fca"
    },
    "assets/batch_construction.svg": {
-    "bytes": 9284,
-    "sha256": "f34e287b1c09e8d0df0a8f9ecb8e93e3965a42320e7d930161cf275e1cd011cb"
+    "bytes": 12853,
+    "sha256": "262b438381cc9bf3ddba573f75deaa62a41743d1ed0f242223dfb64bb26ae8bd"
    }
   },
   "fixture_generator": {

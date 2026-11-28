@@ -62,6 +62,7 @@ step "examples (smoke)"
 step "generated files are current"
 "$PYTHON" scripts/build_curriculum_config.py --check
 "$PYTHON" scripts/build_contract_manifest.py --check
+"$PYTHON" scripts/build_release_manifest.py --check
 
 step "behavioral contract"
 "$PYTHON" scripts/check_contract.py
