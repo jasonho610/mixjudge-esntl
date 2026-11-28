@@ -1,118 +1,140 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" width="760" height="430" font-family="ui-sans-serif, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 430" width="880" height="430" font-family="ui-sans-serif, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
   <title id="t">Same-content training batch construction</title>
-  <desc id="d">One batch of twelve groups: four severity groups and eight comparison groups. Every group draws all of its states from a single clip. Colour encodes the clip; shape encodes the issue; fill encodes severity, from hollow for clean through solid for severe.</desc>
+  <desc id="d">One batch holds twelve groups: four severity groups and eight comparison groups. Every group draws all of its states from a single clip. A severity group is the clean state followed by every available severity of one recipe. A comparison group is the clean state followed by up to seven different issues at one shared severity. Colour encodes the clip, shape encodes the issue, and fill from hollow to solid encodes severity from clean to severe. Two states are a positive pair when they share a recipe and a nominal severity, including across different clips.</desc>
 
   <style>
     .bg    { fill: #ffffff; }
-    .ttl   { font-size: 15px; font-weight: 650; fill: #111827; }
+    .ttl   { font-size: 16px; font-weight: 650; fill: #111827; }
     .sub   { font-size: 11.5px; fill: #4b5563; }
-    .lab   { font-size: 11px; font-weight: 600; fill: #374151; }
+    .lab   { font-size: 12.5px; font-weight: 650; fill: #1f2937; }
     .note  { font-size: 10.5px; fill: #6b7280; }
-    .mono  { font-size: 10px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; fill: #6b7280; }
+    .mono  { font-size: 10.5px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; fill: #6b7280; }
     .panel { fill: #f9fafb; stroke: #e5e7eb; stroke-width: 1; }
-    .arrow { stroke: #9ca3af; stroke-width: 1.2; fill: none; marker-end: url(#a); }
+    .rule  { stroke: #d1d5db; stroke-width: 1; }
+    .arrow { stroke: #6b7280; stroke-width: 1.4; fill: none; }
     @media (prefers-color-scheme: dark) {
       .bg    { fill: #0b0f19; }
       .ttl   { fill: #f3f4f6; }
       .sub   { fill: #9ca3af; }
-      .lab   { fill: #d1d5db; }
+      .lab   { fill: #e5e7eb; }
       .note, .mono { fill: #9ca3af; }
       .panel { fill: #111827; stroke: #1f2937; }
-      .arrow { stroke: #4b5563; }
+      .rule  { stroke: #374151; }
+      .arrow { stroke: #9ca3af; }
     }
   </style>
 
   <defs>
-    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M 0 0 L 10 5 L 0 10 z" fill="#9ca3af"/>
+    <marker id="h" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#6b7280"/>
     </marker>
   </defs>
 
-  <rect class="bg" width="760" height="430"/>
+  <rect class="bg" width="880" height="430"/>
 
   <text class="ttl" x="24" y="30">One same-content training batch</text>
-  <text class="sub" x="24" y="49">Twelve groups. Every group's states come from a single clip, so song identity is never a usable shortcut.</text>
+  <text class="sub" x="24" y="50">Twelve groups. Every group's states come from ONE clip, so song identity is never a usable shortcut.</text>
 
   <!-- ── severity groups ─────────────────────────────────────────────── -->
-  <rect class="panel" x="24" y="68" width="340" height="176" rx="6"/>
-  <text class="lab" x="38" y="90">4 × severity group</text>
-  <text class="note" x="38" y="107">clean, then every available severity of ONE recipe</text>
+  <rect class="panel" x="24" y="68" width="398" height="186" rx="6"/>
+  <text class="lab" x="40" y="92">4 x severity group</text>
+  <text class="note" x="40" y="110">clean, then every available severity of ONE recipe</text>
 
-  <!-- row 1: clip A, muddy -->
-  <g transform="translate(44,126)">
-    <circle cx="0"  cy="0" r="8" fill="none" stroke="#2563eb" stroke-width="2"/>
-    <circle cx="34" cy="0" r="8" fill="#2563eb" fill-opacity="0.25" stroke="#2563eb" stroke-width="2"/>
-    <circle cx="68" cy="0" r="8" fill="#2563eb" fill-opacity="0.6"  stroke="#2563eb" stroke-width="2"/>
-    <circle cx="102" cy="0" r="8" fill="#2563eb" stroke="#2563eb" stroke-width="2"/>
-    <text class="mono" x="124" y="4">muddy_tone</text>
+  <g transform="translate(52,136)">
+    <circle cx="0"  cy="0" r="9" fill="none"    stroke="#2563eb" stroke-width="2"/>
+    <circle cx="36" cy="0" r="9" fill="#2563eb" fill-opacity="0.25" stroke="#2563eb" stroke-width="2"/>
+    <circle cx="72" cy="0" r="9" fill="#2563eb" fill-opacity="0.6"  stroke="#2563eb" stroke-width="2"/>
+    <circle cx="108" cy="0" r="9" fill="#2563eb" stroke="#2563eb" stroke-width="2"/>
+    <text class="mono" x="140" y="4">muddy_tone, clip A</text>
   </g>
-  <!-- row 2: clip B, harsh (triangle) -->
-  <g transform="translate(44,160)">
-    <path d="M -8 7 L 0 -8 L 8 7 z" fill="none" stroke="#d97706" stroke-width="2"/>
-    <path d="M 26 7 L 34 -8 L 42 7 z" fill="#d97706" fill-opacity="0.25" stroke="#d97706" stroke-width="2"/>
-    <path d="M 60 7 L 68 -8 L 76 7 z" fill="#d97706" fill-opacity="0.6" stroke="#d97706" stroke-width="2"/>
-    <path d="M 94 7 L 102 -8 L 110 7 z" fill="#d97706" stroke="#d97706" stroke-width="2"/>
-    <text class="mono" x="124" y="4">harsh_presence</text>
+
+  <g transform="translate(52,174)">
+    <path d="M -9 8 L 0 -9 L 9 8 z"    fill="none"    stroke="#d97706" stroke-width="2"/>
+    <path d="M 27 8 L 36 -9 L 45 8 z"  fill="#d97706" fill-opacity="0.25" stroke="#d97706" stroke-width="2"/>
+    <path d="M 63 8 L 72 -9 L 81 8 z"  fill="#d97706" fill-opacity="0.6"  stroke="#d97706" stroke-width="2"/>
+    <path d="M 99 8 L 108 -9 L 117 8 z" fill="#d97706" stroke="#d97706" stroke-width="2"/>
+    <text class="mono" x="140" y="4">harsh_presence, clip B</text>
   </g>
-  <!-- row 3: clip C, dull (square), only two rungs available -->
-  <g transform="translate(44,194)">
-    <rect x="-8" y="-8" width="16" height="16" fill="none" stroke="#059669" stroke-width="2"/>
-    <rect x="26" y="-8" width="16" height="16" fill="#059669" fill-opacity="0.25" stroke="#059669" stroke-width="2"/>
-    <rect x="60" y="-8" width="16" height="16" fill="#059669" stroke="#059669" stroke-width="2"/>
-    <text class="mono" x="124" y="4">dull_air  (2 rungs)</text>
+
+  <g transform="translate(52,212)">
+    <rect x="-9" y="-9" width="18" height="18" fill="none"    stroke="#059669" stroke-width="2"/>
+    <rect x="27" y="-9" width="18" height="18" fill="#059669" fill-opacity="0.25" stroke="#059669" stroke-width="2"/>
+    <rect x="63" y="-9" width="18" height="18" fill="#059669" stroke="#059669" stroke-width="2"/>
+    <text class="mono" x="140" y="4">dull_air, clip C</text>
+    <text class="mono" x="140" y="18">only 2 severities were eligible</text>
   </g>
-  <text class="note" x="44" y="228">supervises severity ORDER: every ordered rung pair, clean included</text>
+
+  <text class="note" x="40" y="246">teaches ORDER: every ordered rung pair, clean included</text>
 
   <!-- ── comparison groups ───────────────────────────────────────────── -->
-  <rect class="panel" x="396" y="68" width="340" height="176" rx="6"/>
-  <text class="lab" x="410" y="90">8 × comparison group</text>
-  <text class="note" x="410" y="107">clean, then up to 7 different issues at ONE severity</text>
+  <rect class="panel" x="446" y="68" width="410" height="186" rx="6"/>
+  <text class="lab" x="462" y="92">8 x comparison group</text>
+  <text class="note" x="462" y="110">clean, then up to 7 different issues at ONE severity</text>
 
-  <!-- clip A at medium -->
-  <g transform="translate(418,130)">
-    <circle cx="0" cy="0" r="8" fill="none" stroke="#2563eb" stroke-width="2"/>
-    <circle cx="30" cy="0" r="8" fill="#2563eb" fill-opacity="0.6" stroke="#2563eb" stroke-width="2"/>
-    <path d="M 52 7 L 60 -8 L 68 7 z" fill="#2563eb" fill-opacity="0.6" stroke="#2563eb" stroke-width="2"/>
-    <rect x="82" y="-8" width="16" height="16" fill="#2563eb" fill-opacity="0.6" stroke="#2563eb" stroke-width="2"/>
-    <path d="M 120 0 L 128 -8 L 136 0 L 128 8 z" fill="#2563eb" fill-opacity="0.6" stroke="#2563eb" stroke-width="2"/>
-    <path d="M 150 -8 L 166 -8 L 158 8 z" fill="#2563eb" fill-opacity="0.6" stroke="#2563eb" stroke-width="2"/>
-    <text class="mono" x="186" y="4">@ medium</text>
-  </g>
-  <!-- clip B at severe -->
-  <g transform="translate(418,174)">
-    <circle cx="0" cy="0" r="8" fill="none" stroke="#d97706" stroke-width="2"/>
-    <circle cx="30" cy="0" r="8" fill="#d97706" stroke="#d97706" stroke-width="2"/>
-    <path d="M 52 7 L 60 -8 L 68 7 z" fill="#d97706" stroke="#d97706" stroke-width="2"/>
-    <rect x="82" y="-8" width="16" height="16" fill="#d97706" stroke="#d97706" stroke-width="2"/>
-    <path d="M 120 0 L 128 -8 L 136 0 L 128 8 z" fill="#d97706" stroke="#d97706" stroke-width="2"/>
-    <text class="mono" x="186" y="4">@ severe</text>
-  </g>
-  <text class="note" x="418" y="228">supervises issue DISCRIMINATION: which issue, not how much</text>
-
-  <!-- ── cross-clip positives ────────────────────────────────────────── -->
-  <rect class="panel" x="24" y="264" width="712" height="140" rx="6"/>
-  <text class="lab" x="38" y="286">What counts as a positive pair</text>
-  <text class="note" x="38" y="304">Same recipe AND same nominal severity — including across clips. That is what pushes the model toward the issue</text>
-  <text class="note" x="38" y="319">and away from the song.</text>
-
-  <g transform="translate(70,356)">
-    <circle cx="0" cy="0" r="9" fill="#2563eb" fill-opacity="0.6" stroke="#2563eb" stroke-width="2"/>
-    <text class="mono" x="-26" y="30">clip A</text>
-    <circle cx="110" cy="0" r="9" fill="#d97706" fill-opacity="0.6" stroke="#d97706" stroke-width="2"/>
-    <text class="mono" x="84" y="30">clip B</text>
-    <path class="arrow" d="M 14 0 L 94 0"/>
-    <path class="arrow" d="M 96 0 L 16 0"/>
-    <text class="note" x="128" y="4">positive — both muddy_tone @ medium</text>
+  <g transform="translate(476,142)">
+    <circle cx="0" cy="0" r="9" fill="none" stroke="#2563eb" stroke-width="2"/>
+    <circle cx="40" cy="0" r="9" fill="#2563eb" fill-opacity="0.6" stroke="#2563eb" stroke-width="2"/>
+    <path d="M 71 8 L 80 -9 L 89 8 z" fill="#2563eb" fill-opacity="0.6" stroke="#2563eb" stroke-width="2"/>
+    <rect x="111" y="-9" width="18" height="18" fill="#2563eb" fill-opacity="0.6" stroke="#2563eb" stroke-width="2"/>
+    <path d="M 151 0 L 160 -9 L 169 0 L 160 9 z" fill="#2563eb" fill-opacity="0.6" stroke="#2563eb" stroke-width="2"/>
+    <path d="M 191 -9 L 209 -9 L 200 9 z" fill="#2563eb" fill-opacity="0.6" stroke="#2563eb" stroke-width="2"/>
+    <path d="M 232 -9 L 248 -9 L 256 0 L 248 9 L 232 9 L 224 0 z" fill="#2563eb" fill-opacity="0.6" stroke="#2563eb" stroke-width="2"/>
+    <text class="mono" x="272" y="4">clip A, all @ medium</text>
   </g>
 
-  <g transform="translate(450,356)">
-    <circle cx="0" cy="0" r="9" fill="#2563eb" fill-opacity="0.6" stroke="#2563eb" stroke-width="2"/>
-    <circle cx="70" cy="0" r="9" fill="#2563eb" stroke="#2563eb" stroke-width="2"/>
-    <line x1="18" y1="-10" x2="52" y2="10" stroke="#dc2626" stroke-width="2"/>
-    <line x1="18" y1="10" x2="52" y2="-10" stroke="#dc2626" stroke-width="2"/>
-    <text class="note" x="90" y="4">negative — medium vs severe</text>
+  <g transform="translate(476,196)">
+    <circle cx="0" cy="0" r="9" fill="none" stroke="#d97706" stroke-width="2"/>
+    <circle cx="40" cy="0" r="9" fill="#d97706" stroke="#d97706" stroke-width="2"/>
+    <path d="M 71 8 L 80 -9 L 89 8 z" fill="#d97706" stroke="#d97706" stroke-width="2"/>
+    <rect x="111" y="-9" width="18" height="18" fill="#d97706" stroke="#d97706" stroke-width="2"/>
+    <path d="M 151 0 L 160 -9 L 169 0 L 160 9 z" fill="#d97706" stroke="#d97706" stroke-width="2"/>
+    <text class="mono" x="272" y="4">clip B, all @ severe</text>
   </g>
 
-  <!-- legend -->
-  <text class="note" x="38" y="396">colour = clip   ·   shape = issue   ·   hollow → solid = clean → severe</text>
+  <text class="note" x="462" y="246">teaches DISCRIMINATION: which issue, not how much</text>
+
+  <!-- ── positives ───────────────────────────────────────────────────── -->
+  <rect class="panel" x="24" y="272" width="832" height="86" rx="6"/>
+  <text class="lab" x="40" y="296">A positive pair = same recipe AND same severity — including across clips</text>
+
+  <g transform="translate(68,330)">
+    <circle cx="0" cy="0" r="10" fill="#2563eb" fill-opacity="0.6" stroke="#2563eb" stroke-width="2"/>
+    <circle cx="96" cy="0" r="10" fill="#d97706" fill-opacity="0.6" stroke="#d97706" stroke-width="2"/>
+    <path class="arrow" d="M 16 0 L 78 0" marker-end="url(#h)" marker-start="url(#h)"/>
+    <text class="mono" x="118" y="4">POSITIVE</text>
+    <text class="note" x="196" y="4">different clips, both muddy_tone @ medium</text>
+  </g>
+
+  <g transform="translate(498,330)">
+    <circle cx="0" cy="0" r="10" fill="#2563eb" fill-opacity="0.6" stroke="#2563eb" stroke-width="2"/>
+    <circle cx="80" cy="0" r="10" fill="#2563eb" stroke="#2563eb" stroke-width="2"/>
+    <line x1="26" y1="-11" x2="54" y2="11" stroke="#dc2626" stroke-width="2.2"/>
+    <line x1="26" y1="11" x2="54" y2="-11" stroke="#dc2626" stroke-width="2.2"/>
+    <text class="mono" x="102" y="4">NEGATIVE</text>
+    <text class="note" x="182" y="4">same recipe, medium vs severe</text>
+  </g>
+
+  <!-- ── legend ──────────────────────────────────────────────────────── -->
+  <line class="rule" x1="24" y1="378" x2="856" y2="378"/>
+  <g transform="translate(24,400)">
+    <text class="note" x="0" y="0">COLOUR = clip</text>
+    <circle cx="96" cy="-4" r="7" fill="#2563eb" fill-opacity="0.6" stroke="#2563eb" stroke-width="1.8"/>
+    <text class="mono" x="108" y="0">A</text>
+    <circle cx="134" cy="-4" r="7" fill="#d97706" fill-opacity="0.6" stroke="#d97706" stroke-width="1.8"/>
+    <text class="mono" x="146" y="0">B</text>
+    <circle cx="172" cy="-4" r="7" fill="#059669" fill-opacity="0.6" stroke="#059669" stroke-width="1.8"/>
+    <text class="mono" x="184" y="0">C</text>
+
+    <text class="note" x="236" y="0">SHAPE = issue</text>
+    <circle cx="330" cy="-4" r="7" fill="#6b7280" fill-opacity="0.5" stroke="#6b7280" stroke-width="1.8"/>
+    <path d="M 352 3 L 360 -11 L 368 3 z" fill="#6b7280" fill-opacity="0.5" stroke="#6b7280" stroke-width="1.8"/>
+    <rect x="382" y="-11" width="14" height="14" fill="#6b7280" fill-opacity="0.5" stroke="#6b7280" stroke-width="1.8"/>
+
+    <text class="note" x="436" y="0">FILL = severity</text>
+    <circle cx="536" cy="-4" r="7" fill="none" stroke="#6b7280" stroke-width="1.8"/>
+    <circle cx="562" cy="-4" r="7" fill="#6b7280" fill-opacity="0.25" stroke="#6b7280" stroke-width="1.8"/>
+    <circle cx="588" cy="-4" r="7" fill="#6b7280" fill-opacity="0.6" stroke="#6b7280" stroke-width="1.8"/>
+    <circle cx="614" cy="-4" r="7" fill="#6b7280" stroke="#6b7280" stroke-width="1.8"/>
+    <text class="mono" x="632" y="0">clean, mild, medium, severe</text>
+  </g>
 </svg>
