@@ -71,6 +71,21 @@ The research implementation this package was extracted from vendors a reduced
 copy of `laion_clap`. This package depends on the published release instead and
 does not redistribute LAION-CLAP code.
 
+### The CLAP backbone weights
+
+MixJudge is built on a pre-trained CLAP checkpoint that LAION trained and
+released, not on one trained here: `music_audioset_epoch_15_esc_90.14.pt`, the
+music-and-AudioSet variant distributed from the LAION-CLAP project. Every
+MixJudge arm — fusion-only and adapted alike — starts from those weights, and
+the adapted arm fine-tunes only its final HTSAT stage and final two RoBERTa
+layers on top of them. MixJudge's contribution sits above that backbone; the
+audio and language representations it builds on are LAION's work.
+
+That checkpoint's own licence **is not stated by its publisher**. It is
+redistributed in the MixJudge checkpoint archive for reproducibility, and
+anyone relying on it for anything beyond research should establish its terms
+independently.
+
 ### UVR-DeEcho-DeReverb
 
 One recipe, `too_dry_dereverb`, was built around a machine-learned dereverb

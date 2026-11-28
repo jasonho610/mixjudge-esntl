@@ -258,6 +258,21 @@ source corpora, and the third-party packages. One is worth repeating here —
 combined artefact that bundles both puts that artefact under GPL-3.0; only
 `mixjudge.curriculum.recipes` depends on it.
 
+## Acknowledgements
+
+MixJudge is built on **LAION-CLAP** (Elizalde et al., ICASSP 2023), whose audio
+and text encoders provide the joint representation this work judges mixes in,
+and on **HTS-AT** (Chen et al., ICASSP 2022), its audio transformer. The
+backbone weights are LAION's own publicly released music-and-AudioSet CLAP
+checkpoint, `music_audioset_epoch_15_esc_90.14.pt` — every MixJudge arm starts
+from it, and the adapted arm fine-tunes only its last HTSAT stage and last two
+RoBERTa layers. What is new here sits above that backbone; the representation
+it stands on is LAION's. Citations are in [`NOTICE`](NOTICE).
+
+Thanks also to the maintainers of **MoisesDB**, **MUSDB18-HQ**, and
+**MedleyDB**, without whose multitrack releases this curriculum could not have
+been built, and to **pedalboard**, which renders every degradation in it.
+
 ## Citation
 
 ```bibtex

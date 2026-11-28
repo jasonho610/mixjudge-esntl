@@ -41,10 +41,10 @@
  },
  "git": {
   "branch": "main",
-  "commit": "984cf6a8291e9ffb9e91f8b7e7931e6efd8654c3",
+  "commit": "2eee2f14f085e220ebd19604a298a4422548e24a",
   "dirty_paths": [
-   "M assets/batch_construction.svg",
-   " M scripts/self_test.sh"
+   "M NOTICE",
+   " M README.md"
   ],
   "n_tracked_files": 100
  },
@@ -186,8 +186,8 @@
     "sha256": "f55f6fbcbbf239b3586a5518416e8b4a647524984a9852fc3cae87e10fa3f605"
    },
    "NOTICE": {
-    "bytes": 4654,
-    "sha256": "2ca80d2413e2d27a199d17d7bba78712b58cc1d1067c7bce394f6fa05aa42600"
+    "bytes": 5453,
+    "sha256": "75a0da4ddc4b565c8ca73f50ac2b6dc94b0c5ebc3f9f5eca07fc3dad0e74201a"
    }
   },
   "split_manifests": {
