@@ -1,0 +1,3761 @@
+{
+ "golden": {
+  "build_groups": {
+   "seed0|dim_balance=False": [
+    {
+     "members": [
+      {
+       "i": 68,
+       "recipe": "clean",
+       "segment_start": 0,
+       "severity": "clean",
+       "song_id": "song_b"
+      },
+      {
+       "i": 73,
+       "recipe": "too_quiet_level",
+       "segment_start": 0,
+       "severity": "medium",
+       "song_id": "song_b"
+      },
+      {
+       "i": 88,
+       "recipe": "too_wet_quantity",
+       "segment_start": 0,
+       "severity": "medium",
+       "song_id": "song_b"
+      },
+      {
+       "i": 85,
+       "recipe": "dull_air",
+       "segment_start": 0,
+       "severity": "medium",
+       "song_id": "song_b"
+      },
+      {
+       "i": 70,
+       "recipe": "too_loud_level",
+       "segment_start": 0,
+       "severity": "medium",
+       "song_id": "song_b"
+      },
+      {
+       "i": 76,
+       "recipe": "muddy_clash",
+       "segment_start": 0,
+       "severity": "medium",
+       "song_id": "song_b"
+      },
+      {
+       "i": 82,
+       "recipe": "harsh_presence",
+       "segment_start": 0,
+       "severity": "medium",
+       "song_id": "song_b"
+      },
+      {
+       "i": 100,
+       "recipe": "masking_static",
+       "segment_start": 0,
+       "severity": "medium",
+       "song_id": "song_b"
+      }
+     ],
+     "type": "comp"
+    },
+    {
+     "members": [
+      {
+       "i": 34,
+       "recipe": "clean",
+       "segment_start": 441000,
+       "severity": "clean",
+       "song_id": "song_a"
+      },
+      {
+       "i": 45,
+       "recipe": "thin_body_deficit",
+       "segment_start": 441000,
+       "severity": "medium",
+       "song_id": "song_a"
+      },
+      {
+       "i": 60,
+       "recipe": "over_compressed",
+       "segment_start": 441000,
+       "severity": "medium",
+       "song_id": "song_a"
+      },
+      {
+       "i": 63,
+       "recipe": "under_compressed_fader",
+       "segment_start": 441000,
+       "severity": "medium",
+       "song_id": "song_a"
+      },
+      {
+       "i": 54,
+       "recipe": "too_wet_quantity",
+       "segment_start": 441000,
+       "severity": "medium",
+       "song_id": "song_a"
+      },
+      {
+       "i": 51,
+       "recipe": "dull_air",
+       "segment_start": 441000,
+       "severity": "medium",
+       "song_id": "song_a"
+      },
+      {
+       "i": 36,
+       "recipe": "too_loud_level",
+       "segment_start": 441000,
+       "severity": "medium",
+       "song_id": "song_a"
+      },
+      {
+       "i": 57,
+       "recipe": "too_dry_band_contrast",
+       "segment_start": 441000,
+       "severity": "medium",
+       "song_id": "song_a"
+      }
+     ],
+     "type": "comp"
+    },
+    {
+     "members": [
+      {
+       "i": 170,
+       "recipe": "clean",
+       "segment_start": 441000,
+       "severity": "clean",
+       "song_id": "song_c"
+      },
+      {
+       "i": 177,
+       "recipe": "muddy_clash",
+       "segment_start": 441000,
+       "severity": "mild",
+       "song_id": "song_c"
+      },
+      {
+       "i": 178,
+       "recipe": "muddy_clash",
+       "segment_start": 441000,
+       "severity": "medium",
+       "song_id": "song_c"
+      },
+      {
+       "i": 179,
+       "recipe": "muddy_clash",
+       "segment_start": 441000,
+       "severity": "severe",
+       "song_id": "song_c"
+      }
+     ],
+     "type": "ladder"
+    },
+    {
+     "members": [
+      {
+       "i": 0,
+       "recipe": "clean",
+       "segment_start": 0,
+       "severity": "clean",
+       "song_id": "song_a"
+      },
+      {
+       "i": 5,
+       "recipe": "too_quiet_level",
+       "segment_start": 0,
+       "severity": "medium",
+       "song_id": "song_a"
+      },
+      {
+       "i": 32,
+       "recipe": "masking_static",
+       "segment_start": 0,
+       "severity": "medium",
+       "song_id": "song_a"
+      },
+      {
+       "i": 29,
+       "recipe": "under_compressed_fader",
+       "segment_start": 0,
+       "severity": "medium",
+       "song_id": "song_a"
+      },
+      {
+       "i": 17,
+       "recipe": "dull_air",
+       "segment_start": 0,
+       "severity": "medium",
+       "song_id": "song_a"
+      },
+      {
+       "i": 20,
+       "recipe": "too_wet_quantity",
+       "segment_start": 0,
+       "severity": "medium",
+       "song_id": "song_a"
+      },
+      {
+       "i": 8,
+       "recipe": "muddy_clash",
+       "segment_start": 0,
+       "severity": "medium",
+       "song_id": "song_a"
+      },
+      {
+       "i": 11,
+       "recipe": "thin_body_deficit",
+       "segment_start": 0,
+       "severity": "medium",
+       "song_id": "song_a"
+      }
+     ],
+     "type": "comp"
+    },
+    {
+     "members": [
+      {
+       "i": 102,
+       "recipe": "clean",
+       "segment_start": 441000,
+       "severity": "clean",
+       "song_id": "song_b"
+      },
+      {
+       "i": 121,
+       "recipe": "too_wet_quantity",
+       "segment_start": 441000,
+       "severity": "mild",
+       "song_id": "song_b"
+      },
+      {
+       "i": 122,
+       "recipe": "too_wet_quantity",
+       "segment_start": 441000,
+       "severity": "medium",
+       "song_id": "song_b"
+      },
+      {
+       "i": 123,
+       "recipe": "too_wet_quantity",
+       "segment_start": 441000,
+       "severity": "severe",
+       "song_id": "song_b"
+      }
+     ],
+     "type": "ladder"
+    },
+    {
+     "members": [
+      {
+       "i": 136,
+       "recipe": "clean",
+       "segment_start": 0,
+       "severity": "clean",
+       "song_id": "song_c"
+      },
+      {
+       "i": 157,
+       "recipe": "too_wet_quantity",
+       "segment_start": 0,
+       "severity": "severe",
+       "song_id": "song_c"
+      },
+      {
+       "i": 151,
+       "recipe": "harsh_presence",
+       "segment_start": 0,
+       "severity": "severe",
+       "song_id": "song_c"
+      },
+      {
+       "i": 148,
+       "recipe": "thin_body_deficit",
+       "segment_start": 0,
+       "severity": "severe",
+       "song_id": "song_c"
+      },
+      {
+       "i": 166,
+       "recipe": "under_compressed_fader",
+       "segment_start": 0,
+       "severity": "severe",
+       "song_id": "song_c"
+      },
+      {
+       "i": 145,
+       "recipe": "muddy_clash",
+       "segment_start": 0,
+       "severity": "severe",
+       "song_id": "song_c"
+      },
+      {
+       "i": 163,
+       "recipe": "over_compressed",
+       "segment_start": 0,
+       "severity": "severe",
+       "song_id": "song_c"
+      },
+      {
+       "i": 142,
+       "recipe": "too_quiet_level",
+       "segment_start": 0,
+       "severity": "severe",
+       "song_id": "song_c"
+      }
+     ],
+     "type": "comp"
+    }
+   ],
+   "seed0|dim_balance=True": [
+    {
+     "members": [
+      {
+       "i": 136,
+       "recipe": "clean",
+       "segment_start": 0,
+       "severity": "clean",
+       "song_id": "song_c"
+      },
+      {
+       "i": 156,
+       "recipe": "too_wet_quantity",
+       "segment_start": 0,
+       "severity": "medium",
+       "song_id": "song_c"
+      },
+      {
+       "i": 144,
+       "recipe": "muddy_clash",
+       "segment_start": 0,
+       "severity": "medium",
+       "song_id": "song_c"
+      },
+      {
+       "i": 159,
+       "recipe": "too_dry_band_contrast",
+       "segment_start": 0,
+       "severity": "medium",
+       "song_id": "song_c"
+      },
+      {
+       "i": 150,
+       "recipe": "harsh_presence",
+       "segment_start": 0,
+       "severity": "medium",
+       "song_id": "song_c"
+      },
+      {
+       "i": 162,
+       "recipe": "over_compressed",
+       "segment_start": 0,
+       "severity": "medium",
+       "song_id": "song_c"
+      },
+      {
+       "i": 141,
+       "recipe": "too_quiet_level",
+       "segment_start": 0,
+       "severity": "medium",
+       "song_id": "song_c"
+      },
+      {
+       "i": 168,
+       "recipe": "masking_static",
+       "segment_start": 0,
+       "severity": "medium",
+       "song_id": "song_c"
+      }
+     ],
+     "type": "comp"
+    },
+    {
+     "members": [
+      {
+       "i": 0,
+       "recipe": "clean",
+       "segment_start": 0,
+       "severity": "clean",
+       "song_id": "song_a"
+      },
+      {
+       "i": 17,
+       "recipe": "dull_air",
+       "segment_start": 0,
+       "severity": "medium",
+       "song_id": "song_a"
+      },
+      {
+       "i": 5,
+       "recipe": "too_quiet_level",
+       "segment_start": 0,
+       "severity": "medium",
+       "song_id": "song_a"
+      },
+      {
+       "i": 11,
+       "recipe": "thin_body_deficit",
+       "segment_start": 0,
+       "severity": "medium",
+       "song_id": "song_a"
+      },
+      {
+       "i": 23,
+       "recipe": "too_dry_band_contrast",
+       "segment_start": 0,
+       "severity": "medium",
+       "song_id": "song_a"
+      },
+      {
+       "i": 14,
+       "recipe": "harsh_presence",
+       "segment_start": 0,
+       "severity": "medium",
+       "song_id": "song_a"
+      },
+      {
+       "i": 8,
+       "recipe": "muddy_clash",
+       "segment_start": 0,
+       "severity": "medium",
+       "song_id": "song_a"
+      },
+      {
+       "i": 20,
+       "recipe": "too_wet_quantity",
+       "segment_start": 0,
+       "severity": "medium",
+       "song_id": "song_a"
+      }
+     ],
+     "type": "comp"
+    },
+    {
+     "members": [
+      {
+       "i": 170,
+       "recipe": "clean",
+       "segment_start": 441000,
+       "severity": "clean",
+       "song_id": "song_c"
+      },
+      {
+       "i": 190,
+       "recipe": "too_wet_quantity",
+       "segment_start": 441000,
+       "severity": "medium",
+       "song_id": "song_c"
+      },
+      {
+       "i": 184,
+       "recipe": "harsh_presence",
+       "segment_start": 441000,
+       "severity": "medium",
+       "song_id": "song_c"
+      },
+      {
+       "i": 178,
+       "recipe": "muddy_clash",
+       "segment_start": 441000,
+       "severity": "medium",
+       "song_id": "song_c"
+      },
+      {
+       "i": 193,
+       "recipe": "too_dry_band_contrast",
+       "segment_start": 441000,
+       "severity": "medium",
+       "song_id": "song_c"
+      },
+      {
+       "i": 202,
+       "recipe": "masking_static",
+       "segment_start": 441000,
+       "severity": "medium",
+       "song_id": "song_c"
+      },
+      {
+       "i": 196,
+       "recipe": "over_compressed",
+       "segment_start": 441000,
+       "severity": "medium",
+       "song_id": "song_c"
+      },
+      {
+       "i": 175,
+       "recipe": "too_quiet_level",
+       "segment_start": 441000,
+       "severity": "medium",
+       "song_id": "song_c"
+      }
+     ],
+     "type": "comp"
+    },
+    {
+     "members": [
+      {
+       "i": 34,
+       "recipe": "clean",
+       "segment_start": 441000,
+       "severity": "clean",
+       "song_id": "song_a"
+      },
+      {
+       "i": 59,
+       "recipe": "over_compressed",
+       "segment_start": 441000,
+       "severity": "mild",
+       "song_id": "song_a"
+      },
+      {
+       "i": 60,
+       "recipe": "over_compressed",
+       "segment_start": 441000,
+       "severity": "medium",
+       "song_id": "song_a"
+      },
+      {
+       "i": 61,
+       "recipe": "over_compressed",
+       "segment_start": 441000,
+       "severity": "severe",
+       "song_id": "song_a"
+      }
+     ],
+     "type": "ladder"
+    },
+    {
+     "members": [
+      {
+       "i": 68,
+       "recipe": "clean",
+       "segment_start": 0,
+       "severity": "clean",
+       "song_id": "song_b"
+      },
+      {
+       "i": 71,
+       "recipe": "too_loud_level",
+       "segment_start": 0,
+       "severity": "severe",
+       "song_id": "song_b"
+      },
+      {
+       "i": 77,
+       "recipe": "muddy_clash",
+       "segment_start": 0,
+       "severity": "severe",
+       "song_id": "song_b"
+      },
+      {
+       "i": 86,
+       "recipe": "dull_air",
+       "segment_start": 0,
+       "severity": "severe",
+       "song_id": "song_b"
+      },
+      {
+       "i": 74,
+       "recipe": "too_quiet_level",
+       "segment_start": 0,
+       "severity": "severe",
+       "song_id": "song_b"
+      },
+      {
+       "i": 83,
+       "recipe": "harsh_presence",
+       "segment_start": 0,
+       "severity": "severe",
+       "song_id": "song_b"
+      },
+      {
+       "i": 89,
+       "recipe": "too_wet_quantity",
+       "segment_start": 0,
+       "severity": "severe",
+       "song_id": "song_b"
+      },
+      {
+       "i": 101,
+       "recipe": "masking_static",
+       "segment_start": 0,
+       "severity": "severe",
+       "song_id": "song_b"
+      }
+     ],
+     "type": "comp"
+    },
+    {
+     "members": [
+      {
+       "i": 102,
+       "recipe": "clean",
+       "segment_start": 441000,
+       "severity": "clean",
+       "song_id": "song_b"
+      },
+      {
+       "i": 108,
+       "recipe": "too_quiet_level",
+       "segment_start": 441000,
+       "severity": "severe",
+       "song_id": "song_b"
+      },
+      {
+       "i": 129,
+       "recipe": "over_compressed",
+       "segment_start": 441000,
+       "severity": "severe",
+       "song_id": "song_b"
+      },
+      {
+       "i": 114,
+       "recipe": "thin_body_deficit",
+       "segment_start": 441000,
+       "severity": "severe",
+       "song_id": "song_b"
+      },
+      {
+       "i": 123,
+       "recipe": "too_wet_quantity",
+       "segment_start": 441000,
+       "severity": "severe",
+       "song_id": "song_b"
+      },
+      {
+       "i": 132,
+       "recipe": "under_compressed_fader",
+       "segment_start": 441000,
+       "severity": "severe",
+       "song_id": "song_b"
+      },
+      {
+       "i": 117,
+       "recipe": "harsh_presence",
+       "segment_start": 441000,
+       "severity": "severe",
+       "song_id": "song_b"
+      },
+      {
+       "i": 105,
+       "recipe": "too_loud_level",
+       "segment_start": 441000,
+       "severity": "severe",
+       "song_id": "song_b"
+      }
+     ],
+     "type": "comp"
+    }
+   ],
+   "seed42|dim_balance=False": [
+    {
+     "members": [
+      {
+       "i": 34,
+       "recipe": "clean",
+       "segment_start": 441000,
+       "severity": "clean",
+       "song_id": "song_a"
+      },
+      {
+       "i": 38,
+       "recipe": "too_quiet_level",
+       "segment_start": 441000,
+       "severity": "mild",
+       "song_id": "song_a"
+      },
+      {
+       "i": 39,
+       "recipe": "too_quiet_level",
+       "segment_start": 441000,
+       "severity": "medium",
+       "song_id": "song_a"
+      },
+      {
+       "i": 40,
+       "recipe": "too_quiet_level",
+       "segment_start": 441000,
+       "severity": "severe",
+       "song_id": "song_a"
+      }
+     ],
+     "type": "ladder"
+    },
+    {
+     "members": [
+      {
+       "i": 102,
+       "recipe": "clean",
+       "segment_start": 441000,
+       "severity": "clean",
+       "song_id": "song_b"
+      },
+      {
+       "i": 120,
+       "recipe": "dull_air",
+       "segment_start": 441000,
+       "severity": "severe",
+       "song_id": "song_b"
+      },
+      {
+       "i": 108,
+       "recipe": "too_quiet_level",
+       "segment_start": 441000,
+       "severity": "severe",
+       "song_id": "song_b"
+      },
+      {
+       "i": 132,
+       "recipe": "under_compressed_fader",
+       "segment_start": 441000,
+       "severity": "severe",
+       "song_id": "song_b"
+      },
+      {
+       "i": 105,
+       "recipe": "too_loud_level",
+       "segment_start": 441000,
+       "severity": "severe",
+       "song_id": "song_b"
+      },
+      {
+       "i": 111,
+       "recipe": "muddy_clash",
+       "segment_start": 441000,
+       "severity": "severe",
+       "song_id": "song_b"
+      },
+      {
+       "i": 117,
+       "recipe": "harsh_presence",
+       "segment_start": 441000,
+       "severity": "severe",
+       "song_id": "song_b"
+      },
+      {
+       "i": 126,
+       "recipe": "too_dry_band_contrast",
+       "segment_start": 441000,
+       "severity": "severe",
+       "song_id": "song_b"
+      }
+     ],
+     "type": "comp"
+    },
+    {
+     "members": [
+      {
+       "i": 68,
+       "recipe": "clean",
+       "segment_start": 0,
+       "severity": "clean",
+       "song_id": "song_b"
+      },
+      {
+       "i": 93,
+       "recipe": "over_compressed",
+       "segment_start": 0,
+       "severity": "mild",
+       "song_id": "song_b"
+      },
+      {
+       "i": 94,
+       "recipe": "over_compressed",
+       "segment_start": 0,
+       "severity": "medium",
+       "song_id": "song_b"
+      },
+      {
+       "i": 95,
+       "recipe": "over_compressed",
+       "segment_start": 0,
+       "severity": "severe",
+       "song_id": "song_b"
+      }
+     ],
+     "type": "ladder"
+    },
+    {
+     "members": [
+      {
+       "i": 136,
+       "recipe": "clean",
+       "segment_start": 0,
+       "severity": "clean",
+       "song_id": "song_c"
+      },
+      {
+       "i": 164,
+       "recipe": "under_compressed_fader",
+       "segment_start": 0,
+       "severity": "mild",
+       "song_id": "song_c"
+      },
+      {
+       "i": 158,
+       "recipe": "too_dry_band_contrast",
+       "segment_start": 0,
+       "severity": "mild",
+       "song_id": "song_c"
+      },
+      {
+       "i": 155,
+       "recipe": "too_wet_quantity",
+       "segment_start": 0,
+       "severity": "mild",
+       "song_id": "song_c"
+      },
+      {
+       "i": 149,
+       "recipe": "harsh_presence",
+       "segment_start": 0,
+       "severity": "mild",
+       "song_id": "song_c"
+      },
+      {
+       "i": 143,
+       "recipe": "muddy_clash",
+       "segment_start": 0,
+       "severity": "mild",
+       "song_id": "song_c"
+      },
+      {
+       "i": 137,
+       "recipe": "too_loud_level",
+       "segment_start": 0,
+       "severity": "mild",
+       "song_id": "song_c"
+      },
+      {
+       "i": 167,
+       "recipe": "masking_static",
+       "segment_start": 0,
+       "severity": "mild",
+       "song_id": "song_c"
+      }
+     ],
+     "type": "comp"
+    },
+    {
+     "members": [
+      {
+       "i": 0,
+       "recipe": "clean",
+       "segment_start": 0,
+       "severity": "clean",
+       "song_id": "song_a"
+      },
+      {
+       "i": 25,
+       "recipe": "over_compressed",
+       "segment_start": 0,
+       "severity": "mild",
+       "song_id": "song_a"
+      },
+      {
+       "i": 4,
+       "recipe": "too_quiet_level",
+       "segment_start": 0,
+       "severity": "mild",
+       "song_id": "song_a"
+      },
+      {
+       "i": 22,
+       "recipe": "too_dry_band_contrast",
+       "segment_start": 0,
+       "severity": "mild",
+       "song_id": "song_a"
+      },
+      {
+       "i": 19,
+       "recipe": "too_wet_quantity",
+       "segment_start": 0,
+       "severity": "mild",
+       "song_id": "song_a"
+      },
+      {
+       "i": 31,
+       "recipe": "masking_static",
+       "segment_start": 0,
+       "severity": "mild",
+       "song_id": "song_a"
+      },
+      {
+       "i": 1,
+       "recipe": "too_loud_level",
+       "segment_start": 0,
+       "severity": "mild",
+       "song_id": "song_a"
+      },
+      {
+       "i": 16,
+       "recipe": "dull_air",
+       "segment_start": 0,
+       "severity": "mild",
+       "song_id": "song_a"
+      }
+     ],
+     "type": "comp"
+    },
+    {
+     "members": [
+      {
+       "i": 170,
+       "recipe": "clean",
+       "segment_start": 441000,
+       "severity": "clean",
+       "song_id": "song_c"
+      },
+      {
+       "i": 200,
+       "recipe": "under_compressed_fader",
+       "segment_start": 441000,
+       "severity": "severe",
+       "song_id": "song_c"
+      },
+      {
+       "i": 203,
+       "recipe": "masking_static",
+       "segment_start": 441000,
+       "severity": "severe",
+       "song_id": "song_c"
+      },
+      {
+       "i": 182,
+       "recipe": "thin_body_deficit",
+       "segment_start": 441000,
+       "severity": "severe",
+       "song_id": "song_c"
+      },
+      {
+       "i": 188,
+       "recipe": "dull_air",
+       "segment_start": 441000,
+       "severity": "severe",
+       "song_id": "song_c"
+      },
+      {
+       "i": 179,
+       "recipe": "muddy_clash",
+       "segment_start": 441000,
+       "severity": "severe",
+       "song_id": "song_c"
+      },
+      {
+       "i": 185,
+       "recipe": "harsh_presence",
+       "segment_start": 441000,
+       "severity": "severe",
+       "song_id": "song_c"
+      },
+      {
+       "i": 173,
+       "recipe": "too_loud_level",
+       "segment_start": 441000,
+       "severity": "severe",
+       "song_id": "song_c"
+      }
+     ],
+     "type": "comp"
+    }
+   ],
+   "seed42|dim_balance=True": [
+    {
+     "members": [
+      {
+       "i": 102,
+       "recipe": "clean",
+       "segment_start": 441000,
+       "severity": "clean",
+       "song_id": "song_b"
+      },
+      {
+       "i": 107,
+       "recipe": "too_quiet_level",
+       "segment_start": 441000,
+       "severity": "medium",
+       "song_id": "song_b"
+      },
+      {
+       "i": 131,
+       "recipe": "under_compressed_fader",
+       "segment_start": 441000,
+       "severity": "medium",
+       "song_id": "song_b"
+      },
+      {
+       "i": 104,
+       "recipe": "too_loud_level",
+       "segment_start": 441000,
+       "severity": "medium",
+       "song_id": "song_b"
+      },
+      {
+       "i": 134,
+       "recipe": "masking_static",
+       "segment_start": 441000,
+       "severity": "medium",
+       "song_id": "song_b"
+      },
+      {
+       "i": 116,
+       "recipe": "harsh_presence",
+       "segment_start": 441000,
+       "severity": "medium",
+       "song_id": "song_b"
+      },
+      {
+       "i": 128,
+       "recipe": "over_compressed",
+       "segment_start": 441000,
+       "severity": "medium",
+       "song_id": "song_b"
+      },
+      {
+       "i": 122,
+       "recipe": "too_wet_quantity",
+       "segment_start": 441000,
+       "severity": "medium",
+       "song_id": "song_b"
+      }
+     ],
+     "type": "comp"
+    },
+    {
+     "members": [
+      {
+       "i": 68,
+       "recipe": "clean",
+       "segment_start": 0,
+       "severity": "clean",
+       "song_id": "song_b"
+      },
+      {
+       "i": 90,
+       "recipe": "too_dry_band_contrast",
+       "segment_start": 0,
+       "severity": "mild",
+       "song_id": "song_b"
+      },
+      {
+       "i": 99,
+       "recipe": "masking_static",
+       "segment_start": 0,
+       "severity": "mild",
+       "song_id": "song_b"
+      },
+      {
+       "i": 84,
+       "recipe": "dull_air",
+       "segment_start": 0,
+       "severity": "mild",
+       "song_id": "song_b"
+      },
+      {
+       "i": 69,
+       "recipe": "too_loud_level",
+       "segment_start": 0,
+       "severity": "mild",
+       "song_id": "song_b"
+      },
+      {
+       "i": 72,
+       "recipe": "too_quiet_level",
+       "segment_start": 0,
+       "severity": "mild",
+       "song_id": "song_b"
+      },
+      {
+       "i": 75,
+       "recipe": "muddy_clash",
+       "segment_start": 0,
+       "severity": "mild",
+       "song_id": "song_b"
+      },
+      {
+       "i": 96,
+       "recipe": "under_compressed_fader",
+       "segment_start": 0,
+       "severity": "mild",
+       "song_id": "song_b"
+      }
+     ],
+     "type": "comp"
+    },
+    {
+     "members": [
+      {
+       "i": 136,
+       "recipe": "clean",
+       "segment_start": 0,
+       "severity": "clean",
+       "song_id": "song_c"
+      },
+      {
+       "i": 164,
+       "recipe": "under_compressed_fader",
+       "segment_start": 0,
+       "severity": "mild",
+       "song_id": "song_c"
+      },
+      {
+       "i": 140,
+       "recipe": "too_quiet_level",
+       "segment_start": 0,
+       "severity": "mild",
+       "song_id": "song_c"
+      },
+      {
+       "i": 167,
+       "recipe": "masking_static",
+       "segment_start": 0,
+       "severity": "mild",
+       "song_id": "song_c"
+      },
+      {
+       "i": 143,
+       "recipe": "muddy_clash",
+       "segment_start": 0,
+       "severity": "mild",
+       "song_id": "song_c"
+      },
+      {
+       "i": 137,
+       "recipe": "too_loud_level",
+       "segment_start": 0,
+       "severity": "mild",
+       "song_id": "song_c"
+      },
+      {
+       "i": 149,
+       "recipe": "harsh_presence",
+       "segment_start": 0,
+       "severity": "mild",
+       "song_id": "song_c"
+      },
+      {
+       "i": 152,
+       "recipe": "dull_air",
+       "segment_start": 0,
+       "severity": "mild",
+       "song_id": "song_c"
+      }
+     ],
+     "type": "comp"
+    },
+    {
+     "members": [
+      {
+       "i": 170,
+       "recipe": "clean",
+       "segment_start": 441000,
+       "severity": "clean",
+       "song_id": "song_c"
+      },
+      {
+       "i": 180,
+       "recipe": "thin_body_deficit",
+       "segment_start": 441000,
+       "severity": "mild",
+       "song_id": "song_c"
+      },
+      {
+       "i": 181,
+       "recipe": "thin_body_deficit",
+       "segment_start": 441000,
+       "severity": "medium",
+       "song_id": "song_c"
+      },
+      {
+       "i": 182,
+       "recipe": "thin_body_deficit",
+       "segment_start": 441000,
+       "severity": "severe",
+       "song_id": "song_c"
+      }
+     ],
+     "type": "ladder"
+    },
+    {
+     "members": [
+      {
+       "i": 34,
+       "recipe": "clean",
+       "segment_start": 441000,
+       "severity": "clean",
+       "song_id": "song_a"
+      },
+      {
+       "i": 67,
+       "recipe": "masking_static",
+       "segment_start": 441000,
+       "severity": "severe",
+       "song_id": "song_a"
+      },
+      {
+       "i": 49,
+       "recipe": "harsh_presence",
+       "segment_start": 441000,
+       "severity": "severe",
+       "song_id": "song_a"
+      },
+      {
+       "i": 55,
+       "recipe": "too_wet_quantity",
+       "segment_start": 441000,
+       "severity": "severe",
+       "song_id": "song_a"
+      },
+      {
+       "i": 58,
+       "recipe": "too_dry_band_contrast",
+       "segment_start": 441000,
+       "severity": "severe",
+       "song_id": "song_a"
+      },
+      {
+       "i": 37,
+       "recipe": "too_loud_level",
+       "segment_start": 441000,
+       "severity": "severe",
+       "song_id": "song_a"
+      },
+      {
+       "i": 46,
+       "recipe": "thin_body_deficit",
+       "segment_start": 441000,
+       "severity": "severe",
+       "song_id": "song_a"
+      },
+      {
+       "i": 40,
+       "recipe": "too_quiet_level",
+       "segment_start": 441000,
+       "severity": "severe",
+       "song_id": "song_a"
+      }
+     ],
+     "type": "comp"
+    },
+    {
+     "members": [
+      {
+       "i": 0,
+       "recipe": "clean",
+       "segment_start": 0,
+       "severity": "clean",
+       "song_id": "song_a"
+      },
+      {
+       "i": 1,
+       "recipe": "too_loud_level",
+       "segment_start": 0,
+       "severity": "mild",
+       "song_id": "song_a"
+      },
+      {
+       "i": 13,
+       "recipe": "harsh_presence",
+       "segment_start": 0,
+       "severity": "mild",
+       "song_id": "song_a"
+      },
+      {
+       "i": 31,
+       "recipe": "masking_static",
+       "segment_start": 0,
+       "severity": "mild",
+       "song_id": "song_a"
+      },
+      {
+       "i": 19,
+       "recipe": "too_wet_quantity",
+       "segment_start": 0,
+       "severity": "mild",
+       "song_id": "song_a"
+      },
+      {
+       "i": 16,
+       "recipe": "dull_air",
+       "segment_start": 0,
+       "severity": "mild",
+       "song_id": "song_a"
+      },
+      {
+       "i": 4,
+       "recipe": "too_quiet_level",
+       "segment_start": 0,
+       "severity": "mild",
+       "song_id": "song_a"
+      },
+      {
+       "i": 28,
+       "recipe": "under_compressed_fader",
+       "segment_start": 0,
+       "severity": "mild",
+       "song_id": "song_a"
+      }
+     ],
+     "type": "comp"
+    }
+   ]
+  },
+  "n_records": 204,
+  "ranking_pairs": {
+   "muddy_tone_song_a": {
+    "members": [
+     {
+      "dimension": "clean",
+      "recipe": "clean",
+      "segment_start": 0,
+      "severity": "clean",
+      "song_id": "song_a",
+      "stem": "vocals"
+     }
+    ],
+    "pairs": [],
+    "ranks": [
+     0
+    ]
+   }
+  },
+  "records": [
+   {
+    "dimension": "clean",
+    "recipe": "clean",
+    "segment_start": 0,
+    "severity": "clean",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_loud",
+    "recipe": "too_loud_level",
+    "segment_start": 0,
+    "severity": "mild",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_loud",
+    "recipe": "too_loud_level",
+    "segment_start": 0,
+    "severity": "medium",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_loud",
+    "recipe": "too_loud_level",
+    "segment_start": 0,
+    "severity": "severe",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_quiet",
+    "recipe": "too_quiet_level",
+    "segment_start": 0,
+    "severity": "mild",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_quiet",
+    "recipe": "too_quiet_level",
+    "segment_start": 0,
+    "severity": "medium",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_quiet",
+    "recipe": "too_quiet_level",
+    "segment_start": 0,
+    "severity": "severe",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "muddy",
+    "recipe": "muddy_clash",
+    "segment_start": 0,
+    "severity": "mild",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "muddy",
+    "recipe": "muddy_clash",
+    "segment_start": 0,
+    "severity": "medium",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "muddy",
+    "recipe": "muddy_clash",
+    "segment_start": 0,
+    "severity": "severe",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "thin",
+    "recipe": "thin_body_deficit",
+    "segment_start": 0,
+    "severity": "mild",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "thin",
+    "recipe": "thin_body_deficit",
+    "segment_start": 0,
+    "severity": "medium",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "thin",
+    "recipe": "thin_body_deficit",
+    "segment_start": 0,
+    "severity": "severe",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "harsh",
+    "recipe": "harsh_presence",
+    "segment_start": 0,
+    "severity": "mild",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "harsh",
+    "recipe": "harsh_presence",
+    "segment_start": 0,
+    "severity": "medium",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "harsh",
+    "recipe": "harsh_presence",
+    "segment_start": 0,
+    "severity": "severe",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "dull",
+    "recipe": "dull_air",
+    "segment_start": 0,
+    "severity": "mild",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "dull",
+    "recipe": "dull_air",
+    "segment_start": 0,
+    "severity": "medium",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "dull",
+    "recipe": "dull_air",
+    "segment_start": 0,
+    "severity": "severe",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_wet",
+    "recipe": "too_wet_quantity",
+    "segment_start": 0,
+    "severity": "mild",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_wet",
+    "recipe": "too_wet_quantity",
+    "segment_start": 0,
+    "severity": "medium",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_wet",
+    "recipe": "too_wet_quantity",
+    "segment_start": 0,
+    "severity": "severe",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_dry",
+    "recipe": "too_dry_band_contrast",
+    "segment_start": 0,
+    "severity": "mild",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_dry",
+    "recipe": "too_dry_band_contrast",
+    "segment_start": 0,
+    "severity": "medium",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_dry",
+    "recipe": "too_dry_band_contrast",
+    "segment_start": 0,
+    "severity": "severe",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "over_compressed",
+    "recipe": "over_compressed",
+    "segment_start": 0,
+    "severity": "mild",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "over_compressed",
+    "recipe": "over_compressed",
+    "segment_start": 0,
+    "severity": "medium",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "over_compressed",
+    "recipe": "over_compressed",
+    "segment_start": 0,
+    "severity": "severe",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "under_compressed",
+    "recipe": "under_compressed_fader",
+    "segment_start": 0,
+    "severity": "mild",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "under_compressed",
+    "recipe": "under_compressed_fader",
+    "segment_start": 0,
+    "severity": "medium",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "under_compressed",
+    "recipe": "under_compressed_fader",
+    "segment_start": 0,
+    "severity": "severe",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "masking",
+    "recipe": "masking_static",
+    "segment_start": 0,
+    "severity": "mild",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "masking",
+    "recipe": "masking_static",
+    "segment_start": 0,
+    "severity": "medium",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "masking",
+    "recipe": "masking_static",
+    "segment_start": 0,
+    "severity": "severe",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "clean",
+    "recipe": "clean",
+    "segment_start": 441000,
+    "severity": "clean",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_loud",
+    "recipe": "too_loud_level",
+    "segment_start": 441000,
+    "severity": "mild",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_loud",
+    "recipe": "too_loud_level",
+    "segment_start": 441000,
+    "severity": "medium",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_loud",
+    "recipe": "too_loud_level",
+    "segment_start": 441000,
+    "severity": "severe",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_quiet",
+    "recipe": "too_quiet_level",
+    "segment_start": 441000,
+    "severity": "mild",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_quiet",
+    "recipe": "too_quiet_level",
+    "segment_start": 441000,
+    "severity": "medium",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_quiet",
+    "recipe": "too_quiet_level",
+    "segment_start": 441000,
+    "severity": "severe",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "muddy",
+    "recipe": "muddy_clash",
+    "segment_start": 441000,
+    "severity": "mild",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "muddy",
+    "recipe": "muddy_clash",
+    "segment_start": 441000,
+    "severity": "medium",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "muddy",
+    "recipe": "muddy_clash",
+    "segment_start": 441000,
+    "severity": "severe",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "thin",
+    "recipe": "thin_body_deficit",
+    "segment_start": 441000,
+    "severity": "mild",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "thin",
+    "recipe": "thin_body_deficit",
+    "segment_start": 441000,
+    "severity": "medium",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "thin",
+    "recipe": "thin_body_deficit",
+    "segment_start": 441000,
+    "severity": "severe",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "harsh",
+    "recipe": "harsh_presence",
+    "segment_start": 441000,
+    "severity": "mild",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "harsh",
+    "recipe": "harsh_presence",
+    "segment_start": 441000,
+    "severity": "medium",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "harsh",
+    "recipe": "harsh_presence",
+    "segment_start": 441000,
+    "severity": "severe",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "dull",
+    "recipe": "dull_air",
+    "segment_start": 441000,
+    "severity": "mild",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "dull",
+    "recipe": "dull_air",
+    "segment_start": 441000,
+    "severity": "medium",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "dull",
+    "recipe": "dull_air",
+    "segment_start": 441000,
+    "severity": "severe",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_wet",
+    "recipe": "too_wet_quantity",
+    "segment_start": 441000,
+    "severity": "mild",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_wet",
+    "recipe": "too_wet_quantity",
+    "segment_start": 441000,
+    "severity": "medium",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_wet",
+    "recipe": "too_wet_quantity",
+    "segment_start": 441000,
+    "severity": "severe",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_dry",
+    "recipe": "too_dry_band_contrast",
+    "segment_start": 441000,
+    "severity": "mild",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_dry",
+    "recipe": "too_dry_band_contrast",
+    "segment_start": 441000,
+    "severity": "medium",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_dry",
+    "recipe": "too_dry_band_contrast",
+    "segment_start": 441000,
+    "severity": "severe",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "over_compressed",
+    "recipe": "over_compressed",
+    "segment_start": 441000,
+    "severity": "mild",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "over_compressed",
+    "recipe": "over_compressed",
+    "segment_start": 441000,
+    "severity": "medium",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "over_compressed",
+    "recipe": "over_compressed",
+    "segment_start": 441000,
+    "severity": "severe",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "under_compressed",
+    "recipe": "under_compressed_fader",
+    "segment_start": 441000,
+    "severity": "mild",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "under_compressed",
+    "recipe": "under_compressed_fader",
+    "segment_start": 441000,
+    "severity": "medium",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "under_compressed",
+    "recipe": "under_compressed_fader",
+    "segment_start": 441000,
+    "severity": "severe",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "masking",
+    "recipe": "masking_static",
+    "segment_start": 441000,
+    "severity": "mild",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "masking",
+    "recipe": "masking_static",
+    "segment_start": 441000,
+    "severity": "medium",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "masking",
+    "recipe": "masking_static",
+    "segment_start": 441000,
+    "severity": "severe",
+    "song_id": "song_a",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "clean",
+    "recipe": "clean",
+    "segment_start": 0,
+    "severity": "clean",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_loud",
+    "recipe": "too_loud_level",
+    "segment_start": 0,
+    "severity": "mild",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_loud",
+    "recipe": "too_loud_level",
+    "segment_start": 0,
+    "severity": "medium",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_loud",
+    "recipe": "too_loud_level",
+    "segment_start": 0,
+    "severity": "severe",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_quiet",
+    "recipe": "too_quiet_level",
+    "segment_start": 0,
+    "severity": "mild",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_quiet",
+    "recipe": "too_quiet_level",
+    "segment_start": 0,
+    "severity": "medium",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_quiet",
+    "recipe": "too_quiet_level",
+    "segment_start": 0,
+    "severity": "severe",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "muddy",
+    "recipe": "muddy_clash",
+    "segment_start": 0,
+    "severity": "mild",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "muddy",
+    "recipe": "muddy_clash",
+    "segment_start": 0,
+    "severity": "medium",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "muddy",
+    "recipe": "muddy_clash",
+    "segment_start": 0,
+    "severity": "severe",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "thin",
+    "recipe": "thin_body_deficit",
+    "segment_start": 0,
+    "severity": "mild",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "thin",
+    "recipe": "thin_body_deficit",
+    "segment_start": 0,
+    "severity": "medium",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "thin",
+    "recipe": "thin_body_deficit",
+    "segment_start": 0,
+    "severity": "severe",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "harsh",
+    "recipe": "harsh_presence",
+    "segment_start": 0,
+    "severity": "mild",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "harsh",
+    "recipe": "harsh_presence",
+    "segment_start": 0,
+    "severity": "medium",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "harsh",
+    "recipe": "harsh_presence",
+    "segment_start": 0,
+    "severity": "severe",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "dull",
+    "recipe": "dull_air",
+    "segment_start": 0,
+    "severity": "mild",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "dull",
+    "recipe": "dull_air",
+    "segment_start": 0,
+    "severity": "medium",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "dull",
+    "recipe": "dull_air",
+    "segment_start": 0,
+    "severity": "severe",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_wet",
+    "recipe": "too_wet_quantity",
+    "segment_start": 0,
+    "severity": "mild",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_wet",
+    "recipe": "too_wet_quantity",
+    "segment_start": 0,
+    "severity": "medium",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_wet",
+    "recipe": "too_wet_quantity",
+    "segment_start": 0,
+    "severity": "severe",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_dry",
+    "recipe": "too_dry_band_contrast",
+    "segment_start": 0,
+    "severity": "mild",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_dry",
+    "recipe": "too_dry_band_contrast",
+    "segment_start": 0,
+    "severity": "medium",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_dry",
+    "recipe": "too_dry_band_contrast",
+    "segment_start": 0,
+    "severity": "severe",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "over_compressed",
+    "recipe": "over_compressed",
+    "segment_start": 0,
+    "severity": "mild",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "over_compressed",
+    "recipe": "over_compressed",
+    "segment_start": 0,
+    "severity": "medium",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "over_compressed",
+    "recipe": "over_compressed",
+    "segment_start": 0,
+    "severity": "severe",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "under_compressed",
+    "recipe": "under_compressed_fader",
+    "segment_start": 0,
+    "severity": "mild",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "under_compressed",
+    "recipe": "under_compressed_fader",
+    "segment_start": 0,
+    "severity": "medium",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "under_compressed",
+    "recipe": "under_compressed_fader",
+    "segment_start": 0,
+    "severity": "severe",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "masking",
+    "recipe": "masking_static",
+    "segment_start": 0,
+    "severity": "mild",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "masking",
+    "recipe": "masking_static",
+    "segment_start": 0,
+    "severity": "medium",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "masking",
+    "recipe": "masking_static",
+    "segment_start": 0,
+    "severity": "severe",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "clean",
+    "recipe": "clean",
+    "segment_start": 441000,
+    "severity": "clean",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_loud",
+    "recipe": "too_loud_level",
+    "segment_start": 441000,
+    "severity": "mild",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_loud",
+    "recipe": "too_loud_level",
+    "segment_start": 441000,
+    "severity": "medium",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_loud",
+    "recipe": "too_loud_level",
+    "segment_start": 441000,
+    "severity": "severe",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_quiet",
+    "recipe": "too_quiet_level",
+    "segment_start": 441000,
+    "severity": "mild",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_quiet",
+    "recipe": "too_quiet_level",
+    "segment_start": 441000,
+    "severity": "medium",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_quiet",
+    "recipe": "too_quiet_level",
+    "segment_start": 441000,
+    "severity": "severe",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "muddy",
+    "recipe": "muddy_clash",
+    "segment_start": 441000,
+    "severity": "mild",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "muddy",
+    "recipe": "muddy_clash",
+    "segment_start": 441000,
+    "severity": "medium",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "muddy",
+    "recipe": "muddy_clash",
+    "segment_start": 441000,
+    "severity": "severe",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "thin",
+    "recipe": "thin_body_deficit",
+    "segment_start": 441000,
+    "severity": "mild",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "thin",
+    "recipe": "thin_body_deficit",
+    "segment_start": 441000,
+    "severity": "medium",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "thin",
+    "recipe": "thin_body_deficit",
+    "segment_start": 441000,
+    "severity": "severe",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "harsh",
+    "recipe": "harsh_presence",
+    "segment_start": 441000,
+    "severity": "mild",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "harsh",
+    "recipe": "harsh_presence",
+    "segment_start": 441000,
+    "severity": "medium",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "harsh",
+    "recipe": "harsh_presence",
+    "segment_start": 441000,
+    "severity": "severe",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "dull",
+    "recipe": "dull_air",
+    "segment_start": 441000,
+    "severity": "mild",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "dull",
+    "recipe": "dull_air",
+    "segment_start": 441000,
+    "severity": "medium",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "dull",
+    "recipe": "dull_air",
+    "segment_start": 441000,
+    "severity": "severe",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_wet",
+    "recipe": "too_wet_quantity",
+    "segment_start": 441000,
+    "severity": "mild",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_wet",
+    "recipe": "too_wet_quantity",
+    "segment_start": 441000,
+    "severity": "medium",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_wet",
+    "recipe": "too_wet_quantity",
+    "segment_start": 441000,
+    "severity": "severe",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_dry",
+    "recipe": "too_dry_band_contrast",
+    "segment_start": 441000,
+    "severity": "mild",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_dry",
+    "recipe": "too_dry_band_contrast",
+    "segment_start": 441000,
+    "severity": "medium",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_dry",
+    "recipe": "too_dry_band_contrast",
+    "segment_start": 441000,
+    "severity": "severe",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "over_compressed",
+    "recipe": "over_compressed",
+    "segment_start": 441000,
+    "severity": "mild",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "over_compressed",
+    "recipe": "over_compressed",
+    "segment_start": 441000,
+    "severity": "medium",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "over_compressed",
+    "recipe": "over_compressed",
+    "segment_start": 441000,
+    "severity": "severe",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "under_compressed",
+    "recipe": "under_compressed_fader",
+    "segment_start": 441000,
+    "severity": "mild",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "under_compressed",
+    "recipe": "under_compressed_fader",
+    "segment_start": 441000,
+    "severity": "medium",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "under_compressed",
+    "recipe": "under_compressed_fader",
+    "segment_start": 441000,
+    "severity": "severe",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "masking",
+    "recipe": "masking_static",
+    "segment_start": 441000,
+    "severity": "mild",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "masking",
+    "recipe": "masking_static",
+    "segment_start": 441000,
+    "severity": "medium",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "masking",
+    "recipe": "masking_static",
+    "segment_start": 441000,
+    "severity": "severe",
+    "song_id": "song_b",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "clean",
+    "recipe": "clean",
+    "segment_start": 0,
+    "severity": "clean",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_loud",
+    "recipe": "too_loud_level",
+    "segment_start": 0,
+    "severity": "mild",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_loud",
+    "recipe": "too_loud_level",
+    "segment_start": 0,
+    "severity": "medium",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_loud",
+    "recipe": "too_loud_level",
+    "segment_start": 0,
+    "severity": "severe",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_quiet",
+    "recipe": "too_quiet_level",
+    "segment_start": 0,
+    "severity": "mild",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_quiet",
+    "recipe": "too_quiet_level",
+    "segment_start": 0,
+    "severity": "medium",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_quiet",
+    "recipe": "too_quiet_level",
+    "segment_start": 0,
+    "severity": "severe",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "muddy",
+    "recipe": "muddy_clash",
+    "segment_start": 0,
+    "severity": "mild",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "muddy",
+    "recipe": "muddy_clash",
+    "segment_start": 0,
+    "severity": "medium",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "muddy",
+    "recipe": "muddy_clash",
+    "segment_start": 0,
+    "severity": "severe",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "thin",
+    "recipe": "thin_body_deficit",
+    "segment_start": 0,
+    "severity": "mild",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "thin",
+    "recipe": "thin_body_deficit",
+    "segment_start": 0,
+    "severity": "medium",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "thin",
+    "recipe": "thin_body_deficit",
+    "segment_start": 0,
+    "severity": "severe",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "harsh",
+    "recipe": "harsh_presence",
+    "segment_start": 0,
+    "severity": "mild",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "harsh",
+    "recipe": "harsh_presence",
+    "segment_start": 0,
+    "severity": "medium",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "harsh",
+    "recipe": "harsh_presence",
+    "segment_start": 0,
+    "severity": "severe",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "dull",
+    "recipe": "dull_air",
+    "segment_start": 0,
+    "severity": "mild",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "dull",
+    "recipe": "dull_air",
+    "segment_start": 0,
+    "severity": "medium",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "dull",
+    "recipe": "dull_air",
+    "segment_start": 0,
+    "severity": "severe",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_wet",
+    "recipe": "too_wet_quantity",
+    "segment_start": 0,
+    "severity": "mild",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_wet",
+    "recipe": "too_wet_quantity",
+    "segment_start": 0,
+    "severity": "medium",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_wet",
+    "recipe": "too_wet_quantity",
+    "segment_start": 0,
+    "severity": "severe",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_dry",
+    "recipe": "too_dry_band_contrast",
+    "segment_start": 0,
+    "severity": "mild",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_dry",
+    "recipe": "too_dry_band_contrast",
+    "segment_start": 0,
+    "severity": "medium",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_dry",
+    "recipe": "too_dry_band_contrast",
+    "segment_start": 0,
+    "severity": "severe",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "over_compressed",
+    "recipe": "over_compressed",
+    "segment_start": 0,
+    "severity": "mild",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "over_compressed",
+    "recipe": "over_compressed",
+    "segment_start": 0,
+    "severity": "medium",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "over_compressed",
+    "recipe": "over_compressed",
+    "segment_start": 0,
+    "severity": "severe",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "under_compressed",
+    "recipe": "under_compressed_fader",
+    "segment_start": 0,
+    "severity": "mild",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "under_compressed",
+    "recipe": "under_compressed_fader",
+    "segment_start": 0,
+    "severity": "medium",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "under_compressed",
+    "recipe": "under_compressed_fader",
+    "segment_start": 0,
+    "severity": "severe",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "masking",
+    "recipe": "masking_static",
+    "segment_start": 0,
+    "severity": "mild",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "masking",
+    "recipe": "masking_static",
+    "segment_start": 0,
+    "severity": "medium",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "masking",
+    "recipe": "masking_static",
+    "segment_start": 0,
+    "severity": "severe",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "clean",
+    "recipe": "clean",
+    "segment_start": 441000,
+    "severity": "clean",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_loud",
+    "recipe": "too_loud_level",
+    "segment_start": 441000,
+    "severity": "mild",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_loud",
+    "recipe": "too_loud_level",
+    "segment_start": 441000,
+    "severity": "medium",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_loud",
+    "recipe": "too_loud_level",
+    "segment_start": 441000,
+    "severity": "severe",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_quiet",
+    "recipe": "too_quiet_level",
+    "segment_start": 441000,
+    "severity": "mild",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_quiet",
+    "recipe": "too_quiet_level",
+    "segment_start": 441000,
+    "severity": "medium",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_quiet",
+    "recipe": "too_quiet_level",
+    "segment_start": 441000,
+    "severity": "severe",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "muddy",
+    "recipe": "muddy_clash",
+    "segment_start": 441000,
+    "severity": "mild",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "muddy",
+    "recipe": "muddy_clash",
+    "segment_start": 441000,
+    "severity": "medium",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "muddy",
+    "recipe": "muddy_clash",
+    "segment_start": 441000,
+    "severity": "severe",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "thin",
+    "recipe": "thin_body_deficit",
+    "segment_start": 441000,
+    "severity": "mild",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "thin",
+    "recipe": "thin_body_deficit",
+    "segment_start": 441000,
+    "severity": "medium",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "thin",
+    "recipe": "thin_body_deficit",
+    "segment_start": 441000,
+    "severity": "severe",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "harsh",
+    "recipe": "harsh_presence",
+    "segment_start": 441000,
+    "severity": "mild",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "harsh",
+    "recipe": "harsh_presence",
+    "segment_start": 441000,
+    "severity": "medium",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "harsh",
+    "recipe": "harsh_presence",
+    "segment_start": 441000,
+    "severity": "severe",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "dull",
+    "recipe": "dull_air",
+    "segment_start": 441000,
+    "severity": "mild",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "dull",
+    "recipe": "dull_air",
+    "segment_start": 441000,
+    "severity": "medium",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "dull",
+    "recipe": "dull_air",
+    "segment_start": 441000,
+    "severity": "severe",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_wet",
+    "recipe": "too_wet_quantity",
+    "segment_start": 441000,
+    "severity": "mild",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_wet",
+    "recipe": "too_wet_quantity",
+    "segment_start": 441000,
+    "severity": "medium",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_wet",
+    "recipe": "too_wet_quantity",
+    "segment_start": 441000,
+    "severity": "severe",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_dry",
+    "recipe": "too_dry_band_contrast",
+    "segment_start": 441000,
+    "severity": "mild",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_dry",
+    "recipe": "too_dry_band_contrast",
+    "segment_start": 441000,
+    "severity": "medium",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "too_dry",
+    "recipe": "too_dry_band_contrast",
+    "segment_start": 441000,
+    "severity": "severe",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "over_compressed",
+    "recipe": "over_compressed",
+    "segment_start": 441000,
+    "severity": "mild",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "over_compressed",
+    "recipe": "over_compressed",
+    "segment_start": 441000,
+    "severity": "medium",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "over_compressed",
+    "recipe": "over_compressed",
+    "segment_start": 441000,
+    "severity": "severe",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "under_compressed",
+    "recipe": "under_compressed_fader",
+    "segment_start": 441000,
+    "severity": "mild",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "under_compressed",
+    "recipe": "under_compressed_fader",
+    "segment_start": 441000,
+    "severity": "medium",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "under_compressed",
+    "recipe": "under_compressed_fader",
+    "segment_start": 441000,
+    "severity": "severe",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "masking",
+    "recipe": "masking_static",
+    "segment_start": 441000,
+    "severity": "mild",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "masking",
+    "recipe": "masking_static",
+    "segment_start": 441000,
+    "severity": "medium",
+    "song_id": "song_c",
+    "stem": "vocals"
+   },
+   {
+    "dimension": "masking",
+    "recipe": "masking_static",
+    "segment_start": 441000,
+    "severity": "severe",
+    "song_id": "song_c",
+    "stem": "vocals"
+   }
+  ],
+  "rediscovered": {
+   "seed0": {
+    "idxs": [
+     10,
+     24,
+     35,
+     37,
+     55,
+     64,
+     66,
+     72,
+     77,
+     91,
+     98,
+     103,
+     107,
+     122,
+     124,
+     129,
+     130,
+     136,
+     149,
+     154,
+     158,
+     180,
+     189,
+     194
+    ],
+    "spans": [
+     {
+      "members": [
+       10
+      ],
+      "type": "singleton"
+     },
+     {
+      "members": [
+       24
+      ],
+      "type": "singleton"
+     },
+     {
+      "members": [
+       35
+      ],
+      "type": "singleton"
+     },
+     {
+      "members": [
+       37
+      ],
+      "type": "singleton"
+     },
+     {
+      "members": [
+       55
+      ],
+      "type": "singleton"
+     },
+     {
+      "members": [
+       64
+      ],
+      "type": "singleton"
+     },
+     {
+      "members": [
+       66
+      ],
+      "type": "singleton"
+     },
+     {
+      "members": [
+       72
+      ],
+      "type": "singleton"
+     },
+     {
+      "members": [
+       77
+      ],
+      "type": "singleton"
+     },
+     {
+      "members": [
+       91
+      ],
+      "type": "singleton"
+     },
+     {
+      "members": [
+       98
+      ],
+      "type": "singleton"
+     },
+     {
+      "members": [
+       103
+      ],
+      "type": "singleton"
+     },
+     {
+      "members": [
+       107
+      ],
+      "type": "singleton"
+     },
+     {
+      "members": [
+       122
+      ],
+      "type": "singleton"
+     },
+     {
+      "members": [
+       124
+      ],
+      "type": "singleton"
+     },
+     {
+      "members": [
+       129
+      ],
+      "type": "singleton"
+     },
+     {
+      "members": [
+       130
+      ],
+      "type": "singleton"
+     },
+     {
+      "members": [
+       136
+      ],
+      "type": "singleton"
+     },
+     {
+      "members": [
+       149
+      ],
+      "type": "singleton"
+     },
+     {
+      "members": [
+       154
+      ],
+      "type": "singleton"
+     },
+     {
+      "members": [
+       158
+      ],
+      "type": "singleton"
+     },
+     {
+      "members": [
+       180
+      ],
+      "type": "singleton"
+     },
+     {
+      "members": [
+       189
+      ],
+      "type": "singleton"
+     },
+     {
+      "members": [
+       194
+      ],
+      "type": "singleton"
+     }
+    ]
+   },
+   "seed42": {
+    "idxs": [
+     6,
+     7,
+     8,
+     22,
+     23,
+     26,
+     28,
+     35,
+     55,
+     57,
+     59,
+     62,
+     70,
+     108,
+     129,
+     139,
+     151,
+     154,
+     163,
+     173,
+     188,
+     189,
+     200,
+     201
+    ],
+    "spans": [
+     {
+      "members": [
+       6
+      ],
+      "type": "singleton"
+     },
+     {
+      "members": [
+       7
+      ],
+      "type": "singleton"
+     },
+     {
+      "members": [
+       8
+      ],
+      "type": "singleton"
+     },
+     {
+      "members": [
+       22
+      ],
+      "type": "singleton"
+     },
+     {
+      "members": [
+       23
+      ],
+      "type": "singleton"
+     },
+     {
+      "members": [
+       26
+      ],
+      "type": "singleton"
+     },
+     {
+      "members": [
+       28
+      ],
+      "type": "singleton"
+     },
+     {
+      "members": [
+       35
+      ],
+      "type": "singleton"
+     },
+     {
+      "members": [
+       55
+      ],
+      "type": "singleton"
+     },
+     {
+      "members": [
+       57
+      ],
+      "type": "singleton"
+     },
+     {
+      "members": [
+       59
+      ],
+      "type": "singleton"
+     },
+     {
+      "members": [
+       62
+      ],
+      "type": "singleton"
+     },
+     {
+      "members": [
+       70
+      ],
+      "type": "singleton"
+     },
+     {
+      "members": [
+       108
+      ],
+      "type": "singleton"
+     },
+     {
+      "members": [
+       129
+      ],
+      "type": "singleton"
+     },
+     {
+      "members": [
+       139
+      ],
+      "type": "singleton"
+     },
+     {
+      "members": [
+       151
+      ],
+      "type": "singleton"
+     },
+     {
+      "members": [
+       154
+      ],
+      "type": "singleton"
+     },
+     {
+      "members": [
+       163
+      ],
+      "type": "singleton"
+     },
+     {
+      "members": [
+       173
+      ],
+      "type": "singleton"
+     },
+     {
+      "members": [
+       188
+      ],
+      "type": "singleton"
+     },
+     {
+      "members": [
+       189
+      ],
+      "type": "singleton"
+     },
+     {
+      "members": [
+       200
+      ],
+      "type": "singleton"
+     },
+     {
+      "members": [
+       201
+      ],
+      "type": "singleton"
+     }
+    ]
+   }
+  },
+  "sev_rank": {
+   "clean": 0,
+   "medium": 2,
+   "mild": 1,
+   "severe": 3
+  },
+  "siglip_targets": {
+   "issue": [
+    [
+     1.0,
+     -1.0,
+     -1.0,
+     -1.0,
+     -1.0,
+     1.0,
+     -1.0,
+     -1.0
+    ],
+    [
+     -1.0,
+     1.0,
+     1.0,
+     1.0,
+     -1.0,
+     -1.0,
+     1.0,
+     1.0
+    ],
+    [
+     -1.0,
+     1.0,
+     1.0,
+     1.0,
+     -1.0,
+     -1.0,
+     1.0,
+     1.0
+    ],
+    [
+     -1.0,
+     1.0,
+     1.0,
+     1.0,
+     -1.0,
+     -1.0,
+     1.0,
+     1.0
+    ],
+    [
+     -1.0,
+     -1.0,
+     -1.0,
+     -1.0,
+     1.0,
+     -1.0,
+     -1.0,
+     -1.0
+    ],
+    [
+     1.0,
+     -1.0,
+     -1.0,
+     -1.0,
+     -1.0,
+     1.0,
+     -1.0,
+     -1.0
+    ],
+    [
+     -1.0,
+     1.0,
+     1.0,
+     1.0,
+     -1.0,
+     -1.0,
+     1.0,
+     1.0
+    ],
+    [
+     -1.0,
+     1.0,
+     1.0,
+     1.0,
+     -1.0,
+     -1.0,
+     1.0,
+     1.0
+    ]
+   ],
+   "issue_severity": [
+    [
+     1.0,
+     -1.0,
+     -1.0,
+     -1.0,
+     -1.0,
+     1.0,
+     -1.0,
+     -1.0
+    ],
+    [
+     -1.0,
+     1.0,
+     -1.0,
+     -1.0,
+     -1.0,
+     -1.0,
+     1.0,
+     -1.0
+    ],
+    [
+     -1.0,
+     -1.0,
+     1.0,
+     -1.0,
+     -1.0,
+     -1.0,
+     -1.0,
+     1.0
+    ],
+    [
+     -1.0,
+     -1.0,
+     -1.0,
+     1.0,
+     -1.0,
+     -1.0,
+     -1.0,
+     -1.0
+    ],
+    [
+     -1.0,
+     -1.0,
+     -1.0,
+     -1.0,
+     1.0,
+     -1.0,
+     -1.0,
+     -1.0
+    ],
+    [
+     1.0,
+     -1.0,
+     -1.0,
+     -1.0,
+     -1.0,
+     1.0,
+     -1.0,
+     -1.0
+    ],
+    [
+     -1.0,
+     1.0,
+     -1.0,
+     -1.0,
+     -1.0,
+     -1.0,
+     1.0,
+     -1.0
+    ],
+    [
+     -1.0,
+     -1.0,
+     1.0,
+     -1.0,
+     -1.0,
+     -1.0,
+     -1.0,
+     1.0
+    ]
+   ],
+   "recipe_severity": [
+    [
+     1.0,
+     -1.0,
+     -1.0,
+     -1.0,
+     -1.0,
+     1.0,
+     -1.0,
+     -1.0
+    ],
+    [
+     -1.0,
+     1.0,
+     -1.0,
+     -1.0,
+     -1.0,
+     -1.0,
+     1.0,
+     -1.0
+    ],
+    [
+     -1.0,
+     -1.0,
+     1.0,
+     -1.0,
+     -1.0,
+     -1.0,
+     -1.0,
+     1.0
+    ],
+    [
+     -1.0,
+     -1.0,
+     -1.0,
+     1.0,
+     -1.0,
+     -1.0,
+     -1.0,
+     -1.0
+    ],
+    [
+     -1.0,
+     -1.0,
+     -1.0,
+     -1.0,
+     1.0,
+     -1.0,
+     -1.0,
+     -1.0
+    ],
+    [
+     1.0,
+     -1.0,
+     -1.0,
+     -1.0,
+     -1.0,
+     1.0,
+     -1.0,
+     -1.0
+    ],
+    [
+     -1.0,
+     1.0,
+     -1.0,
+     -1.0,
+     -1.0,
+     -1.0,
+     1.0,
+     -1.0
+    ],
+    [
+     -1.0,
+     -1.0,
+     1.0,
+     -1.0,
+     -1.0,
+     -1.0,
+     -1.0,
+     1.0
+    ]
+   ]
+  },
+  "state_keys": {
+   "issue": [
+    "clean",
+    "too_loud",
+    "too_loud",
+    "too_loud",
+    "too_quiet",
+    "clean",
+    "too_loud",
+    "too_loud"
+   ],
+   "issue_severity": [
+    [
+     "clean",
+     "clean"
+    ],
+    [
+     "too_loud",
+     "mild"
+    ],
+    [
+     "too_loud",
+     "medium"
+    ],
+    [
+     "too_loud",
+     "severe"
+    ],
+    [
+     "too_quiet",
+     "mild"
+    ],
+    [
+     "clean",
+     "clean"
+    ],
+    [
+     "too_loud",
+     "mild"
+    ],
+    [
+     "too_loud",
+     "medium"
+    ]
+   ],
+   "recipe_severity": [
+    [
+     "clean",
+     "clean"
+    ],
+    [
+     "too_loud_level",
+     "mild"
+    ],
+    [
+     "too_loud_level",
+     "medium"
+    ],
+    [
+     "too_loud_level",
+     "severe"
+    ],
+    [
+     "too_quiet_level",
+     "mild"
+    ],
+    [
+     "clean",
+     "clean"
+    ],
+    [
+     "too_loud_level",
+     "mild"
+    ],
+    [
+     "too_loud_level",
+     "medium"
+    ]
+   ],
+   "sample_records": [
+    {
+     "dimension": "clean",
+     "recipe": "clean",
+     "segment_start": 0,
+     "severity": "clean",
+     "song_id": "song_a",
+     "stem": "vocals"
+    },
+    {
+     "dimension": "too_loud",
+     "recipe": "too_loud_level",
+     "segment_start": 0,
+     "severity": "mild",
+     "song_id": "song_a",
+     "stem": "vocals"
+    },
+    {
+     "dimension": "too_loud",
+     "recipe": "too_loud_level",
+     "segment_start": 0,
+     "severity": "medium",
+     "song_id": "song_a",
+     "stem": "vocals"
+    },
+    {
+     "dimension": "too_loud",
+     "recipe": "too_loud_level",
+     "segment_start": 0,
+     "severity": "severe",
+     "song_id": "song_a",
+     "stem": "vocals"
+    },
+    {
+     "dimension": "too_quiet",
+     "recipe": "too_quiet_level",
+     "segment_start": 0,
+     "severity": "mild",
+     "song_id": "song_a",
+     "stem": "vocals"
+    },
+    {
+     "dimension": "clean",
+     "recipe": "clean",
+     "segment_start": 441000,
+     "severity": "clean",
+     "song_id": "song_a",
+     "stem": "vocals"
+    },
+    {
+     "dimension": "too_loud",
+     "recipe": "too_loud_level",
+     "segment_start": 441000,
+     "severity": "mild",
+     "song_id": "song_a",
+     "stem": "vocals"
+    },
+    {
+     "dimension": "too_loud",
+     "recipe": "too_loud_level",
+     "segment_start": 441000,
+     "severity": "medium",
+     "song_id": "song_a",
+     "stem": "vocals"
+    }
+   ]
+  }
+ },
+ "provenance": {
+  "environment": {
+   "numpy": "2.4.6",
+   "pedalboard": "0.9.23",
+   "platform": "macOS-14.2-arm64-arm-64bit-Mach-O",
+   "python": "3.13.14",
+   "scipy": "1.17.1",
+   "torch": "2.12.1"
+  },
+  "generated_from": "source research implementation",
+  "source_file_sha256": {
+   "mixstate/data/captions.py": "9cf2d18b483c27f299bdcc4ba6f2d42e056e8825d1b6c69b13c14f798115be2e",
+   "mixstate/data/eval_templates.py": "835de3fa13e4e1f148835f9124ebe3763371d0dc75d98288595183e41204b852",
+   "mixstate/data/frames.py": "ebed999c1dfeb2799f258b25c9af347923329dc1c54a99d9f89d657401963e4e",
+   "mixstate/dsp/__init__.py": "559f84fac506d3b124e53a7f8c5615f011973f8d0749ae45e295fe7b0b33e47e",
+   "mixstate/dsp/dull.py": "5b703285777d6385811153be4d82c10447bc35a4ed16dc188b3ed74825f18e4e",
+   "mixstate/dsp/eq.py": "755b67aad4fc196f6b62fd85f4a231ec62a2ed1cd2cefe4c1f42cb7ecc06e244",
+   "mixstate/dsp/harsh.py": "54f3f77afced91c4f9072a6274151125899f03586cb6026f7f24d2d0a54f266d",
+   "mixstate/dsp/masking.py": "e0f6343002702366ab5b8bda4c0085101b7a21ca345150c11efe27217c402a2c",
+   "mixstate/dsp/muddy.py": "ac48c30e0bb4bbf310d84241951f9b4c72d69f669932f9fa02285c1e3fae330c",
+   "mixstate/dsp/over_compressed.py": "f2820cb456e489393a6213911bb62ba8309719d4d459e97305441ac3714327e2",
+   "mixstate/dsp/thin.py": "365496266748068707c44085173ab0e158bae74a8eab4902bd7f9199384fe97c",
+   "mixstate/dsp/too_dry.py": "7e99a18c4c41f3893891611c2727fd492af9c8fcc9db0f701cf6ab9887a0ab20",
+   "mixstate/dsp/too_loud.py": "ca22f0cb35ea92a2054d1edb2cde8ccd25361ded4db659eaea389ba48086ee23",
+   "mixstate/dsp/too_quiet.py": "1b634da0dc23685839cbe1a536aa51fa4c6c3160cea0ae7c0b438af5c66771c4",
+   "mixstate/dsp/too_wet.py": "72b3de588cd208113b9a2de8670dd09d25759ff6374aa735cc6670808086b6e0",
+   "mixstate/dsp/under_compressed.py": "56dec720181138200a30cd777fb613314660ba2dd6c6d8ee91607391aeb3a01e",
+   "mixstate/dsp/utils.py": "750c7368f4d42032c8d211d512bc914938058cb17a0c27753b7436c64b38740e",
+   "mixstate/models/backbone.py": "53f0279f2b1ba2fca8aebd71052e73eefafbb6d699e8157ac36c0f72a0f45f82",
+   "mixstate/models/fusion.py": "32c0b6979902e67aac74537c150599ada29b51a003aae604b51ca2af0d515048",
+   "scripts/build_frame_captions.py": "6b343dd00cee1ebd84742716e0c95760e2e7604d54fd6c851ac519c0fdde3183",
+   "scripts/eval4_common.py": "9fa0dced368f4099009b99b5d4922328fe45893fe87038d82f53c920d4304a5f",
+   "scripts/eval4d_selection.py": "d7394f3cc8b9ce6879d225e2c93f6becdb1426074b8c501191f0138b9e9f7ae2",
+   "scripts/eval_dry2wet.py": "4469f21263ba434084ba066280f746b3b4893bc1b75719bc7504bfafe51e3ddd",
+   "scripts/eval_mixjudge.py": "4aec41cff83bb75cac45ff21b6cfc32167009aa5434c41cfb3a26452af59b04a",
+   "scripts/train_structured.py": "752305a581f5080f628d2067c2063a1c16735d48ac9dc15c35325f52b9e24f45"
+  },
+  "source_files_missing": [],
+  "source_git": {
+   "commit": "f65f5966430fd5ee96818013eac528825b010cdc",
+   "dirty_paths": [
+    "?? artifacts/mixjudge_netlify_bundle/audio/",
+    "?? docs/PUBLIC_REPO_REBUILD_PLAN.md",
+    "?? scripts/recover_eval4d_demo_audio.py"
+   ]
+  },
+  "source_repository": "/Users/jasonho/Desktop/CLAP"
+ }
+}

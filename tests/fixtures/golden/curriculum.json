@@ -1,0 +1,3438 @@
+{
+ "golden": {
+  "anchors": {
+   "dull": "The lead vocal sounds dull.",
+   "harsh": "The lead vocal sounds harsh.",
+   "masking": "The lead vocal is masked.",
+   "muddy": "The lead vocal sounds muddy.",
+   "over_compressed": "The lead vocal is overcompressed.",
+   "thin": "The lead vocal sounds thin.",
+   "too_dry": "The lead vocal is too dry.",
+   "too_loud": "The lead vocal is too loud.",
+   "too_quiet": "The lead vocal is too quiet.",
+   "too_wet": "The lead vocal is drowned in reverb.",
+   "under_compressed": "The lead vocal's dynamics are uncontrolled."
+  },
+  "axis": {
+   "dull": 2,
+   "harsh": 2,
+   "muddy": 1,
+   "over_compressed": 4,
+   "thin": 1,
+   "too_dry": 3,
+   "too_loud": 0,
+   "too_quiet": 0,
+   "too_wet": 3,
+   "under_compressed": 4
+  },
+  "caption_for": [
+   {
+    "caption": "The vocal sounds slightly excessively loud.",
+    "record": {
+     "dimension": "too_loud",
+     "recipe": "too_loud_r1",
+     "segment_start": 0,
+     "severity": "mild",
+     "song_id": "fixture_song_a"
+    }
+   },
+   {
+    "caption": "The vocal sounds way out in front of everything else.",
+    "record": {
+     "dimension": "too_loud",
+     "recipe": "too_loud_r1",
+     "segment_start": 0,
+     "severity": "medium",
+     "song_id": "fixture_song_a"
+    }
+   },
+   {
+    "caption": "The lead vocal sounds severely too loud.",
+    "record": {
+     "dimension": "too_loud",
+     "recipe": "too_loud_r1",
+     "segment_start": 0,
+     "severity": "severe",
+     "song_id": "fixture_song_a"
+    }
+   },
+   {
+    "caption": "The lead vocal sounds slightly too quiet.",
+    "record": {
+     "dimension": "too_quiet",
+     "recipe": "too_quiet_r1",
+     "segment_start": 0,
+     "severity": "mild",
+     "song_id": "fixture_song_a"
+    }
+   },
+   {
+    "caption": "The lead vocal is clearly buried in the mix.",
+    "record": {
+     "dimension": "too_quiet",
+     "recipe": "too_quiet_r1",
+     "segment_start": 0,
+     "severity": "medium",
+     "song_id": "fixture_song_a"
+    }
+   },
+   {
+    "caption": "The vocal is severely buried in the mix.",
+    "record": {
+     "dimension": "too_quiet",
+     "recipe": "too_quiet_r1",
+     "segment_start": 0,
+     "severity": "severe",
+     "song_id": "fixture_song_a"
+    }
+   },
+   {
+    "caption": "The singer is slightly muddy in the low mids.",
+    "record": {
+     "dimension": "muddy",
+     "recipe": "muddy_r1",
+     "segment_start": 0,
+     "severity": "mild",
+     "song_id": "fixture_song_a"
+    }
+   },
+   {
+    "caption": "The singer is muddy in the low mids.",
+    "record": {
+     "dimension": "muddy",
+     "recipe": "muddy_r1",
+     "segment_start": 0,
+     "severity": "medium",
+     "song_id": "fixture_song_a"
+    }
+   },
+   {
+    "caption": "The lead vocal is severely muddy.",
+    "record": {
+     "dimension": "muddy",
+     "recipe": "muddy_r1",
+     "segment_start": 0,
+     "severity": "severe",
+     "song_id": "fixture_song_a"
+    }
+   },
+   {
+    "caption": "The voice sounds weedy.",
+    "record": {
+     "dimension": "thin",
+     "recipe": "thin_r1",
+     "segment_start": 0,
+     "severity": "mild",
+     "song_id": "fixture_song_a"
+    }
+   },
+   {
+    "caption": "The vocal sounds thin.",
+    "record": {
+     "dimension": "thin",
+     "recipe": "thin_r1",
+     "segment_start": 0,
+     "severity": "medium",
+     "song_id": "fixture_song_a"
+    }
+   },
+   {
+    "caption": "The lead vocal is severely hollow down low.",
+    "record": {
+     "dimension": "thin",
+     "recipe": "thin_r1",
+     "segment_start": 0,
+     "severity": "severe",
+     "song_id": "fixture_song_a"
+    }
+   },
+   {
+    "caption": "The lead vocal is piercing up top.",
+    "record": {
+     "dimension": "harsh",
+     "recipe": "harsh_r1",
+     "segment_start": 0,
+     "severity": "mild",
+     "song_id": "fixture_song_a"
+    }
+   },
+   {
+    "caption": "The vocal sounds harsh.",
+    "record": {
+     "dimension": "harsh",
+     "recipe": "harsh_r1",
+     "segment_start": 0,
+     "severity": "medium",
+     "song_id": "fixture_song_a"
+    }
+   },
+   {
+    "caption": "The singer sounds piercing up top.",
+    "record": {
+     "dimension": "harsh",
+     "recipe": "harsh_r1",
+     "segment_start": 0,
+     "severity": "severe",
+     "song_id": "fixture_song_a"
+    }
+   },
+   {
+    "caption": "The lead vocal sounds slightly dark and lidded up top.",
+    "record": {
+     "dimension": "dull",
+     "recipe": "dull_r1",
+     "segment_start": 0,
+     "severity": "mild",
+     "song_id": "fixture_song_a"
+    }
+   },
+   {
+    "caption": "The voice is dark and lidded up top.",
+    "record": {
+     "dimension": "dull",
+     "recipe": "dull_r1",
+     "segment_start": 0,
+     "severity": "medium",
+     "song_id": "fixture_song_a"
+    }
+   },
+   {
+    "caption": "The singer sounds lacking air.",
+    "record": {
+     "dimension": "dull",
+     "recipe": "dull_r1",
+     "segment_start": 0,
+     "severity": "severe",
+     "song_id": "fixture_song_a"
+    }
+   },
+   {
+    "caption": "The lead vocal is slightly drowned in reverb.",
+    "record": {
+     "dimension": "too_wet",
+     "recipe": "too_wet_r1",
+     "segment_start": 0,
+     "severity": "mild",
+     "song_id": "fixture_song_a"
+    }
+   },
+   {
+    "caption": "The singer sounds clearly washed out.",
+    "record": {
+     "dimension": "too_wet",
+     "recipe": "too_wet_r1",
+     "segment_start": 0,
+     "severity": "medium",
+     "song_id": "fixture_song_a"
+    }
+   },
+   {
+    "caption": "The singer is completely drowned in reverb.",
+    "record": {
+     "dimension": "too_wet",
+     "recipe": "too_wet_r1",
+     "segment_start": 0,
+     "severity": "severe",
+     "song_id": "fixture_song_a"
+    }
+   },
+   {
+    "caption": "The vocal sounds a bit disconnected from the room.",
+    "record": {
+     "dimension": "too_dry",
+     "recipe": "too_dry_r1",
+     "segment_start": 0,
+     "severity": "mild",
+     "song_id": "fixture_song_a"
+    }
+   },
+   {
+    "caption": "The singer sounds noticeably disconnected from the room.",
+    "record": {
+     "dimension": "too_dry",
+     "recipe": "too_dry_r1",
+     "segment_start": 0,
+     "severity": "medium",
+     "song_id": "fixture_song_a"
+    }
+   },
+   {
+    "caption": "The voice sounds disconnected from the room.",
+    "record": {
+     "dimension": "too_dry",
+     "recipe": "too_dry_r1",
+     "segment_start": 0,
+     "severity": "severe",
+     "song_id": "fixture_song_a"
+    }
+   },
+   {
+    "caption": "The voice is crushed flat with no dynamics left.",
+    "record": {
+     "dimension": "over_compressed",
+     "recipe": "over_compressed_r1",
+     "segment_start": 0,
+     "severity": "mild",
+     "song_id": "fixture_song_a"
+    }
+   },
+   {
+    "caption": "The singer is airless from being squeezed so hard.",
+    "record": {
+     "dimension": "over_compressed",
+     "recipe": "over_compressed_r1",
+     "segment_start": 0,
+     "severity": "medium",
+     "song_id": "fixture_song_a"
+    }
+   },
+   {
+    "caption": "The lead vocal sounds stuck at one flat level with no life to it.",
+    "record": {
+     "dimension": "over_compressed",
+     "recipe": "over_compressed_r1",
+     "segment_start": 0,
+     "severity": "severe",
+     "song_id": "fixture_song_a"
+    }
+   },
+   {
+    "caption": "The vocal sounds slightly uneven.",
+    "record": {
+     "dimension": "under_compressed",
+     "recipe": "under_compressed_r1",
+     "segment_start": 0,
+     "severity": "mild",
+     "song_id": "fixture_song_a"
+    }
+   },
+   {
+    "caption": "The voice sounds all over the place from note to note.",
+    "record": {
+     "dimension": "under_compressed",
+     "recipe": "under_compressed_r1",
+     "segment_start": 0,
+     "severity": "medium",
+     "song_id": "fixture_song_a"
+    }
+   },
+   {
+    "caption": "The vocal sounds wildly inconsistent between loud and soft.",
+    "record": {
+     "dimension": "under_compressed",
+     "recipe": "under_compressed_r1",
+     "segment_start": 0,
+     "severity": "severe",
+     "song_id": "fixture_song_a"
+    }
+   },
+   {
+    "caption": "The singer sounds buried under competing frequencies.",
+    "record": {
+     "dimension": "masking",
+     "recipe": "masking_r1",
+     "segment_start": 0,
+     "severity": "mild",
+     "song_id": "fixture_song_a"
+    }
+   },
+   {
+    "caption": "The vocal is noticeably obscured.",
+    "record": {
+     "dimension": "masking",
+     "recipe": "masking_r1",
+     "segment_start": 0,
+     "severity": "medium",
+     "song_id": "fixture_song_a"
+    }
+   },
+   {
+    "caption": "The voice is masked.",
+    "record": {
+     "dimension": "masking",
+     "recipe": "masking_r1",
+     "segment_start": 0,
+     "severity": "severe",
+     "song_id": "fixture_song_a"
+    }
+   },
+   {
+    "caption": "Everything sits in its place; the vocal is clear and balanced.",
+    "record": {
+     "dimension": "clean",
+     "recipe": "clean",
+     "segment_start": 0,
+     "severity": "clean",
+     "song_id": "fixture_song_a"
+    }
+   },
+   {
+    "caption": "The vocal is thick in the low mids in the low mids.",
+    "record": {
+     "dimension": "muddy",
+     "recipe": "muddy_tone",
+     "segment_start": 441000,
+     "severity": "severe",
+     "song_id": "fixture_song_b"
+    }
+   }
+  ],
+  "clean_captions": [
+   "The lead vocal sits cleanly and the mix is balanced.",
+   "The singer and the band are well placed together.",
+   "Everything sits in its place; the vocal is clear and balanced.",
+   "The mix is tidy and the vocal is comfortably placed."
+  ],
+  "copulas": [
+   [
+    "is",
+    "are"
+   ],
+   [
+    "sounds",
+    "sound"
+   ]
+  ],
+  "degree": {
+   "medium": [
+    "noticeably",
+    "clearly"
+   ],
+   "mild": [
+    "slightly",
+    "a bit"
+   ],
+   "severe": [
+    "severely",
+    "completely"
+   ]
+  },
+  "direction_pair": {
+   "dull": "harsh",
+   "harsh": "dull",
+   "muddy": "thin",
+   "over_compressed": "under_compressed",
+   "thin": "muddy",
+   "too_dry": "too_wet",
+   "too_loud": "too_quiet",
+   "too_quiet": "too_loud",
+   "too_wet": "too_dry",
+   "under_compressed": "over_compressed"
+  },
+  "eval_template_dims": [
+   "too_loud",
+   "too_quiet",
+   "muddy",
+   "thin",
+   "harsh",
+   "dull",
+   "too_wet",
+   "too_dry",
+   "over_compressed",
+   "under_compressed",
+   "masking"
+  ],
+  "eval_template_severities": [
+   "mild",
+   "medium",
+   "severe"
+  ],
+  "eval_templates": {
+   "clean": "The instrument is balanced and sits cleanly in the mix with no apparent issues.",
+   "dull_medium": "The instrument sounds dull and closed-in \u2014 it clearly lacks air and high-end shimmer.",
+   "dull_mild": "The instrument sounds a little dull \u2014 it is missing some air and high-end sparkle.",
+   "dull_severe": "The instrument is severely dull and lifeless \u2014 all air and sparkle is gone from the top end.",
+   "harsh_medium": "The instrument sounds harsh and fatiguing \u2014 the upper midrange is too aggressive and uncomfortable.",
+   "harsh_mild": "The instrument has a slight edge in the upper mids \u2014 a hint of harshness or brightness is starting to appear.",
+   "harsh_severe": "The instrument is extremely harsh and brittle \u2014 the presence range is painfully bright and fatiguing.",
+   "masking_medium": "The instrument is being masked by the mix \u2014 it is struggling to cut through and is losing presence.",
+   "masking_mild": "The instrument is starting to get lost in the mix \u2014 mild frequency competition from other elements is reducing its clarity.",
+   "masking_severe": "The instrument is completely buried by other elements \u2014 it has almost no audible presence in the mix.",
+   "muddy_medium": "The instrument sounds muddy and congested \u2014 excessive low-mid energy is masking its character.",
+   "muddy_mild": "The instrument has a slight low-mid buildup \u2014 a subtle boxiness or boominess is starting to appear.",
+   "muddy_severe": "The instrument is overwhelmed by mud \u2014 heavy low-mid buildup makes it thick, unclear, and hard to define.",
+   "over_compressed_medium": "The instrument's dynamics are clearly over-compressed \u2014 its natural feel is being squeezed out.",
+   "over_compressed_mild": "The instrument's dynamics are a little squashed \u2014 a hint of over-compression is noticeable.",
+   "over_compressed_severe": "The instrument sounds completely lifeless and squashed \u2014 all dynamic range is gone.",
+   "thin_medium": "The instrument sounds thin and presence-heavy \u2014 it clearly lacks the body to balance its upper range.",
+   "thin_mild": "The instrument sounds a little thin \u2014 a slight lack of body relative to its presence is starting to appear.",
+   "thin_severe": "The instrument is severely thin \u2014 almost no body is left, just a bare, presence-forward edge.",
+   "too_dry_medium": "The instrument sounds noticeably dry and disconnected from the mix's sense of space.",
+   "too_dry_mild": "The instrument sounds a touch dry \u2014 it is missing some of the room and air the rest of the mix has.",
+   "too_dry_severe": "The instrument sounds completely dead and anechoic \u2014 no room or ambience at all, sitting in a different space from the mix.",
+   "too_loud_medium": "The instrument is clearly too loud \u2014 it is dominating the mix.",
+   "too_loud_mild": "The instrument is a touch too loud relative to the mix.",
+   "too_loud_severe": "The instrument is severely too loud \u2014 it is completely overpowering the mix.",
+   "too_quiet_medium": "The instrument is clearly too quiet \u2014 it is getting lost behind the mix.",
+   "too_quiet_mild": "The instrument is a touch too quiet relative to the mix.",
+   "too_quiet_severe": "The instrument is severely too quiet \u2014 it is buried and nearly inaudible in the mix.",
+   "too_wet_medium": "The instrument has too much reverb \u2014 its position in the mix is becoming unclear and diffuse.",
+   "too_wet_mild": "The instrument has a touch too much reverb \u2014 a slight excess of wet signal is softening its attack.",
+   "too_wet_severe": "The instrument is completely washed out in reverb \u2014 it has lost all definition and spatial placement in the mix.",
+   "under_compressed_medium": "The instrument's dynamics are clearly uncontrolled \u2014 its level keeps jumping around in the mix.",
+   "under_compressed_mild": "The instrument's level is a little uneven \u2014 a hint of uncontrolled dynamics is noticeable.",
+   "under_compressed_severe": "The instrument sounds wildly uncontrolled \u2014 its level lurches unpredictably from inaudible to dominant."
+  },
+  "issues": [
+   "too_loud",
+   "too_quiet",
+   "muddy",
+   "thin",
+   "harsh",
+   "dull",
+   "too_wet",
+   "too_dry",
+   "over_compressed",
+   "under_compressed",
+   "masking"
+  ],
+  "labels": {
+   "bed": [
+    [
+     "backing band",
+     false
+    ],
+    [
+     "band",
+     false
+    ],
+    [
+     "instruments",
+     true
+    ],
+    [
+     "backing tracks",
+     true
+    ]
+   ],
+   "figure": [
+    [
+     "lead vocal",
+     false
+    ],
+    [
+     "singer",
+     false
+    ],
+    [
+     "vocal",
+     false
+    ],
+    [
+     "voice",
+     false
+    ]
+   ]
+  },
+  "lexicon": {
+   "dull": [
+    "dull",
+    "dark and lidded",
+    "veiled",
+    "lacking air"
+   ],
+   "harsh": [
+    "harsh",
+    "piercing",
+    "brittle",
+    "edgy and fatiguing"
+   ],
+   "masking": [
+    "masked",
+    "obscured",
+    "buried under competing frequencies",
+    "swallowed by the rest of the mix",
+    "covered up by a competing instrument",
+    "lost in a frequency clash with a competing instrument"
+   ],
+   "muddy": [
+    "muddy",
+    "boomy",
+    "boxy and congested",
+    "woolly",
+    "thick in the low mids"
+   ],
+   "over_compressed": [
+    "squashed",
+    "flattened and lifeless",
+    "choked",
+    "pumping unnaturally",
+    "crushed flat with no dynamics left",
+    "robbed of all its natural punch",
+    "airless from being squeezed so hard",
+    "stuck at one flat level with no life to it"
+   ],
+   "thin": [
+    "thin",
+    "hollow",
+    "weedy",
+    "small and lacking body"
+   ],
+   "too_dry": [
+    "bone dry",
+    "disconnected from the room",
+    "pasted on top of the mix",
+    "without any ambience"
+   ],
+   "too_loud": [
+    "too loud",
+    "excessively loud",
+    "blasting over the band",
+    "much louder than everything else",
+    "far too dominant in the mix",
+    "stuck out uncomfortably in front of the mix",
+    "loud enough to drown out the rest of the band",
+    "way out in front of everything else"
+   ],
+   "too_quiet": [
+    "too quiet",
+    "buried in the mix",
+    "barely audible",
+    "lost under the band",
+    "unable to cut through the mix",
+    "left behind by the rest of the band",
+    "far behind the rest of the band",
+    "impossible to hear once the band comes in"
+   ],
+   "too_wet": [
+    "drowned in reverb",
+    "washed out",
+    "swimming in ambience",
+    "distant and diffuse"
+   ],
+   "under_compressed": [
+    "dynamically uncontrolled",
+    "uneven",
+    "jumping around in level",
+    "wild and unsteady",
+    "unpredictable from quiet to loud",
+    "wildly inconsistent between loud and soft",
+    "all over the place from note to note",
+    "impossible to pin down at one steady level"
+   ]
+  },
+  "make_captions": {
+   "dull|None|0": [
+    {
+     "qualified": false,
+     "text": "The voice sounds dull."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal is dull."
+    },
+    {
+     "qualified": false,
+     "text": "The singer sounds lacking air."
+    },
+    {
+     "qualified": false,
+     "text": "The singer sounds dark and lidded."
+    }
+   ],
+   "dull|None|1": [
+    {
+     "qualified": false,
+     "text": "The singer is lacking air."
+    },
+    {
+     "qualified": false,
+     "text": "The singer sounds dark and lidded."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal is dull."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal sounds dark and lidded."
+    }
+   ],
+   "dull|None|7": [
+    {
+     "qualified": false,
+     "text": "The lead vocal sounds lacking air."
+    },
+    {
+     "qualified": false,
+     "text": "The voice is dark and lidded up top."
+    },
+    {
+     "qualified": false,
+     "text": "The voice is veiled."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal is dull."
+    }
+   ],
+   "dull|medium|0": [
+    {
+     "qualified": true,
+     "text": "The vocal sounds clearly dull."
+    },
+    {
+     "qualified": true,
+     "text": "The vocal is noticeably dull up top."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal is dull up top."
+    },
+    {
+     "qualified": false,
+     "text": "The voice sounds dull."
+    }
+   ],
+   "dull|medium|1": [
+    {
+     "qualified": true,
+     "text": "The singer sounds noticeably dull."
+    },
+    {
+     "qualified": false,
+     "text": "The voice sounds dark and lidded."
+    },
+    {
+     "qualified": true,
+     "text": "The voice sounds clearly dark and lidded."
+    },
+    {
+     "qualified": true,
+     "text": "The vocal sounds clearly dark and lidded."
+    }
+   ],
+   "dull|medium|7": [
+    {
+     "qualified": true,
+     "text": "The singer is clearly dull up top."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal is dull up top."
+    },
+    {
+     "qualified": true,
+     "text": "The lead vocal is clearly dark and lidded up top."
+    },
+    {
+     "qualified": true,
+     "text": "The voice is noticeably dull up top."
+    }
+   ],
+   "dull|mild|0": [
+    {
+     "qualified": false,
+     "text": "The vocal sounds dark and lidded up top."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal is veiled."
+    },
+    {
+     "qualified": false,
+     "text": "The voice is veiled."
+    },
+    {
+     "qualified": false,
+     "text": "The voice is veiled up top."
+    }
+   ],
+   "dull|mild|1": [
+    {
+     "qualified": true,
+     "text": "The voice is a bit dark and lidded up top."
+    },
+    {
+     "qualified": false,
+     "text": "The voice is veiled."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal sounds dark and lidded."
+    },
+    {
+     "qualified": true,
+     "text": "The vocal is a bit dull."
+    }
+   ],
+   "dull|mild|7": [
+    {
+     "qualified": false,
+     "text": "The lead vocal sounds dull."
+    },
+    {
+     "qualified": true,
+     "text": "The lead vocal sounds a bit dull up top."
+    },
+    {
+     "qualified": false,
+     "text": "The voice sounds dull."
+    },
+    {
+     "qualified": false,
+     "text": "The voice sounds lacking air."
+    }
+   ],
+   "dull|severe|0": [
+    {
+     "qualified": true,
+     "text": "The singer is severely dark and lidded up top."
+    },
+    {
+     "qualified": true,
+     "text": "The voice sounds completely dull."
+    },
+    {
+     "qualified": true,
+     "text": "The lead vocal is completely dull up top."
+    },
+    {
+     "qualified": true,
+     "text": "The voice sounds severely dark and lidded."
+    }
+   ],
+   "dull|severe|1": [
+    {
+     "qualified": false,
+     "text": "The lead vocal sounds dark and lidded up top."
+    },
+    {
+     "qualified": true,
+     "text": "The voice sounds completely dull up top."
+    },
+    {
+     "qualified": true,
+     "text": "The voice is severely dull up top."
+    },
+    {
+     "qualified": true,
+     "text": "The singer is severely dark and lidded."
+    }
+   ],
+   "dull|severe|7": [
+    {
+     "qualified": false,
+     "text": "The voice sounds lacking air up top."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal sounds veiled up top."
+    },
+    {
+     "qualified": true,
+     "text": "The voice is completely dull up top."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal sounds dull up top."
+    }
+   ],
+   "harsh|None|0": [
+    {
+     "qualified": false,
+     "text": "The lead vocal sounds harsh."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal sounds piercing in the presence range."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal sounds piercing up top."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal is piercing."
+    }
+   ],
+   "harsh|None|1": [
+    {
+     "qualified": false,
+     "text": "The vocal is piercing."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal sounds harsh up top."
+    },
+    {
+     "qualified": false,
+     "text": "The voice sounds harsh up top."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal is harsh."
+    }
+   ],
+   "harsh|None|7": [
+    {
+     "qualified": false,
+     "text": "The singer is harsh up top."
+    },
+    {
+     "qualified": false,
+     "text": "The voice is harsh up top."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal sounds piercing in the presence range."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal sounds piercing in the presence range."
+    }
+   ],
+   "harsh|medium|0": [
+    {
+     "qualified": true,
+     "text": "The singer is clearly harsh in the presence range."
+    },
+    {
+     "qualified": true,
+     "text": "The singer is noticeably piercing in the presence range."
+    },
+    {
+     "qualified": false,
+     "text": "The voice sounds edgy and fatiguing."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal is piercing in the presence range."
+    }
+   ],
+   "harsh|medium|1": [
+    {
+     "qualified": true,
+     "text": "The voice is noticeably harsh."
+    },
+    {
+     "qualified": true,
+     "text": "The lead vocal is noticeably piercing in the presence range."
+    },
+    {
+     "qualified": true,
+     "text": "The lead vocal is clearly harsh in the presence range."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal is piercing in the presence range."
+    }
+   ],
+   "harsh|medium|7": [
+    {
+     "qualified": false,
+     "text": "The lead vocal is edgy and fatiguing."
+    },
+    {
+     "qualified": true,
+     "text": "The voice is clearly harsh."
+    },
+    {
+     "qualified": true,
+     "text": "The vocal sounds clearly piercing in the presence range."
+    },
+    {
+     "qualified": true,
+     "text": "The voice is clearly piercing."
+    }
+   ],
+   "harsh|mild|0": [
+    {
+     "qualified": true,
+     "text": "The voice sounds slightly piercing in the presence range."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal is brittle in the presence range."
+    },
+    {
+     "qualified": false,
+     "text": "The voice sounds brittle up top."
+    },
+    {
+     "qualified": true,
+     "text": "The voice sounds slightly harsh."
+    }
+   ],
+   "harsh|mild|1": [
+    {
+     "qualified": true,
+     "text": "The voice is slightly piercing."
+    },
+    {
+     "qualified": true,
+     "text": "The lead vocal is a bit harsh."
+    },
+    {
+     "qualified": false,
+     "text": "The singer sounds brittle up top."
+    },
+    {
+     "qualified": false,
+     "text": "The singer sounds piercing up top."
+    }
+   ],
+   "harsh|mild|7": [
+    {
+     "qualified": true,
+     "text": "The singer sounds a bit piercing."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal is edgy and fatiguing up top."
+    },
+    {
+     "qualified": true,
+     "text": "The singer is a bit harsh."
+    },
+    {
+     "qualified": true,
+     "text": "The singer sounds slightly piercing in the presence range."
+    }
+   ],
+   "harsh|severe|0": [
+    {
+     "qualified": true,
+     "text": "The singer is completely harsh in the presence range."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal sounds edgy and fatiguing."
+    },
+    {
+     "qualified": true,
+     "text": "The singer is completely piercing in the presence range."
+    },
+    {
+     "qualified": true,
+     "text": "The singer sounds completely piercing up top."
+    }
+   ],
+   "harsh|severe|1": [
+    {
+     "qualified": false,
+     "text": "The voice sounds harsh in the presence range."
+    },
+    {
+     "qualified": true,
+     "text": "The singer sounds completely piercing up top."
+    },
+    {
+     "qualified": true,
+     "text": "The voice is severely harsh up top."
+    },
+    {
+     "qualified": false,
+     "text": "The voice sounds edgy and fatiguing up top."
+    }
+   ],
+   "harsh|severe|7": [
+    {
+     "qualified": false,
+     "text": "The voice is harsh."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal is harsh."
+    },
+    {
+     "qualified": true,
+     "text": "The vocal sounds completely harsh up top."
+    },
+    {
+     "qualified": true,
+     "text": "The voice is completely piercing up top."
+    }
+   ],
+   "masking|None|0": [
+    {
+     "qualified": false,
+     "text": "The lead vocal sounds lost in a frequency clash with a competing instrument."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal is obscured."
+    },
+    {
+     "qualified": false,
+     "text": "The singer sounds lost in a frequency clash with a competing instrument."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal is masked."
+    }
+   ],
+   "masking|None|1": [
+    {
+     "qualified": false,
+     "text": "The voice is lost in a frequency clash with a competing instrument."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal sounds obscured."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal is masked."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal is obscured."
+    }
+   ],
+   "masking|None|7": [
+    {
+     "qualified": false,
+     "text": "The voice sounds covered up by a competing instrument."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal is covered up by a competing instrument."
+    },
+    {
+     "qualified": false,
+     "text": "The singer is lost in a frequency clash with a competing instrument."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal is buried under competing frequencies."
+    }
+   ],
+   "masking|medium|0": [
+    {
+     "qualified": true,
+     "text": "The lead vocal is noticeably obscured."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal is lost in a frequency clash with a competing instrument."
+    },
+    {
+     "qualified": false,
+     "text": "The singer is lost in a frequency clash with a competing instrument."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal sounds obscured."
+    }
+   ],
+   "masking|medium|1": [
+    {
+     "qualified": true,
+     "text": "The lead vocal sounds noticeably obscured."
+    },
+    {
+     "qualified": true,
+     "text": "The lead vocal is noticeably masked."
+    },
+    {
+     "qualified": true,
+     "text": "The vocal is clearly obscured."
+    },
+    {
+     "qualified": true,
+     "text": "The lead vocal is noticeably obscured."
+    }
+   ],
+   "masking|medium|7": [
+    {
+     "qualified": false,
+     "text": "The voice is lost in a frequency clash with a competing instrument."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal is lost in a frequency clash with a competing instrument."
+    },
+    {
+     "qualified": true,
+     "text": "The lead vocal is clearly obscured."
+    },
+    {
+     "qualified": true,
+     "text": "The lead vocal is noticeably obscured."
+    }
+   ],
+   "masking|mild|0": [
+    {
+     "qualified": true,
+     "text": "The singer is slightly masked."
+    },
+    {
+     "qualified": true,
+     "text": "The voice sounds slightly obscured."
+    },
+    {
+     "qualified": false,
+     "text": "The voice is lost in a frequency clash with a competing instrument."
+    },
+    {
+     "qualified": true,
+     "text": "The voice is slightly masked."
+    }
+   ],
+   "masking|mild|1": [
+    {
+     "qualified": false,
+     "text": "The lead vocal is obscured."
+    },
+    {
+     "qualified": true,
+     "text": "The lead vocal is a bit obscured."
+    },
+    {
+     "qualified": true,
+     "text": "The vocal sounds a bit obscured."
+    },
+    {
+     "qualified": false,
+     "text": "The voice is obscured."
+    }
+   ],
+   "masking|mild|7": [
+    {
+     "qualified": true,
+     "text": "The voice sounds slightly masked."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal sounds covered up by a competing instrument."
+    },
+    {
+     "qualified": true,
+     "text": "The vocal sounds slightly obscured."
+    },
+    {
+     "qualified": true,
+     "text": "The voice is a bit masked."
+    }
+   ],
+   "masking|severe|0": [
+    {
+     "qualified": false,
+     "text": "The singer sounds swallowed by the rest of the mix."
+    },
+    {
+     "qualified": true,
+     "text": "The lead vocal is severely obscured."
+    },
+    {
+     "qualified": true,
+     "text": "The vocal is severely obscured."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal is buried under competing frequencies."
+    }
+   ],
+   "masking|severe|1": [
+    {
+     "qualified": true,
+     "text": "The voice sounds severely masked."
+    },
+    {
+     "qualified": true,
+     "text": "The lead vocal is severely masked."
+    },
+    {
+     "qualified": false,
+     "text": "The singer is buried under competing frequencies."
+    },
+    {
+     "qualified": false,
+     "text": "The singer is masked."
+    }
+   ],
+   "masking|severe|7": [
+    {
+     "qualified": false,
+     "text": "The lead vocal is buried under competing frequencies."
+    },
+    {
+     "qualified": true,
+     "text": "The vocal is completely masked."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal sounds masked."
+    },
+    {
+     "qualified": false,
+     "text": "The singer is masked."
+    }
+   ],
+   "muddy|None|0": [
+    {
+     "qualified": false,
+     "text": "The vocal is muddy."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal is woolly in the low mids."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal sounds boomy in the low mids."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal is muddy in the low mids."
+    }
+   ],
+   "muddy|None|1": [
+    {
+     "qualified": false,
+     "text": "The singer is thick in the low mids in the low mids."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal sounds muddy in the low mids."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal is muddy."
+    },
+    {
+     "qualified": false,
+     "text": "The singer sounds muddy in the low mids."
+    }
+   ],
+   "muddy|None|7": [
+    {
+     "qualified": false,
+     "text": "The lead vocal sounds boxy and congested."
+    },
+    {
+     "qualified": false,
+     "text": "The singer is muddy."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal is boxy and congested."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal is boomy in the low mids."
+    }
+   ],
+   "muddy|medium|0": [
+    {
+     "qualified": true,
+     "text": "The lead vocal sounds clearly muddy in the low mids."
+    },
+    {
+     "qualified": true,
+     "text": "The singer sounds noticeably muddy."
+    },
+    {
+     "qualified": true,
+     "text": "The lead vocal sounds noticeably boomy."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal is muddy."
+    }
+   ],
+   "muddy|medium|1": [
+    {
+     "qualified": true,
+     "text": "The lead vocal sounds noticeably boomy in the low mids."
+    },
+    {
+     "qualified": true,
+     "text": "The voice is noticeably boomy."
+    },
+    {
+     "qualified": true,
+     "text": "The voice is clearly muddy."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal sounds boomy in the low mids."
+    }
+   ],
+   "muddy|medium|7": [
+    {
+     "qualified": false,
+     "text": "The voice sounds muddy in the low mids."
+    },
+    {
+     "qualified": false,
+     "text": "The singer is boomy in the low mids."
+    },
+    {
+     "qualified": false,
+     "text": "The voice is boxy and congested."
+    },
+    {
+     "qualified": true,
+     "text": "The singer is clearly muddy in the low mids."
+    }
+   ],
+   "muddy|mild|0": [
+    {
+     "qualified": true,
+     "text": "The voice is a bit boomy in the low mids."
+    },
+    {
+     "qualified": true,
+     "text": "The vocal sounds slightly boomy."
+    },
+    {
+     "qualified": true,
+     "text": "The lead vocal is a bit muddy in the low mids."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal sounds woolly."
+    }
+   ],
+   "muddy|mild|1": [
+    {
+     "qualified": true,
+     "text": "The vocal is a bit muddy in the low mids."
+    },
+    {
+     "qualified": true,
+     "text": "The voice sounds a bit muddy."
+    },
+    {
+     "qualified": true,
+     "text": "The lead vocal is slightly muddy in the low mids."
+    },
+    {
+     "qualified": true,
+     "text": "The singer is slightly muddy in the low mids."
+    }
+   ],
+   "muddy|mild|7": [
+    {
+     "qualified": true,
+     "text": "The vocal sounds a bit boomy."
+    },
+    {
+     "qualified": true,
+     "text": "The vocal sounds slightly muddy in the low mids."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal is woolly."
+    },
+    {
+     "qualified": false,
+     "text": "The singer sounds woolly."
+    }
+   ],
+   "muddy|severe|0": [
+    {
+     "qualified": false,
+     "text": "The vocal is muddy in the low mids."
+    },
+    {
+     "qualified": false,
+     "text": "The voice is woolly."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal is boomy."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal is thick in the low mids in the low mids."
+    }
+   ],
+   "muddy|severe|1": [
+    {
+     "qualified": true,
+     "text": "The voice is severely muddy."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal is woolly in the low mids."
+    },
+    {
+     "qualified": true,
+     "text": "The voice is severely boomy."
+    },
+    {
+     "qualified": true,
+     "text": "The voice sounds severely boomy."
+    }
+   ],
+   "muddy|severe|7": [
+    {
+     "qualified": false,
+     "text": "The vocal is boomy in the low mids."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal sounds boxy and congested."
+    },
+    {
+     "qualified": true,
+     "text": "The singer is completely muddy in the low mids."
+    },
+    {
+     "qualified": true,
+     "text": "The vocal is completely muddy."
+    }
+   ],
+   "over_compressed|None|0": [
+    {
+     "qualified": false,
+     "text": "The voice sounds pumping unnaturally."
+    },
+    {
+     "qualified": false,
+     "text": "The singer is airless from being squeezed so hard."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal is airless from being squeezed so hard."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal sounds pumping unnaturally."
+    }
+   ],
+   "over_compressed|None|1": [
+    {
+     "qualified": false,
+     "text": "The vocal is crushed flat with no dynamics left."
+    },
+    {
+     "qualified": false,
+     "text": "The voice sounds stuck at one flat level with no life to it."
+    },
+    {
+     "qualified": false,
+     "text": "The singer is robbed of all its natural punch."
+    },
+    {
+     "qualified": false,
+     "text": "The singer is choked."
+    }
+   ],
+   "over_compressed|None|7": [
+    {
+     "qualified": false,
+     "text": "The voice is stuck at one flat level with no life to it."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal is crushed flat with no dynamics left."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal sounds flattened and lifeless."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal sounds flattened and lifeless."
+    }
+   ],
+   "over_compressed|medium|0": [
+    {
+     "qualified": true,
+     "text": "The singer sounds noticeably flattened and lifeless."
+    },
+    {
+     "qualified": true,
+     "text": "The voice is clearly squashed."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal sounds pumping unnaturally."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal is stuck at one flat level with no life to it."
+    }
+   ],
+   "over_compressed|medium|1": [
+    {
+     "qualified": true,
+     "text": "The singer is noticeably squashed."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal sounds choked."
+    },
+    {
+     "qualified": false,
+     "text": "The voice is airless from being squeezed so hard."
+    },
+    {
+     "qualified": true,
+     "text": "The singer sounds noticeably squashed."
+    }
+   ],
+   "over_compressed|medium|7": [
+    {
+     "qualified": true,
+     "text": "The lead vocal sounds clearly flattened and lifeless."
+    },
+    {
+     "qualified": false,
+     "text": "The singer is pumping unnaturally."
+    },
+    {
+     "qualified": false,
+     "text": "The voice sounds flattened and lifeless."
+    },
+    {
+     "qualified": true,
+     "text": "The lead vocal sounds clearly squashed."
+    }
+   ],
+   "over_compressed|mild|0": [
+    {
+     "qualified": true,
+     "text": "The singer is slightly flattened and lifeless."
+    },
+    {
+     "qualified": true,
+     "text": "The singer is a bit squashed."
+    },
+    {
+     "qualified": true,
+     "text": "The singer sounds slightly flattened and lifeless."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal sounds squashed."
+    }
+   ],
+   "over_compressed|mild|1": [
+    {
+     "qualified": false,
+     "text": "The lead vocal is pumping unnaturally."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal sounds stuck at one flat level with no life to it."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal is crushed flat with no dynamics left."
+    },
+    {
+     "qualified": true,
+     "text": "The singer is slightly flattened and lifeless."
+    }
+   ],
+   "over_compressed|mild|7": [
+    {
+     "qualified": false,
+     "text": "The singer is crushed flat with no dynamics left."
+    },
+    {
+     "qualified": false,
+     "text": "The singer is pumping unnaturally."
+    },
+    {
+     "qualified": true,
+     "text": "The voice sounds slightly squashed."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal is flattened and lifeless."
+    }
+   ],
+   "over_compressed|severe|0": [
+    {
+     "qualified": false,
+     "text": "The vocal sounds choked."
+    },
+    {
+     "qualified": true,
+     "text": "The lead vocal is severely flattened and lifeless."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal is crushed flat with no dynamics left."
+    },
+    {
+     "qualified": false,
+     "text": "The voice sounds crushed flat with no dynamics left."
+    }
+   ],
+   "over_compressed|severe|1": [
+    {
+     "qualified": true,
+     "text": "The lead vocal is completely flattened and lifeless."
+    },
+    {
+     "qualified": true,
+     "text": "The singer sounds severely flattened and lifeless."
+    },
+    {
+     "qualified": false,
+     "text": "The singer sounds airless from being squeezed so hard."
+    },
+    {
+     "qualified": false,
+     "text": "The voice sounds flattened and lifeless."
+    }
+   ],
+   "over_compressed|severe|7": [
+    {
+     "qualified": true,
+     "text": "The vocal is severely squashed."
+    },
+    {
+     "qualified": false,
+     "text": "The voice is flattened and lifeless."
+    },
+    {
+     "qualified": false,
+     "text": "The singer is robbed of all its natural punch."
+    },
+    {
+     "qualified": true,
+     "text": "The vocal sounds completely flattened and lifeless."
+    }
+   ],
+   "thin|None|0": [
+    {
+     "qualified": false,
+     "text": "The singer sounds thin down low."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal is thin."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal sounds hollow."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal is small and lacking body."
+    }
+   ],
+   "thin|None|1": [
+    {
+     "qualified": false,
+     "text": "The lead vocal sounds hollow."
+    },
+    {
+     "qualified": false,
+     "text": "The voice sounds weedy."
+    },
+    {
+     "qualified": false,
+     "text": "The singer sounds weedy down low."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal is weedy."
+    }
+   ],
+   "thin|None|7": [
+    {
+     "qualified": false,
+     "text": "The vocal is hollow."
+    },
+    {
+     "qualified": false,
+     "text": "The voice sounds hollow down low."
+    },
+    {
+     "qualified": false,
+     "text": "The singer sounds hollow."
+    },
+    {
+     "qualified": false,
+     "text": "The voice sounds small and lacking body down low."
+    }
+   ],
+   "thin|medium|0": [
+    {
+     "qualified": false,
+     "text": "The vocal is small and lacking body down low."
+    },
+    {
+     "qualified": true,
+     "text": "The voice sounds clearly thin."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal is hollow."
+    },
+    {
+     "qualified": true,
+     "text": "The vocal sounds clearly thin."
+    }
+   ],
+   "thin|medium|1": [
+    {
+     "qualified": false,
+     "text": "The singer is weedy."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal is weedy."
+    },
+    {
+     "qualified": true,
+     "text": "The singer is noticeably thin."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal is weedy down low."
+    }
+   ],
+   "thin|medium|7": [
+    {
+     "qualified": true,
+     "text": "The voice sounds clearly thin."
+    },
+    {
+     "qualified": true,
+     "text": "The vocal is clearly hollow."
+    },
+    {
+     "qualified": true,
+     "text": "The voice sounds noticeably hollow."
+    },
+    {
+     "qualified": true,
+     "text": "The lead vocal is noticeably thin."
+    }
+   ],
+   "thin|mild|0": [
+    {
+     "qualified": true,
+     "text": "The voice is slightly thin."
+    },
+    {
+     "qualified": true,
+     "text": "The voice is slightly hollow."
+    },
+    {
+     "qualified": true,
+     "text": "The vocal sounds a bit thin."
+    },
+    {
+     "qualified": false,
+     "text": "The voice sounds small and lacking body down low."
+    }
+   ],
+   "thin|mild|1": [
+    {
+     "qualified": false,
+     "text": "The singer is thin."
+    },
+    {
+     "qualified": true,
+     "text": "The voice is slightly hollow down low."
+    },
+    {
+     "qualified": true,
+     "text": "The singer sounds a bit thin down low."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal sounds thin."
+    }
+   ],
+   "thin|mild|7": [
+    {
+     "qualified": false,
+     "text": "The voice sounds weedy down low."
+    },
+    {
+     "qualified": true,
+     "text": "The lead vocal sounds a bit hollow down low."
+    },
+    {
+     "qualified": true,
+     "text": "The lead vocal is slightly thin."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal is hollow."
+    }
+   ],
+   "thin|severe|0": [
+    {
+     "qualified": false,
+     "text": "The vocal is small and lacking body down low."
+    },
+    {
+     "qualified": true,
+     "text": "The lead vocal is completely hollow."
+    },
+    {
+     "qualified": true,
+     "text": "The voice is severely hollow down low."
+    },
+    {
+     "qualified": true,
+     "text": "The lead vocal is severely hollow."
+    }
+   ],
+   "thin|severe|1": [
+    {
+     "qualified": true,
+     "text": "The singer sounds completely thin down low."
+    },
+    {
+     "qualified": true,
+     "text": "The singer sounds completely hollow down low."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal sounds thin down low."
+    },
+    {
+     "qualified": true,
+     "text": "The singer sounds severely thin down low."
+    }
+   ],
+   "thin|severe|7": [
+    {
+     "qualified": true,
+     "text": "The lead vocal sounds severely hollow."
+    },
+    {
+     "qualified": true,
+     "text": "The singer sounds completely hollow."
+    },
+    {
+     "qualified": true,
+     "text": "The vocal sounds severely hollow."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal is small and lacking body."
+    }
+   ],
+   "too_dry|None|0": [
+    {
+     "qualified": false,
+     "text": "The vocal is bone dry."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal is bone dry."
+    },
+    {
+     "qualified": false,
+     "text": "The voice is disconnected from the room."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal sounds disconnected from the room."
+    }
+   ],
+   "too_dry|None|1": [
+    {
+     "qualified": false,
+     "text": "The vocal is disconnected from the room."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal is bone dry."
+    },
+    {
+     "qualified": false,
+     "text": "The voice is bone dry."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal sounds without any ambience."
+    }
+   ],
+   "too_dry|None|7": [
+    {
+     "qualified": false,
+     "text": "The voice is without any ambience."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal sounds without any ambience."
+    },
+    {
+     "qualified": false,
+     "text": "The singer sounds bone dry."
+    },
+    {
+     "qualified": false,
+     "text": "The voice is pasted on top of the mix."
+    }
+   ],
+   "too_dry|medium|0": [
+    {
+     "qualified": true,
+     "text": "The singer sounds clearly bone dry."
+    },
+    {
+     "qualified": true,
+     "text": "The singer sounds clearly disconnected from the room."
+    },
+    {
+     "qualified": true,
+     "text": "The voice sounds noticeably disconnected from the room."
+    },
+    {
+     "qualified": true,
+     "text": "The voice is clearly bone dry."
+    }
+   ],
+   "too_dry|medium|1": [
+    {
+     "qualified": true,
+     "text": "The singer is noticeably bone dry."
+    },
+    {
+     "qualified": true,
+     "text": "The singer sounds noticeably bone dry."
+    },
+    {
+     "qualified": true,
+     "text": "The vocal sounds clearly disconnected from the room."
+    },
+    {
+     "qualified": false,
+     "text": "The singer sounds without any ambience."
+    }
+   ],
+   "too_dry|medium|7": [
+    {
+     "qualified": false,
+     "text": "The vocal is without any ambience."
+    },
+    {
+     "qualified": true,
+     "text": "The vocal is clearly disconnected from the room."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal is pasted on top of the mix."
+    },
+    {
+     "qualified": true,
+     "text": "The vocal sounds noticeably disconnected from the room."
+    }
+   ],
+   "too_dry|mild|0": [
+    {
+     "qualified": true,
+     "text": "The voice is slightly disconnected from the room."
+    },
+    {
+     "qualified": true,
+     "text": "The vocal sounds slightly bone dry."
+    },
+    {
+     "qualified": false,
+     "text": "The voice is pasted on top of the mix."
+    },
+    {
+     "qualified": false,
+     "text": "The voice sounds bone dry."
+    }
+   ],
+   "too_dry|mild|1": [
+    {
+     "qualified": false,
+     "text": "The lead vocal sounds without any ambience."
+    },
+    {
+     "qualified": true,
+     "text": "The voice sounds a bit bone dry."
+    },
+    {
+     "qualified": true,
+     "text": "The singer sounds a bit bone dry."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal is disconnected from the room."
+    }
+   ],
+   "too_dry|mild|7": [
+    {
+     "qualified": false,
+     "text": "The singer is bone dry."
+    },
+    {
+     "qualified": true,
+     "text": "The vocal sounds a bit disconnected from the room."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal is pasted on top of the mix."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal is disconnected from the room."
+    }
+   ],
+   "too_dry|severe|0": [
+    {
+     "qualified": false,
+     "text": "The vocal sounds disconnected from the room."
+    },
+    {
+     "qualified": true,
+     "text": "The vocal is completely bone dry."
+    },
+    {
+     "qualified": false,
+     "text": "The voice sounds disconnected from the room."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal is bone dry."
+    }
+   ],
+   "too_dry|severe|1": [
+    {
+     "qualified": true,
+     "text": "The singer is completely disconnected from the room."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal is without any ambience."
+    },
+    {
+     "qualified": false,
+     "text": "The voice sounds bone dry."
+    },
+    {
+     "qualified": true,
+     "text": "The singer sounds severely bone dry."
+    }
+   ],
+   "too_dry|severe|7": [
+    {
+     "qualified": true,
+     "text": "The vocal sounds severely disconnected from the room."
+    },
+    {
+     "qualified": true,
+     "text": "The lead vocal is completely bone dry."
+    },
+    {
+     "qualified": true,
+     "text": "The voice is completely disconnected from the room."
+    },
+    {
+     "qualified": true,
+     "text": "The vocal sounds completely disconnected from the room."
+    }
+   ],
+   "too_loud|None|0": [
+    {
+     "qualified": false,
+     "text": "The vocal is excessively loud."
+    },
+    {
+     "qualified": false,
+     "text": "The voice is way out in front of everything else."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal is far too dominant in the mix."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal is loud enough to drown out the rest of the band."
+    }
+   ],
+   "too_loud|None|1": [
+    {
+     "qualified": false,
+     "text": "The lead vocal sounds way out in front of everything else."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal is much louder than everything else."
+    },
+    {
+     "qualified": false,
+     "text": "The singer sounds too loud."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal sounds blasting over the band."
+    }
+   ],
+   "too_loud|None|7": [
+    {
+     "qualified": false,
+     "text": "The singer is excessively loud."
+    },
+    {
+     "qualified": false,
+     "text": "The singer is stuck out uncomfortably in front of the mix."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal is loud enough to drown out the rest of the band."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal is too loud."
+    }
+   ],
+   "too_loud|medium|0": [
+    {
+     "qualified": true,
+     "text": "The voice sounds clearly too loud."
+    },
+    {
+     "qualified": false,
+     "text": "The singer sounds excessively loud."
+    },
+    {
+     "qualified": true,
+     "text": "The vocal is clearly excessively loud."
+    },
+    {
+     "qualified": false,
+     "text": "The singer is way out in front of everything else."
+    }
+   ],
+   "too_loud|medium|1": [
+    {
+     "qualified": false,
+     "text": "The voice sounds excessively loud."
+    },
+    {
+     "qualified": true,
+     "text": "The lead vocal sounds noticeably excessively loud."
+    },
+    {
+     "qualified": false,
+     "text": "The voice is way out in front of everything else."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal sounds loud enough to drown out the rest of the band."
+    }
+   ],
+   "too_loud|medium|7": [
+    {
+     "qualified": false,
+     "text": "The voice sounds excessively loud."
+    },
+    {
+     "qualified": false,
+     "text": "The voice sounds much louder than everything else."
+    },
+    {
+     "qualified": true,
+     "text": "The vocal sounds noticeably excessively loud."
+    },
+    {
+     "qualified": true,
+     "text": "The vocal is noticeably excessively loud."
+    }
+   ],
+   "too_loud|mild|0": [
+    {
+     "qualified": true,
+     "text": "The voice is slightly too loud."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal sounds excessively loud."
+    },
+    {
+     "qualified": true,
+     "text": "The lead vocal is slightly excessively loud."
+    },
+    {
+     "qualified": true,
+     "text": "The lead vocal sounds slightly excessively loud."
+    }
+   ],
+   "too_loud|mild|1": [
+    {
+     "qualified": true,
+     "text": "The vocal sounds a bit excessively loud."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal sounds too loud."
+    },
+    {
+     "qualified": true,
+     "text": "The vocal is a bit too loud."
+    },
+    {
+     "qualified": false,
+     "text": "The singer sounds loud enough to drown out the rest of the band."
+    }
+   ],
+   "too_loud|mild|7": [
+    {
+     "qualified": true,
+     "text": "The lead vocal sounds slightly excessively loud."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal is loud enough to drown out the rest of the band."
+    },
+    {
+     "qualified": true,
+     "text": "The voice sounds a bit excessively loud."
+    },
+    {
+     "qualified": true,
+     "text": "The vocal sounds slightly excessively loud."
+    }
+   ],
+   "too_loud|severe|0": [
+    {
+     "qualified": true,
+     "text": "The vocal is completely too loud."
+    },
+    {
+     "qualified": true,
+     "text": "The voice is severely too loud."
+    },
+    {
+     "qualified": true,
+     "text": "The singer is severely too loud."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal sounds excessively loud."
+    }
+   ],
+   "too_loud|severe|1": [
+    {
+     "qualified": true,
+     "text": "The lead vocal sounds severely too loud."
+    },
+    {
+     "qualified": true,
+     "text": "The singer is severely excessively loud."
+    },
+    {
+     "qualified": true,
+     "text": "The voice sounds severely too loud."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal sounds way out in front of everything else."
+    }
+   ],
+   "too_loud|severe|7": [
+    {
+     "qualified": false,
+     "text": "The lead vocal is stuck out uncomfortably in front of the mix."
+    },
+    {
+     "qualified": false,
+     "text": "The voice is much louder than everything else."
+    },
+    {
+     "qualified": true,
+     "text": "The voice sounds severely too loud."
+    },
+    {
+     "qualified": false,
+     "text": "The voice sounds excessively loud."
+    }
+   ],
+   "too_quiet|None|0": [
+    {
+     "qualified": false,
+     "text": "The voice sounds buried in the mix."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal is too quiet."
+    },
+    {
+     "qualified": false,
+     "text": "The singer is unable to cut through the mix."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal is far behind the rest of the band."
+    }
+   ],
+   "too_quiet|None|1": [
+    {
+     "qualified": false,
+     "text": "The lead vocal is left behind by the rest of the band."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal is buried in the mix."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal sounds buried in the mix."
+    },
+    {
+     "qualified": false,
+     "text": "The singer is barely audible."
+    }
+   ],
+   "too_quiet|None|7": [
+    {
+     "qualified": false,
+     "text": "The voice is barely audible."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal is impossible to hear once the band comes in."
+    },
+    {
+     "qualified": false,
+     "text": "The singer sounds lost under the band."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal is barely audible."
+    }
+   ],
+   "too_quiet|medium|0": [
+    {
+     "qualified": true,
+     "text": "The vocal sounds clearly too quiet."
+    },
+    {
+     "qualified": true,
+     "text": "The vocal sounds clearly buried in the mix."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal sounds buried in the mix."
+    },
+    {
+     "qualified": true,
+     "text": "The vocal is clearly buried in the mix."
+    }
+   ],
+   "too_quiet|medium|1": [
+    {
+     "qualified": false,
+     "text": "The voice sounds lost under the band."
+    },
+    {
+     "qualified": true,
+     "text": "The vocal sounds clearly too quiet."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal is left behind by the rest of the band."
+    },
+    {
+     "qualified": false,
+     "text": "The singer sounds unable to cut through the mix."
+    }
+   ],
+   "too_quiet|medium|7": [
+    {
+     "qualified": true,
+     "text": "The vocal sounds clearly buried in the mix."
+    },
+    {
+     "qualified": false,
+     "text": "The voice sounds too quiet."
+    },
+    {
+     "qualified": false,
+     "text": "The singer is impossible to hear once the band comes in."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal sounds too quiet."
+    }
+   ],
+   "too_quiet|mild|0": [
+    {
+     "qualified": true,
+     "text": "The voice sounds slightly buried in the mix."
+    },
+    {
+     "qualified": true,
+     "text": "The vocal sounds slightly buried in the mix."
+    },
+    {
+     "qualified": true,
+     "text": "The lead vocal is slightly too quiet."
+    },
+    {
+     "qualified": true,
+     "text": "The singer is slightly too quiet."
+    }
+   ],
+   "too_quiet|mild|1": [
+    {
+     "qualified": true,
+     "text": "The vocal is a bit too quiet."
+    },
+    {
+     "qualified": false,
+     "text": "The voice sounds buried in the mix."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal is too quiet."
+    },
+    {
+     "qualified": true,
+     "text": "The vocal is slightly too quiet."
+    }
+   ],
+   "too_quiet|mild|7": [
+    {
+     "qualified": true,
+     "text": "The singer sounds slightly buried in the mix."
+    },
+    {
+     "qualified": true,
+     "text": "The singer is slightly buried in the mix."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal is far behind the rest of the band."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal sounds too quiet."
+    }
+   ],
+   "too_quiet|severe|0": [
+    {
+     "qualified": true,
+     "text": "The lead vocal sounds severely buried in the mix."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal is buried in the mix."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal is lost under the band."
+    },
+    {
+     "qualified": true,
+     "text": "The vocal is severely buried in the mix."
+    }
+   ],
+   "too_quiet|severe|1": [
+    {
+     "qualified": true,
+     "text": "The vocal sounds completely too quiet."
+    },
+    {
+     "qualified": true,
+     "text": "The singer is severely buried in the mix."
+    },
+    {
+     "qualified": false,
+     "text": "The singer sounds unable to cut through the mix."
+    },
+    {
+     "qualified": true,
+     "text": "The vocal is severely buried in the mix."
+    }
+   ],
+   "too_quiet|severe|7": [
+    {
+     "qualified": true,
+     "text": "The vocal is severely too quiet."
+    },
+    {
+     "qualified": false,
+     "text": "The singer sounds left behind by the rest of the band."
+    },
+    {
+     "qualified": true,
+     "text": "The vocal is severely buried in the mix."
+    },
+    {
+     "qualified": true,
+     "text": "The vocal is completely buried in the mix."
+    }
+   ],
+   "too_wet|None|0": [
+    {
+     "qualified": false,
+     "text": "The singer is drowned in reverb."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal is washed out."
+    },
+    {
+     "qualified": false,
+     "text": "The voice is washed out."
+    },
+    {
+     "qualified": false,
+     "text": "The singer sounds swimming in ambience."
+    }
+   ],
+   "too_wet|None|1": [
+    {
+     "qualified": false,
+     "text": "The vocal sounds drowned in reverb."
+    },
+    {
+     "qualified": false,
+     "text": "The voice is washed out."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal is swimming in ambience."
+    },
+    {
+     "qualified": false,
+     "text": "The singer is distant and diffuse."
+    }
+   ],
+   "too_wet|None|7": [
+    {
+     "qualified": false,
+     "text": "The lead vocal sounds distant and diffuse."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal sounds washed out."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal sounds drowned in reverb."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal is drowned in reverb."
+    }
+   ],
+   "too_wet|medium|0": [
+    {
+     "qualified": true,
+     "text": "The singer sounds clearly washed out."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal is drowned in reverb."
+    },
+    {
+     "qualified": true,
+     "text": "The vocal sounds noticeably washed out."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal sounds drowned in reverb."
+    }
+   ],
+   "too_wet|medium|1": [
+    {
+     "qualified": true,
+     "text": "The singer is noticeably washed out."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal sounds distant and diffuse."
+    },
+    {
+     "qualified": true,
+     "text": "The vocal sounds clearly drowned in reverb."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal is washed out."
+    }
+   ],
+   "too_wet|medium|7": [
+    {
+     "qualified": false,
+     "text": "The singer is distant and diffuse."
+    },
+    {
+     "qualified": true,
+     "text": "The voice is clearly washed out."
+    },
+    {
+     "qualified": false,
+     "text": "The singer sounds drowned in reverb."
+    },
+    {
+     "qualified": true,
+     "text": "The lead vocal sounds noticeably drowned in reverb."
+    }
+   ],
+   "too_wet|mild|0": [
+    {
+     "qualified": true,
+     "text": "The singer sounds slightly washed out."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal sounds distant and diffuse."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal sounds drowned in reverb."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal is drowned in reverb."
+    }
+   ],
+   "too_wet|mild|1": [
+    {
+     "qualified": true,
+     "text": "The vocal sounds slightly washed out."
+    },
+    {
+     "qualified": true,
+     "text": "The lead vocal sounds slightly washed out."
+    },
+    {
+     "qualified": true,
+     "text": "The singer is slightly drowned in reverb."
+    },
+    {
+     "qualified": true,
+     "text": "The singer is a bit drowned in reverb."
+    }
+   ],
+   "too_wet|mild|7": [
+    {
+     "qualified": false,
+     "text": "The voice sounds washed out."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal is distant and diffuse."
+    },
+    {
+     "qualified": true,
+     "text": "The voice sounds a bit washed out."
+    },
+    {
+     "qualified": true,
+     "text": "The voice is a bit washed out."
+    }
+   ],
+   "too_wet|severe|0": [
+    {
+     "qualified": false,
+     "text": "The singer is drowned in reverb."
+    },
+    {
+     "qualified": true,
+     "text": "The singer is completely washed out."
+    },
+    {
+     "qualified": true,
+     "text": "The singer sounds severely drowned in reverb."
+    },
+    {
+     "qualified": true,
+     "text": "The lead vocal sounds severely drowned in reverb."
+    }
+   ],
+   "too_wet|severe|1": [
+    {
+     "qualified": false,
+     "text": "The voice sounds distant and diffuse."
+    },
+    {
+     "qualified": true,
+     "text": "The lead vocal sounds severely washed out."
+    },
+    {
+     "qualified": false,
+     "text": "The singer sounds swimming in ambience."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal sounds washed out."
+    }
+   ],
+   "too_wet|severe|7": [
+    {
+     "qualified": true,
+     "text": "The singer sounds severely washed out."
+    },
+    {
+     "qualified": true,
+     "text": "The singer is severely drowned in reverb."
+    },
+    {
+     "qualified": false,
+     "text": "The voice is distant and diffuse."
+    },
+    {
+     "qualified": false,
+     "text": "The voice sounds washed out."
+    }
+   ],
+   "under_compressed|None|0": [
+    {
+     "qualified": false,
+     "text": "The singer is unpredictable from quiet to loud."
+    },
+    {
+     "qualified": false,
+     "text": "The singer is uneven."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal sounds wild and unsteady."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal sounds uneven."
+    }
+   ],
+   "under_compressed|None|1": [
+    {
+     "qualified": false,
+     "text": "The singer is jumping around in level."
+    },
+    {
+     "qualified": false,
+     "text": "The singer sounds unpredictable from quiet to loud."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal is wild and unsteady."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal is wildly inconsistent between loud and soft."
+    }
+   ],
+   "under_compressed|None|7": [
+    {
+     "qualified": false,
+     "text": "The vocal is jumping around in level."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal is wild and unsteady."
+    },
+    {
+     "qualified": false,
+     "text": "The singer sounds jumping around in level."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal is wildly inconsistent between loud and soft."
+    }
+   ],
+   "under_compressed|medium|0": [
+    {
+     "qualified": false,
+     "text": "The vocal sounds dynamically uncontrolled."
+    },
+    {
+     "qualified": false,
+     "text": "The singer sounds impossible to pin down at one steady level."
+    },
+    {
+     "qualified": true,
+     "text": "The singer is noticeably uneven."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal is wild and unsteady."
+    }
+   ],
+   "under_compressed|medium|1": [
+    {
+     "qualified": false,
+     "text": "The voice is impossible to pin down at one steady level."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal sounds dynamically uncontrolled."
+    },
+    {
+     "qualified": true,
+     "text": "The lead vocal is clearly uneven."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal is wildly inconsistent between loud and soft."
+    }
+   ],
+   "under_compressed|medium|7": [
+    {
+     "qualified": true,
+     "text": "The singer is clearly uneven."
+    },
+    {
+     "qualified": true,
+     "text": "The lead vocal is noticeably uneven."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal is dynamically uncontrolled."
+    },
+    {
+     "qualified": true,
+     "text": "The voice sounds clearly uneven."
+    }
+   ],
+   "under_compressed|mild|0": [
+    {
+     "qualified": true,
+     "text": "The voice is a bit dynamically uncontrolled."
+    },
+    {
+     "qualified": false,
+     "text": "The singer is wild and unsteady."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal sounds wildly inconsistent between loud and soft."
+    },
+    {
+     "qualified": false,
+     "text": "The lead vocal sounds all over the place from note to note."
+    }
+   ],
+   "under_compressed|mild|1": [
+    {
+     "qualified": false,
+     "text": "The voice sounds all over the place from note to note."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal sounds jumping around in level."
+    },
+    {
+     "qualified": true,
+     "text": "The vocal sounds slightly uneven."
+    },
+    {
+     "qualified": true,
+     "text": "The vocal sounds slightly dynamically uncontrolled."
+    }
+   ],
+   "under_compressed|mild|7": [
+    {
+     "qualified": true,
+     "text": "The vocal is slightly uneven."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal sounds unpredictable from quiet to loud."
+    },
+    {
+     "qualified": true,
+     "text": "The vocal sounds slightly dynamically uncontrolled."
+    },
+    {
+     "qualified": true,
+     "text": "The singer is slightly uneven."
+    }
+   ],
+   "under_compressed|severe|0": [
+    {
+     "qualified": true,
+     "text": "The singer is severely uneven."
+    },
+    {
+     "qualified": false,
+     "text": "The voice is jumping around in level."
+    },
+    {
+     "qualified": true,
+     "text": "The vocal sounds completely uneven."
+    },
+    {
+     "qualified": true,
+     "text": "The vocal sounds severely dynamically uncontrolled."
+    }
+   ],
+   "under_compressed|severe|1": [
+    {
+     "qualified": false,
+     "text": "The vocal is uneven."
+    },
+    {
+     "qualified": true,
+     "text": "The lead vocal is severely uneven."
+    },
+    {
+     "qualified": true,
+     "text": "The vocal sounds completely uneven."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal sounds dynamically uncontrolled."
+    }
+   ],
+   "under_compressed|severe|7": [
+    {
+     "qualified": true,
+     "text": "The singer sounds severely uneven."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal sounds unpredictable from quiet to loud."
+    },
+    {
+     "qualified": false,
+     "text": "The singer is uneven."
+    },
+    {
+     "qualified": false,
+     "text": "The vocal is impossible to pin down at one steady level."
+    }
+   ]
+  },
+  "scope": {
+   "dull": [
+    "up top",
+    ""
+   ],
+   "harsh": [
+    "up top",
+    "in the presence range",
+    ""
+   ],
+   "masking": [
+    ""
+   ],
+   "muddy": [
+    "in the low mids",
+    ""
+   ],
+   "over_compressed": [
+    ""
+   ],
+   "thin": [
+    "down low",
+    ""
+   ],
+   "too_dry": [
+    ""
+   ],
+   "too_loud": [
+    ""
+   ],
+   "too_quiet": [
+    ""
+   ],
+   "too_wet": [
+    ""
+   ],
+   "under_compressed": [
+    ""
+   ]
+  },
+  "severities": [
+   "mild",
+   "medium",
+   "severe"
+  ],
+  "slot_swap_negatives": {
+   "dull|figure": {
+    "direction_swap": [
+     {
+      "qualified": false,
+      "text": "The lead vocal sounds harsh."
+     },
+     {
+      "qualified": false,
+      "text": "The vocal sounds piercing in the presence range."
+     }
+    ],
+    "issue_swap": [
+     {
+      "qualified": false,
+      "text": "The vocal is muddy."
+     },
+     {
+      "qualified": false,
+      "text": "The lead vocal is woolly in the low mids."
+     }
+    ],
+    "subject_swap": [
+     {
+      "qualified": false,
+      "text": "The backing band is veiled."
+     },
+     {
+      "qualified": false,
+      "text": "The backing band is dark and lidded up top."
+     }
+    ]
+   },
+   "harsh|figure": {
+    "direction_swap": [
+     {
+      "qualified": false,
+      "text": "The voice sounds dull."
+     },
+     {
+      "qualified": false,
+      "text": "The lead vocal is dull."
+     }
+    ],
+    "issue_swap": [
+     {
+      "qualified": false,
+      "text": "The singer is unpredictable from quiet to loud."
+     },
+     {
+      "qualified": false,
+      "text": "The singer is uneven."
+     }
+    ],
+    "subject_swap": [
+     {
+      "qualified": false,
+      "text": "The instruments sound brittle in the presence range."
+     },
+     {
+      "qualified": false,
+      "text": "The instruments are brittle up top."
+     }
+    ]
+   },
+   "masking|figure": {
+    "issue_swap": [
+     {
+      "qualified": false,
+      "text": "The singer is unpredictable from quiet to loud."
+     },
+     {
+      "qualified": false,
+      "text": "The singer is uneven."
+     }
+    ],
+    "subject_swap": [
+     {
+      "qualified": false,
+      "text": "The backing tracks sound swallowed by the rest of the mix."
+     },
+     {
+      "qualified": false,
+      "text": "The instruments sound lost in a frequency clash with a competing instrument."
+     }
+    ]
+   },
+   "muddy|figure": {
+    "direction_swap": [
+     {
+      "qualified": false,
+      "text": "The singer sounds thin down low."
+     },
+     {
+      "qualified": false,
+      "text": "The vocal is thin."
+     }
+    ],
+    "issue_swap": [
+     {
+      "qualified": false,
+      "text": "The vocal is excessively loud."
+     },
+     {
+      "qualified": false,
+      "text": "The voice is way out in front of everything else."
+     }
+    ],
+    "subject_swap": [
+     {
+      "qualified": false,
+      "text": "The backing tracks sound boxy and congested in the low mids."
+     },
+     {
+      "qualified": false,
+      "text": "The instruments sound muddy in the low mids."
+     }
+    ]
+   },
+   "over_compressed|figure": {
+    "direction_swap": [
+     {
+      "qualified": false,
+      "text": "The singer is unpredictable from quiet to loud."
+     },
+     {
+      "qualified": false,
+      "text": "The singer is uneven."
+     }
+    ],
+    "issue_swap": [
+     {
+      "qualified": false,
+      "text": "The singer is drowned in reverb."
+     },
+     {
+      "qualified": false,
+      "text": "The vocal is washed out."
+     }
+    ],
+    "subject_swap": [
+     {
+      "qualified": false,
+      "text": "The band sounds robbed of all its natural punch."
+     },
+     {
+      "qualified": false,
+      "text": "The backing band is pumping unnaturally."
+     }
+    ]
+   },
+   "thin|figure": {
+    "direction_swap": [
+     {
+      "qualified": false,
+      "text": "The vocal is muddy."
+     },
+     {
+      "qualified": false,
+      "text": "The lead vocal is woolly in the low mids."
+     }
+    ],
+    "issue_swap": [
+     {
+      "qualified": false,
+      "text": "The voice sounds dull."
+     },
+     {
+      "qualified": false,
+      "text": "The lead vocal is dull."
+     }
+    ],
+    "subject_swap": [
+     {
+      "qualified": false,
+      "text": "The instruments sound hollow down low."
+     },
+     {
+      "qualified": false,
+      "text": "The instruments are weedy."
+     }
+    ]
+   },
+   "too_dry|figure": {
+    "direction_swap": [
+     {
+      "qualified": false,
+      "text": "The singer is drowned in reverb."
+     },
+     {
+      "qualified": false,
+      "text": "The vocal is washed out."
+     }
+    ],
+    "issue_swap": [
+     {
+      "qualified": false,
+      "text": "The lead vocal sounds lost in a frequency clash with a competing instrument."
+     },
+     {
+      "qualified": false,
+      "text": "The vocal is obscured."
+     }
+    ],
+    "subject_swap": [
+     {
+      "qualified": false,
+      "text": "The backing tracks are pasted on top of the mix."
+     },
+     {
+      "qualified": false,
+      "text": "The backing band sounds disconnected from the room."
+     }
+    ]
+   },
+   "too_loud|figure": {
+    "direction_swap": [
+     {
+      "qualified": false,
+      "text": "The voice sounds buried in the mix."
+     },
+     {
+      "qualified": false,
+      "text": "The lead vocal is too quiet."
+     }
+    ],
+    "issue_swap": [
+     {
+      "qualified": false,
+      "text": "The voice sounds pumping unnaturally."
+     },
+     {
+      "qualified": false,
+      "text": "The singer is airless from being squeezed so hard."
+     }
+    ],
+    "subject_swap": [
+     {
+      "qualified": false,
+      "text": "The band sounds far too dominant in the mix."
+     },
+     {
+      "qualified": false,
+      "text": "The backing tracks are far too dominant in the mix."
+     }
+    ]
+   },
+   "too_quiet|figure": {
+    "direction_swap": [
+     {
+      "qualified": false,
+      "text": "The vocal is excessively loud."
+     },
+     {
+      "qualified": false,
+      "text": "The voice is way out in front of everything else."
+     }
+    ],
+    "issue_swap": [
+     {
+      "qualified": false,
+      "text": "The singer sounds thin down low."
+     },
+     {
+      "qualified": false,
+      "text": "The vocal is thin."
+     }
+    ],
+    "subject_swap": [
+     {
+      "qualified": false,
+      "text": "The backing band sounds too quiet."
+     },
+     {
+      "qualified": false,
+      "text": "The backing tracks sound far behind the rest of the band."
+     }
+    ]
+   },
+   "too_wet|figure": {
+    "direction_swap": [
+     {
+      "qualified": false,
+      "text": "The vocal is bone dry."
+     },
+     {
+      "qualified": false,
+      "text": "The lead vocal is bone dry."
+     }
+    ],
+    "issue_swap": [
+     {
+      "qualified": false,
+      "text": "The voice sounds pumping unnaturally."
+     },
+     {
+      "qualified": false,
+      "text": "The singer is airless from being squeezed so hard."
+     }
+    ],
+    "subject_swap": [
+     {
+      "qualified": false,
+      "text": "The backing tracks sound washed out."
+     },
+     {
+      "qualified": false,
+      "text": "The instruments sound drowned in reverb."
+     }
+    ]
+   },
+   "under_compressed|figure": {
+    "direction_swap": [
+     {
+      "qualified": false,
+      "text": "The voice sounds pumping unnaturally."
+     },
+     {
+      "qualified": false,
+      "text": "The singer is airless from being squeezed so hard."
+     }
+    ],
+    "issue_swap": [
+     {
+      "qualified": false,
+      "text": "The lead vocal sounds harsh."
+     },
+     {
+      "qualified": false,
+      "text": "The vocal sounds piercing in the presence range."
+     }
+    ],
+    "subject_swap": [
+     {
+      "qualified": false,
+      "text": "The instruments are jumping around in level."
+     },
+     {
+      "qualified": false,
+      "text": "The backing band sounds impossible to pin down at one steady level."
+     }
+    ]
+   }
+  }
+ },
+ "provenance": {
+  "environment": {
+   "numpy": "2.4.6",
+   "pedalboard": "0.9.23",
+   "platform": "macOS-14.2-arm64-arm-64bit-Mach-O",
+   "python": "3.13.14",
+   "scipy": "1.17.1",
+   "torch": "2.12.1"
+  },
+  "generated_from": "source research implementation",
+  "source_file_sha256": {
+   "mixstate/data/captions.py": "9cf2d18b483c27f299bdcc4ba6f2d42e056e8825d1b6c69b13c14f798115be2e",
+   "mixstate/data/eval_templates.py": "835de3fa13e4e1f148835f9124ebe3763371d0dc75d98288595183e41204b852",
+   "mixstate/data/frames.py": "ebed999c1dfeb2799f258b25c9af347923329dc1c54a99d9f89d657401963e4e",
+   "mixstate/dsp/__init__.py": "559f84fac506d3b124e53a7f8c5615f011973f8d0749ae45e295fe7b0b33e47e",
+   "mixstate/dsp/dull.py": "5b703285777d6385811153be4d82c10447bc35a4ed16dc188b3ed74825f18e4e",
+   "mixstate/dsp/eq.py": "755b67aad4fc196f6b62fd85f4a231ec62a2ed1cd2cefe4c1f42cb7ecc06e244",
+   "mixstate/dsp/harsh.py": "54f3f77afced91c4f9072a6274151125899f03586cb6026f7f24d2d0a54f266d",
+   "mixstate/dsp/masking.py": "e0f6343002702366ab5b8bda4c0085101b7a21ca345150c11efe27217c402a2c",
+   "mixstate/dsp/muddy.py": "ac48c30e0bb4bbf310d84241951f9b4c72d69f669932f9fa02285c1e3fae330c",
+   "mixstate/dsp/over_compressed.py": "f2820cb456e489393a6213911bb62ba8309719d4d459e97305441ac3714327e2",
+   "mixstate/dsp/thin.py": "365496266748068707c44085173ab0e158bae74a8eab4902bd7f9199384fe97c",
+   "mixstate/dsp/too_dry.py": "7e99a18c4c41f3893891611c2727fd492af9c8fcc9db0f701cf6ab9887a0ab20",
+   "mixstate/dsp/too_loud.py": "ca22f0cb35ea92a2054d1edb2cde8ccd25361ded4db659eaea389ba48086ee23",
+   "mixstate/dsp/too_quiet.py": "1b634da0dc23685839cbe1a536aa51fa4c6c3160cea0ae7c0b438af5c66771c4",
+   "mixstate/dsp/too_wet.py": "72b3de588cd208113b9a2de8670dd09d25759ff6374aa735cc6670808086b6e0",
+   "mixstate/dsp/under_compressed.py": "56dec720181138200a30cd777fb613314660ba2dd6c6d8ee91607391aeb3a01e",
+   "mixstate/dsp/utils.py": "750c7368f4d42032c8d211d512bc914938058cb17a0c27753b7436c64b38740e",
+   "mixstate/models/backbone.py": "53f0279f2b1ba2fca8aebd71052e73eefafbb6d699e8157ac36c0f72a0f45f82",
+   "mixstate/models/fusion.py": "32c0b6979902e67aac74537c150599ada29b51a003aae604b51ca2af0d515048",
+   "scripts/build_frame_captions.py": "6b343dd00cee1ebd84742716e0c95760e2e7604d54fd6c851ac519c0fdde3183",
+   "scripts/eval4_common.py": "9fa0dced368f4099009b99b5d4922328fe45893fe87038d82f53c920d4304a5f",
+   "scripts/eval4d_selection.py": "d7394f3cc8b9ce6879d225e2c93f6becdb1426074b8c501191f0138b9e9f7ae2",
+   "scripts/eval_dry2wet.py": "4469f21263ba434084ba066280f746b3b4893bc1b75719bc7504bfafe51e3ddd",
+   "scripts/eval_mixjudge.py": "4aec41cff83bb75cac45ff21b6cfc32167009aa5434c41cfb3a26452af59b04a",
+   "scripts/train_structured.py": "752305a581f5080f628d2067c2063a1c16735d48ac9dc15c35325f52b9e24f45"
+  },
+  "source_files_missing": [],
+  "source_git": {
+   "commit": "69f78bbf4bef829c593e847fa18c417a30d511d3",
+   "dirty_paths": [
+    "M artifacts/mixjudge_netlify_bundle/index.html",
+    " M artifacts/mixjudge_paper_core.html",
+    " M scripts/build_mixjudge_scientific_deck.js",
+    "?? artifacts/mixjudge_netlify_bundle.zip",
+    "?? artifacts/mixjudge_netlify_bundle/audio/",
+    "?? artifacts/mixjudge_netlify_bundle/data/",
+    "?? artifacts/mixjudge_netlify_bundle/demo.html",
+    "?? docs/PUBLIC_REPO_REBUILD_PLAN.md",
+    "?? scripts/build_demo_audio_sprites.py",
+    "?? scripts/build_mixjudge_audio_demo.py",
+    "?? scripts/recover_eval4d_demo_audio.py"
+   ]
+  },
+  "source_repository": "/Users/jasonho/Desktop/CLAP"
+ }
+}
