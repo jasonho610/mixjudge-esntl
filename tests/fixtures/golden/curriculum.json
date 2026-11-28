@@ -3418,21 +3418,13 @@
   },
   "source_files_missing": [],
   "source_git": {
-   "commit": "69f78bbf4bef829c593e847fa18c417a30d511d3",
+   "commit": "f65f5966430fd5ee96818013eac528825b010cdc",
    "dirty_paths": [
-    "M artifacts/mixjudge_netlify_bundle/index.html",
-    " M artifacts/mixjudge_paper_core.html",
-    " M scripts/build_mixjudge_scientific_deck.js",
-    "?? artifacts/mixjudge_netlify_bundle.zip",
     "?? artifacts/mixjudge_netlify_bundle/audio/",
-    "?? artifacts/mixjudge_netlify_bundle/data/",
-    "?? artifacts/mixjudge_netlify_bundle/demo.html",
     "?? docs/PUBLIC_REPO_REBUILD_PLAN.md",
-    "?? scripts/build_demo_audio_sprites.py",
-    "?? scripts/build_mixjudge_audio_demo.py",
     "?? scripts/recover_eval4d_demo_audio.py"
    ]
   },
-  "source_repository": "/Users/jasonho/Desktop/CLAP"
+  "source_repository": "private MixJudge research repository"
  }
 }

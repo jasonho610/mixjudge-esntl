@@ -765,7 +765,10 @@ def main() -> int:
     import scipy
     provenance = {
         "generated_from": "source research implementation",
-        "source_repository": str(src),
+        # Deliberately not the absolute path: the public repository must carry
+        # no private filesystem location. The commit and the per-file hashes
+        # below are what actually identify what was read.
+        "source_repository": "private MixJudge research repository",
         "source_git": git_describe(src),
         "source_file_sha256": {
             p: file_sha256(src / p) for p in SOURCE_FILES

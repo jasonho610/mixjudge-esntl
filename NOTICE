@@ -1,0 +1,105 @@
+MixJudge — reference implementation and inference toolkit
+Copyright (c) 2026 Kuan-Hsun Ho, Yuan-Chiao Cheng, Yen-Tung Yeh, Yi-Hsuan Yang
+
+This repository's own code is MIT licensed (see LICENSE). Everything below
+belongs to someone else and keeps its own terms. Read this file before
+redistributing a build, a container, or a derived model.
+
+
+## Runtime dependencies
+
+| package | licence | why it is here |
+|---|---|---|
+| pedalboard | **GPL-3.0** | every EQ, limiter, and reverb in the recipes |
+| numpy | BSD-3-Clause | arrays and FFTs throughout |
+| scipy | BSD-3-Clause | filter design, envelopes, Spearman correlation |
+| pyloudnorm | MIT | ITU-R BS.1770-4 integrated loudness |
+| PyTorch | BSD-3-Clause | losses, fusion network, inference |
+| PyYAML | MIT | configuration files |
+| soundfile | BSD-3-Clause | reading and writing audio in the examples |
+
+### pedalboard is GPL-3.0, and that matters
+
+`mixjudge.curriculum.recipes` cannot run without pedalboard: the submitted
+curriculum's EQ curves, limiter, and reverb are pedalboard calls, and
+substituting equivalents would change the audio and therefore change what the
+curriculum teaches. Installing this package pulls in GPL-3.0 code.
+
+Distributing *this repository's source* under MIT is unaffected. Distributing
+a **combined work** — a bundled binary, a container image, or any artefact that
+ships pedalboard together with code linked against it — puts that combined
+artefact under GPL-3.0 terms. If you need to avoid that, the curriculum
+vocabulary, caption generation, grouping, targets, losses, model, and inference
+modules have no pedalboard dependency; only `recipes` does.
+
+
+## Optional dependencies
+
+| package | licence | extra |
+|---|---|---|
+| laion-clap | CC0-1.0 in its licence file, Apache-2.0 in its classifiers — the upstream package states both | `[model]` |
+| audio-separator | MIT | `[dereverb]` |
+
+### LAION-CLAP
+
+MixJudge's audio and text encoders are LAION-CLAP (Elizalde et al., ICASSP
+2023), used unmodified through the published `laion_clap` package:
+
+    https://github.com/LAION-AI/CLAP
+
+    @inproceedings{laionclap2023,
+      title     = {Large-scale Contrastive Language-Audio Pretraining with
+                   Feature Fusion and Keyword-to-Caption Augmentation},
+      author    = {Wu, Yusong and Chen, Ke and Zhang, Tianyu and Hui, Yuchen
+                   and Berg-Kirkpatrick, Taylor and Dubnov, Shlomo},
+      booktitle = {IEEE International Conference on Acoustics, Speech and
+                   Signal Processing (ICASSP)},
+      year      = {2023}
+    }
+
+    @inproceedings{htsatke2022,
+      title     = {HTS-AT: A Hierarchical Token-Semantic Audio Transformer for
+                   Sound Classification and Detection},
+      author    = {Chen, Ke and Du, Xingjian and Zhu, Bilei and Ma, Zejun and
+                   Berg-Kirkpatrick, Taylor and Dubnov, Shlomo},
+      booktitle = {IEEE International Conference on Acoustics, Speech and
+                   Signal Processing (ICASSP)},
+      year      = {2022}
+    }
+
+The research implementation this package was extracted from vendors a reduced
+copy of `laion_clap`. This package depends on the published release instead and
+does not redistribute LAION-CLAP code.
+
+### UVR-DeEcho-DeReverb
+
+One recipe, `too_dry_dereverb`, was built around a machine-learned dereverb
+model distributed with `audio-separator` (Ultimate Vocal Remover's
+`UVR-DeEcho-DeReverb.pth`). Its weights are not redistributed here and are not
+required: `apply_recipe` takes the dereverbed signal as an argument, so the
+recipe is fully usable, testable, and reproducible without the model. The
+`[dereverb]` extra exists for callers who want the original end-to-end
+behaviour, and downloads the weights from upstream on first use.
+
+
+## Model weights
+
+The released MixJudge checkpoints were trained on MoisesDB and MUSDB18-HQ and
+evaluated on MedleyDB. They are **not** covered by this repository's licence and
+are distributed separately. See README for how to obtain and verify them.
+
+
+## Source corpora — not redistributed
+
+No audio from any of these appears anywhere in this repository, including in
+the test fixtures, which are synthesized from seeded NumPy instead.
+
+| corpus | licence | role |
+|---|---|---|
+| MoisesDB (Pereira et al., ISMIR 2023) | CC BY-NC-SA 4.0 | training |
+| MUSDB18-HQ (Stöter et al., 2018) | non-commercial | training |
+| MedleyDB 1.0 / 2.0 (Bittner et al., ISMIR 2014 / 2016) | CC BY-NC-SA 4.0 | evaluation |
+
+The union of these terms is non-commercial with ShareAlike. ShareAlike is what
+constrains redistributing derived audio and derived models, which is why this
+repository ships neither.

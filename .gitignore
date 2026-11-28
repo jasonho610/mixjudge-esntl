@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+
+# Never commit weights, corpora, or rendered audio. The compliance scan
+# (scripts/check_public_repo.py) fails the build if any appear.
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.wav
+*.flac
+*.mp3
+*.npy
+*.npz
+checkpoints/

@@ -377,279 +377,34 @@
  },
  "goldens": {
   "curriculum": {
-   "bytes": 80924,
+   "bytes": 80537,
    "path": "tests/fixtures/golden/curriculum.json",
-   "sha256": "5fb9585dd336ca838320e0c272e30ff0c78c6036ba18943a6ebeb8a5302b48cf"
+   "sha256": "e9ffc53dba4a5b67bcc2a379eb85c261d3d563fac11979b54b2fcc3d178c4612"
   },
   "fusion": {
-   "bytes": 33070,
+   "bytes": 33079,
    "path": "tests/fixtures/golden/fusion.json",
-   "provenance": {
-    "environment": {
-     "numpy": "2.4.6",
-     "pedalboard": "0.9.23",
-     "platform": "macOS-14.2-arm64-arm-64bit-Mach-O",
-     "python": "3.13.14",
-     "scipy": "1.17.1",
-     "torch": "2.12.1"
-    },
-    "generated_from": "source research implementation",
-    "source_file_sha256": {
-     "mixstate/data/captions.py": "9cf2d18b483c27f299bdcc4ba6f2d42e056e8825d1b6c69b13c14f798115be2e",
-     "mixstate/data/eval_templates.py": "835de3fa13e4e1f148835f9124ebe3763371d0dc75d98288595183e41204b852",
-     "mixstate/data/frames.py": "ebed999c1dfeb2799f258b25c9af347923329dc1c54a99d9f89d657401963e4e",
-     "mixstate/dsp/__init__.py": "559f84fac506d3b124e53a7f8c5615f011973f8d0749ae45e295fe7b0b33e47e",
-     "mixstate/dsp/dull.py": "5b703285777d6385811153be4d82c10447bc35a4ed16dc188b3ed74825f18e4e",
-     "mixstate/dsp/eq.py": "755b67aad4fc196f6b62fd85f4a231ec62a2ed1cd2cefe4c1f42cb7ecc06e244",
-     "mixstate/dsp/harsh.py": "54f3f77afced91c4f9072a6274151125899f03586cb6026f7f24d2d0a54f266d",
-     "mixstate/dsp/masking.py": "e0f6343002702366ab5b8bda4c0085101b7a21ca345150c11efe27217c402a2c",
-     "mixstate/dsp/muddy.py": "ac48c30e0bb4bbf310d84241951f9b4c72d69f669932f9fa02285c1e3fae330c",
-     "mixstate/dsp/over_compressed.py": "f2820cb456e489393a6213911bb62ba8309719d4d459e97305441ac3714327e2",
-     "mixstate/dsp/thin.py": "365496266748068707c44085173ab0e158bae74a8eab4902bd7f9199384fe97c",
-     "mixstate/dsp/too_dry.py": "7e99a18c4c41f3893891611c2727fd492af9c8fcc9db0f701cf6ab9887a0ab20",
-     "mixstate/dsp/too_loud.py": "ca22f0cb35ea92a2054d1edb2cde8ccd25361ded4db659eaea389ba48086ee23",
-     "mixstate/dsp/too_quiet.py": "1b634da0dc23685839cbe1a536aa51fa4c6c3160cea0ae7c0b438af5c66771c4",
-     "mixstate/dsp/too_wet.py": "72b3de588cd208113b9a2de8670dd09d25759ff6374aa735cc6670808086b6e0",
-     "mixstate/dsp/under_compressed.py": "56dec720181138200a30cd777fb613314660ba2dd6c6d8ee91607391aeb3a01e",
-     "mixstate/dsp/utils.py": "750c7368f4d42032c8d211d512bc914938058cb17a0c27753b7436c64b38740e",
-     "mixstate/models/backbone.py": "53f0279f2b1ba2fca8aebd71052e73eefafbb6d699e8157ac36c0f72a0f45f82",
-     "mixstate/models/fusion.py": "32c0b6979902e67aac74537c150599ada29b51a003aae604b51ca2af0d515048",
-     "scripts/build_frame_captions.py": "6b343dd00cee1ebd84742716e0c95760e2e7604d54fd6c851ac519c0fdde3183",
-     "scripts/eval4_common.py": "9fa0dced368f4099009b99b5d4922328fe45893fe87038d82f53c920d4304a5f",
-     "scripts/eval4d_selection.py": "d7394f3cc8b9ce6879d225e2c93f6becdb1426074b8c501191f0138b9e9f7ae2",
-     "scripts/eval_dry2wet.py": "4469f21263ba434084ba066280f746b3b4893bc1b75719bc7504bfafe51e3ddd",
-     "scripts/eval_mixjudge.py": "4aec41cff83bb75cac45ff21b6cfc32167009aa5434c41cfb3a26452af59b04a",
-     "scripts/train_structured.py": "752305a581f5080f628d2067c2063a1c16735d48ac9dc15c35325f52b9e24f45"
-    },
-    "source_files_missing": [],
-    "source_git": {
-     "commit": "f65f5966430fd5ee96818013eac528825b010cdc",
-     "dirty_paths": [
-      "?? artifacts/mixjudge_netlify_bundle/audio/",
-      "?? docs/PUBLIC_REPO_REBUILD_PLAN.md",
-      "?? scripts/recover_eval4d_demo_audio.py"
-     ]
-    },
-    "source_repository": "/Users/jasonho/Desktop/CLAP"
-   },
-   "provenance_differs": true,
-   "sha256": "81d63267f56ab4fcbd16538436d4602d225cc7bcaa275e4e88c856b2e404299e"
+   "sha256": "f998931303c24f4cff30cfacb3fbae4e8202bbc333ee088dce073d7614540146"
   },
   "grouping": {
-   "bytes": 74756,
+   "bytes": 74765,
    "path": "tests/fixtures/golden/grouping.json",
-   "provenance": {
-    "environment": {
-     "numpy": "2.4.6",
-     "pedalboard": "0.9.23",
-     "platform": "macOS-14.2-arm64-arm-64bit-Mach-O",
-     "python": "3.13.14",
-     "scipy": "1.17.1",
-     "torch": "2.12.1"
-    },
-    "generated_from": "source research implementation",
-    "source_file_sha256": {
-     "mixstate/data/captions.py": "9cf2d18b483c27f299bdcc4ba6f2d42e056e8825d1b6c69b13c14f798115be2e",
-     "mixstate/data/eval_templates.py": "835de3fa13e4e1f148835f9124ebe3763371d0dc75d98288595183e41204b852",
-     "mixstate/data/frames.py": "ebed999c1dfeb2799f258b25c9af347923329dc1c54a99d9f89d657401963e4e",
-     "mixstate/dsp/__init__.py": "559f84fac506d3b124e53a7f8c5615f011973f8d0749ae45e295fe7b0b33e47e",
-     "mixstate/dsp/dull.py": "5b703285777d6385811153be4d82c10447bc35a4ed16dc188b3ed74825f18e4e",
-     "mixstate/dsp/eq.py": "755b67aad4fc196f6b62fd85f4a231ec62a2ed1cd2cefe4c1f42cb7ecc06e244",
-     "mixstate/dsp/harsh.py": "54f3f77afced91c4f9072a6274151125899f03586cb6026f7f24d2d0a54f266d",
-     "mixstate/dsp/masking.py": "e0f6343002702366ab5b8bda4c0085101b7a21ca345150c11efe27217c402a2c",
-     "mixstate/dsp/muddy.py": "ac48c30e0bb4bbf310d84241951f9b4c72d69f669932f9fa02285c1e3fae330c",
-     "mixstate/dsp/over_compressed.py": "f2820cb456e489393a6213911bb62ba8309719d4d459e97305441ac3714327e2",
-     "mixstate/dsp/thin.py": "365496266748068707c44085173ab0e158bae74a8eab4902bd7f9199384fe97c",
-     "mixstate/dsp/too_dry.py": "7e99a18c4c41f3893891611c2727fd492af9c8fcc9db0f701cf6ab9887a0ab20",
-     "mixstate/dsp/too_loud.py": "ca22f0cb35ea92a2054d1edb2cde8ccd25361ded4db659eaea389ba48086ee23",
-     "mixstate/dsp/too_quiet.py": "1b634da0dc23685839cbe1a536aa51fa4c6c3160cea0ae7c0b438af5c66771c4",
-     "mixstate/dsp/too_wet.py": "72b3de588cd208113b9a2de8670dd09d25759ff6374aa735cc6670808086b6e0",
-     "mixstate/dsp/under_compressed.py": "56dec720181138200a30cd777fb613314660ba2dd6c6d8ee91607391aeb3a01e",
-     "mixstate/dsp/utils.py": "750c7368f4d42032c8d211d512bc914938058cb17a0c27753b7436c64b38740e",
-     "mixstate/models/backbone.py": "53f0279f2b1ba2fca8aebd71052e73eefafbb6d699e8157ac36c0f72a0f45f82",
-     "mixstate/models/fusion.py": "32c0b6979902e67aac74537c150599ada29b51a003aae604b51ca2af0d515048",
-     "scripts/build_frame_captions.py": "6b343dd00cee1ebd84742716e0c95760e2e7604d54fd6c851ac519c0fdde3183",
-     "scripts/eval4_common.py": "9fa0dced368f4099009b99b5d4922328fe45893fe87038d82f53c920d4304a5f",
-     "scripts/eval4d_selection.py": "d7394f3cc8b9ce6879d225e2c93f6becdb1426074b8c501191f0138b9e9f7ae2",
-     "scripts/eval_dry2wet.py": "4469f21263ba434084ba066280f746b3b4893bc1b75719bc7504bfafe51e3ddd",
-     "scripts/eval_mixjudge.py": "4aec41cff83bb75cac45ff21b6cfc32167009aa5434c41cfb3a26452af59b04a",
-     "scripts/train_structured.py": "752305a581f5080f628d2067c2063a1c16735d48ac9dc15c35325f52b9e24f45"
-    },
-    "source_files_missing": [],
-    "source_git": {
-     "commit": "f65f5966430fd5ee96818013eac528825b010cdc",
-     "dirty_paths": [
-      "?? artifacts/mixjudge_netlify_bundle/audio/",
-      "?? docs/PUBLIC_REPO_REBUILD_PLAN.md",
-      "?? scripts/recover_eval4d_demo_audio.py"
-     ]
-    },
-    "source_repository": "/Users/jasonho/Desktop/CLAP"
-   },
-   "provenance_differs": true,
-   "sha256": "973d74bb55637f5cd64a722b57e8340d98934c9358c287c9240ccd51150268a6"
+   "sha256": "baa33178b6b69bb49f42c30a6eaeffff99f7e185016714e1beeb654d5cb666a2"
   },
   "inference": {
-   "bytes": 12658,
+   "bytes": 12667,
    "path": "tests/fixtures/golden/inference.json",
-   "provenance": {
-    "environment": {
-     "numpy": "2.4.6",
-     "pedalboard": "0.9.23",
-     "platform": "macOS-14.2-arm64-arm-64bit-Mach-O",
-     "python": "3.13.14",
-     "scipy": "1.17.1",
-     "torch": "2.12.1"
-    },
-    "generated_from": "source research implementation",
-    "source_file_sha256": {
-     "mixstate/data/captions.py": "9cf2d18b483c27f299bdcc4ba6f2d42e056e8825d1b6c69b13c14f798115be2e",
-     "mixstate/data/eval_templates.py": "835de3fa13e4e1f148835f9124ebe3763371d0dc75d98288595183e41204b852",
-     "mixstate/data/frames.py": "ebed999c1dfeb2799f258b25c9af347923329dc1c54a99d9f89d657401963e4e",
-     "mixstate/dsp/__init__.py": "559f84fac506d3b124e53a7f8c5615f011973f8d0749ae45e295fe7b0b33e47e",
-     "mixstate/dsp/dull.py": "5b703285777d6385811153be4d82c10447bc35a4ed16dc188b3ed74825f18e4e",
-     "mixstate/dsp/eq.py": "755b67aad4fc196f6b62fd85f4a231ec62a2ed1cd2cefe4c1f42cb7ecc06e244",
-     "mixstate/dsp/harsh.py": "54f3f77afced91c4f9072a6274151125899f03586cb6026f7f24d2d0a54f266d",
-     "mixstate/dsp/masking.py": "e0f6343002702366ab5b8bda4c0085101b7a21ca345150c11efe27217c402a2c",
-     "mixstate/dsp/muddy.py": "ac48c30e0bb4bbf310d84241951f9b4c72d69f669932f9fa02285c1e3fae330c",
-     "mixstate/dsp/over_compressed.py": "f2820cb456e489393a6213911bb62ba8309719d4d459e97305441ac3714327e2",
-     "mixstate/dsp/thin.py": "365496266748068707c44085173ab0e158bae74a8eab4902bd7f9199384fe97c",
-     "mixstate/dsp/too_dry.py": "7e99a18c4c41f3893891611c2727fd492af9c8fcc9db0f701cf6ab9887a0ab20",
-     "mixstate/dsp/too_loud.py": "ca22f0cb35ea92a2054d1edb2cde8ccd25361ded4db659eaea389ba48086ee23",
-     "mixstate/dsp/too_quiet.py": "1b634da0dc23685839cbe1a536aa51fa4c6c3160cea0ae7c0b438af5c66771c4",
-     "mixstate/dsp/too_wet.py": "72b3de588cd208113b9a2de8670dd09d25759ff6374aa735cc6670808086b6e0",
-     "mixstate/dsp/under_compressed.py": "56dec720181138200a30cd777fb613314660ba2dd6c6d8ee91607391aeb3a01e",
-     "mixstate/dsp/utils.py": "750c7368f4d42032c8d211d512bc914938058cb17a0c27753b7436c64b38740e",
-     "mixstate/models/backbone.py": "53f0279f2b1ba2fca8aebd71052e73eefafbb6d699e8157ac36c0f72a0f45f82",
-     "mixstate/models/fusion.py": "32c0b6979902e67aac74537c150599ada29b51a003aae604b51ca2af0d515048",
-     "scripts/build_frame_captions.py": "6b343dd00cee1ebd84742716e0c95760e2e7604d54fd6c851ac519c0fdde3183",
-     "scripts/eval4_common.py": "9fa0dced368f4099009b99b5d4922328fe45893fe87038d82f53c920d4304a5f",
-     "scripts/eval4d_selection.py": "d7394f3cc8b9ce6879d225e2c93f6becdb1426074b8c501191f0138b9e9f7ae2",
-     "scripts/eval_dry2wet.py": "4469f21263ba434084ba066280f746b3b4893bc1b75719bc7504bfafe51e3ddd",
-     "scripts/eval_mixjudge.py": "4aec41cff83bb75cac45ff21b6cfc32167009aa5434c41cfb3a26452af59b04a",
-     "scripts/train_structured.py": "752305a581f5080f628d2067c2063a1c16735d48ac9dc15c35325f52b9e24f45"
-    },
-    "source_files_missing": [],
-    "source_git": {
-     "commit": "f65f5966430fd5ee96818013eac528825b010cdc",
-     "dirty_paths": [
-      "?? artifacts/mixjudge_netlify_bundle/audio/",
-      "?? docs/PUBLIC_REPO_REBUILD_PLAN.md",
-      "?? scripts/recover_eval4d_demo_audio.py"
-     ]
-    },
-    "source_repository": "/Users/jasonho/Desktop/CLAP"
-   },
-   "provenance_differs": true,
-   "sha256": "2f8e9685c8f388306d1594c4401c0d01d000428c509d5049a688521f2dee7772"
+   "sha256": "4cbedd52408c7eccb55914c374adb51411b1b5957056e6f3e79e5af1e5318409"
   },
   "losses": {
-   "bytes": 295850,
+   "bytes": 295859,
    "path": "tests/fixtures/golden/losses.json",
-   "provenance": {
-    "environment": {
-     "numpy": "2.4.6",
-     "pedalboard": "0.9.23",
-     "platform": "macOS-14.2-arm64-arm-64bit-Mach-O",
-     "python": "3.13.14",
-     "scipy": "1.17.1",
-     "torch": "2.12.1"
-    },
-    "generated_from": "source research implementation",
-    "source_file_sha256": {
-     "mixstate/data/captions.py": "9cf2d18b483c27f299bdcc4ba6f2d42e056e8825d1b6c69b13c14f798115be2e",
-     "mixstate/data/eval_templates.py": "835de3fa13e4e1f148835f9124ebe3763371d0dc75d98288595183e41204b852",
-     "mixstate/data/frames.py": "ebed999c1dfeb2799f258b25c9af347923329dc1c54a99d9f89d657401963e4e",
-     "mixstate/dsp/__init__.py": "559f84fac506d3b124e53a7f8c5615f011973f8d0749ae45e295fe7b0b33e47e",
-     "mixstate/dsp/dull.py": "5b703285777d6385811153be4d82c10447bc35a4ed16dc188b3ed74825f18e4e",
-     "mixstate/dsp/eq.py": "755b67aad4fc196f6b62fd85f4a231ec62a2ed1cd2cefe4c1f42cb7ecc06e244",
-     "mixstate/dsp/harsh.py": "54f3f77afced91c4f9072a6274151125899f03586cb6026f7f24d2d0a54f266d",
-     "mixstate/dsp/masking.py": "e0f6343002702366ab5b8bda4c0085101b7a21ca345150c11efe27217c402a2c",
-     "mixstate/dsp/muddy.py": "ac48c30e0bb4bbf310d84241951f9b4c72d69f669932f9fa02285c1e3fae330c",
-     "mixstate/dsp/over_compressed.py": "f2820cb456e489393a6213911bb62ba8309719d4d459e97305441ac3714327e2",
-     "mixstate/dsp/thin.py": "365496266748068707c44085173ab0e158bae74a8eab4902bd7f9199384fe97c",
-     "mixstate/dsp/too_dry.py": "7e99a18c4c41f3893891611c2727fd492af9c8fcc9db0f701cf6ab9887a0ab20",
-     "mixstate/dsp/too_loud.py": "ca22f0cb35ea92a2054d1edb2cde8ccd25361ded4db659eaea389ba48086ee23",
-     "mixstate/dsp/too_quiet.py": "1b634da0dc23685839cbe1a536aa51fa4c6c3160cea0ae7c0b438af5c66771c4",
-     "mixstate/dsp/too_wet.py": "72b3de588cd208113b9a2de8670dd09d25759ff6374aa735cc6670808086b6e0",
-     "mixstate/dsp/under_compressed.py": "56dec720181138200a30cd777fb613314660ba2dd6c6d8ee91607391aeb3a01e",
-     "mixstate/dsp/utils.py": "750c7368f4d42032c8d211d512bc914938058cb17a0c27753b7436c64b38740e",
-     "mixstate/models/backbone.py": "53f0279f2b1ba2fca8aebd71052e73eefafbb6d699e8157ac36c0f72a0f45f82",
-     "mixstate/models/fusion.py": "32c0b6979902e67aac74537c150599ada29b51a003aae604b51ca2af0d515048",
-     "scripts/build_frame_captions.py": "6b343dd00cee1ebd84742716e0c95760e2e7604d54fd6c851ac519c0fdde3183",
-     "scripts/eval4_common.py": "9fa0dced368f4099009b99b5d4922328fe45893fe87038d82f53c920d4304a5f",
-     "scripts/eval4d_selection.py": "d7394f3cc8b9ce6879d225e2c93f6becdb1426074b8c501191f0138b9e9f7ae2",
-     "scripts/eval_dry2wet.py": "4469f21263ba434084ba066280f746b3b4893bc1b75719bc7504bfafe51e3ddd",
-     "scripts/eval_mixjudge.py": "4aec41cff83bb75cac45ff21b6cfc32167009aa5434c41cfb3a26452af59b04a",
-     "scripts/train_structured.py": "752305a581f5080f628d2067c2063a1c16735d48ac9dc15c35325f52b9e24f45"
-    },
-    "source_files_missing": [],
-    "source_git": {
-     "commit": "f65f5966430fd5ee96818013eac528825b010cdc",
-     "dirty_paths": [
-      "?? artifacts/mixjudge_netlify_bundle/audio/",
-      "?? docs/PUBLIC_REPO_REBUILD_PLAN.md",
-      "?? scripts/recover_eval4d_demo_audio.py"
-     ]
-    },
-    "source_repository": "/Users/jasonho/Desktop/CLAP"
-   },
-   "provenance_differs": true,
-   "sha256": "2d617f1e3f706a5f862633dcb49373f914334d967242445970648fc632538313"
+   "sha256": "a492b73db1faa68cc8dc64778132ad8308b9b2b6b5e17fce9a8f680b635d1bdf"
   },
   "recipes": {
-   "bytes": 126959,
+   "bytes": 126968,
    "path": "tests/fixtures/golden/recipes.json",
-   "provenance": {
-    "environment": {
-     "numpy": "2.4.6",
-     "pedalboard": "0.9.23",
-     "platform": "macOS-14.2-arm64-arm-64bit-Mach-O",
-     "python": "3.13.14",
-     "scipy": "1.17.1",
-     "torch": "2.12.1"
-    },
-    "generated_from": "source research implementation",
-    "source_file_sha256": {
-     "mixstate/data/captions.py": "9cf2d18b483c27f299bdcc4ba6f2d42e056e8825d1b6c69b13c14f798115be2e",
-     "mixstate/data/eval_templates.py": "835de3fa13e4e1f148835f9124ebe3763371d0dc75d98288595183e41204b852",
-     "mixstate/data/frames.py": "ebed999c1dfeb2799f258b25c9af347923329dc1c54a99d9f89d657401963e4e",
-     "mixstate/dsp/__init__.py": "559f84fac506d3b124e53a7f8c5615f011973f8d0749ae45e295fe7b0b33e47e",
-     "mixstate/dsp/dull.py": "5b703285777d6385811153be4d82c10447bc35a4ed16dc188b3ed74825f18e4e",
-     "mixstate/dsp/eq.py": "755b67aad4fc196f6b62fd85f4a231ec62a2ed1cd2cefe4c1f42cb7ecc06e244",
-     "mixstate/dsp/harsh.py": "54f3f77afced91c4f9072a6274151125899f03586cb6026f7f24d2d0a54f266d",
-     "mixstate/dsp/masking.py": "e0f6343002702366ab5b8bda4c0085101b7a21ca345150c11efe27217c402a2c",
-     "mixstate/dsp/muddy.py": "ac48c30e0bb4bbf310d84241951f9b4c72d69f669932f9fa02285c1e3fae330c",
-     "mixstate/dsp/over_compressed.py": "f2820cb456e489393a6213911bb62ba8309719d4d459e97305441ac3714327e2",
-     "mixstate/dsp/thin.py": "365496266748068707c44085173ab0e158bae74a8eab4902bd7f9199384fe97c",
-     "mixstate/dsp/too_dry.py": "7e99a18c4c41f3893891611c2727fd492af9c8fcc9db0f701cf6ab9887a0ab20",
-     "mixstate/dsp/too_loud.py": "ca22f0cb35ea92a2054d1edb2cde8ccd25361ded4db659eaea389ba48086ee23",
-     "mixstate/dsp/too_quiet.py": "1b634da0dc23685839cbe1a536aa51fa4c6c3160cea0ae7c0b438af5c66771c4",
-     "mixstate/dsp/too_wet.py": "72b3de588cd208113b9a2de8670dd09d25759ff6374aa735cc6670808086b6e0",
-     "mixstate/dsp/under_compressed.py": "56dec720181138200a30cd777fb613314660ba2dd6c6d8ee91607391aeb3a01e",
-     "mixstate/dsp/utils.py": "750c7368f4d42032c8d211d512bc914938058cb17a0c27753b7436c64b38740e",
-     "mixstate/models/backbone.py": "53f0279f2b1ba2fca8aebd71052e73eefafbb6d699e8157ac36c0f72a0f45f82",
-     "mixstate/models/fusion.py": "32c0b6979902e67aac74537c150599ada29b51a003aae604b51ca2af0d515048",
-     "scripts/build_frame_captions.py": "6b343dd00cee1ebd84742716e0c95760e2e7604d54fd6c851ac519c0fdde3183",
-     "scripts/eval4_common.py": "9fa0dced368f4099009b99b5d4922328fe45893fe87038d82f53c920d4304a5f",
-     "scripts/eval4d_selection.py": "d7394f3cc8b9ce6879d225e2c93f6becdb1426074b8c501191f0138b9e9f7ae2",
-     "scripts/eval_dry2wet.py": "4469f21263ba434084ba066280f746b3b4893bc1b75719bc7504bfafe51e3ddd",
-     "scripts/eval_mixjudge.py": "4aec41cff83bb75cac45ff21b6cfc32167009aa5434c41cfb3a26452af59b04a",
-     "scripts/train_structured.py": "752305a581f5080f628d2067c2063a1c16735d48ac9dc15c35325f52b9e24f45"
-    },
-    "source_files_missing": [],
-    "source_git": {
-     "commit": "f65f5966430fd5ee96818013eac528825b010cdc",
-     "dirty_paths": [
-      "?? artifacts/mixjudge_netlify_bundle/audio/",
-      "?? docs/PUBLIC_REPO_REBUILD_PLAN.md",
-      "?? scripts/recover_eval4d_demo_audio.py"
-     ]
-    },
-    "source_repository": "/Users/jasonho/Desktop/CLAP"
-   },
-   "provenance_differs": true,
-   "sha256": "ea453965b365401a2f4e5b067715912e167a7ceb84929c8715f9bc88e413e2de"
+   "sha256": "4987661246249658429978a376b106416bdb46d99cc9d40c253b0d1d820c8a4c"
   }
  },
  "goldens_missing_for_components": [],
@@ -707,29 +462,37 @@
   },
   "source_files_missing": [],
   "source_git": {
-   "commit": "69f78bbf4bef829c593e847fa18c417a30d511d3",
+   "commit": "f65f5966430fd5ee96818013eac528825b010cdc",
    "dirty_paths": [
-    "M artifacts/mixjudge_netlify_bundle/index.html",
-    " M artifacts/mixjudge_paper_core.html",
-    " M scripts/build_mixjudge_scientific_deck.js",
-    "?? artifacts/mixjudge_netlify_bundle.zip",
     "?? artifacts/mixjudge_netlify_bundle/audio/",
-    "?? artifacts/mixjudge_netlify_bundle/data/",
-    "?? artifacts/mixjudge_netlify_bundle/demo.html",
     "?? docs/PUBLIC_REPO_REBUILD_PLAN.md",
-    "?? scripts/build_demo_audio_sprites.py",
-    "?? scripts/build_mixjudge_audio_demo.py",
     "?? scripts/recover_eval4d_demo_audio.py"
    ]
   },
-  "source_repository": "/Users/jasonho/Desktop/CLAP"
+  "source_repository": "private MixJudge research repository"
  },
  "submitted_config": {
   "arm": "b2_joint_stage3_text2",
-  "checkpoint": "/workspace/data/v3_runs_recap/b2_joint_stage3_text2/best.pt",
-  "checkpoint_sha256": "e644dd4d6ce71d56e0dcf4649de14991a5567d0603c4777fe47b6f66af20f68f",
-  "clap_backbone": "music_audioset_epoch_15_esc_90.14.pt",
+  "checkpoint": {
+   "bytes": 194834225,
+   "remote_path": "checkpoints/e644dd4d6ce71d56__b2_joint_stage3_text2_best.pt",
+   "repo_id": "Jasonho610/mixjudge-checkpoints",
+   "sha256": "e644dd4d6ce71d56e0dcf4649de14991a5567d0603c4777fe47b6f66af20f68f"
+  },
+  "clap_backbone": {
+   "bytes": 2352471003,
+   "license": "not stated by its publisher",
+   "name": "music_audioset_epoch_15_esc_90.14.pt",
+   "remote_path": "checkpoints/fae3e9c087f2909c__music_audioset_epoch_15_esc_90.14.pt",
+   "repo_id": "Jasonho610/mixjudge-checkpoints"
+  },
   "fusion_only_arm": "siglip_rank_full",
+  "fusion_only_checkpoint": {
+   "bytes": 31481493,
+   "remote_path": "checkpoints/d53f2f4d916c0d87__sweep_c4_a6_full_best.pt",
+   "repo_id": "Jasonho610/mixjudge-checkpoints",
+   "sha256": "d53f2f4d916c0d87fc863d2953c5690e75efaec00c15a16354eeb2e6c75e873a"
+  },
   "fusion_shape": "2560 -> 2048 -> 1024 -> 512",
   "hyperparameters": {
    "bias_init": -10.0,

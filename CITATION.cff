@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: If you use MixJudge, please cite the paper.
+title: "MixJudge: Learning a Language-Queryable Critic for Vocal Mixing"
+abstract: >-
+  Mixing requires not only applying processing but also assessing the
+  resulting mix. MixJudge is a language-queryable audio critic trained on a
+  curriculum of 11 vocal-mix issues at multiple severity levels. It retrieves
+  mixing issues, distinguishes opposite issues, and orders the severity of an
+  issue, and its judgments transfer to menu selection among processing
+  candidates.
+type: software
+repository-code: "https://github.com/jasonho610/mixjudge-esntl"
+url: "https://mixjudge.netlify.app/"
+license: MIT
+version: 0.1.0
+authors:
+  - family-names: Ho
+    given-names: Kuan-Hsun
+  - family-names: Cheng
+    given-names: Yuan-Chiao
+    affiliation: Music Informatics Group, Georgia Institute of Technology
+  - family-names: Yeh
+    given-names: Yen-Tung
+    affiliation: Music and AI Lab, National Taiwan University
+  - family-names: Yang
+    given-names: Yi-Hsuan
+    affiliation: Music and AI Lab, National Taiwan University; AI-CoRE, National Taiwan University
+preferred-citation:
+  type: article
+  title: "MixJudge: Learning a Language-Queryable Critic for Vocal Mixing"
+  year: 2026
+  month: 10
+  journal: arXiv preprint
+  identifiers:
+    - type: other
+      value: "arXiv:2610.30783"
+  notes: Submitted to ICASSP 2027
+  authors:
+    - family-names: Ho
+      given-names: Kuan-Hsun
+    - family-names: Cheng
+      given-names: Yuan-Chiao
+    - family-names: Yeh
+      given-names: Yen-Tung
+    - family-names: Yang
+      given-names: Yi-Hsuan

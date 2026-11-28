@@ -123,7 +123,7 @@ case for both of an inverted-gate pair.
 ## Tests executed
 
 ```
-$ MIXJUDGE_SOURCE=/Users/jasonho/Desktop/CLAP python3 scripts/check_contract.py
+$ MIXJUDGE_SOURCE=<research repo> python3 scripts/check_contract.py
 PASS manifest sources exist -- 52 references resolved
 PASS source hashes match -- 25 files unchanged since freeze
 PASS no binary audio in fixtures -- all 24 fixtures synthesized by tests/fixtures/signals.py

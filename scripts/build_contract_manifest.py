@@ -46,10 +46,29 @@ PAPER = {
 SUBMITTED_CONFIG = {
     "arm": "b2_joint_stage3_text2",
     "role": "the paper's adapted MixJudge",
-    "checkpoint": "/workspace/data/v3_runs_recap/b2_joint_stage3_text2/best.pt",
-    "checkpoint_sha256":
-        "e644dd4d6ce71d56e0dcf4649de14991a5567d0603c4777fe47b6f66af20f68f",
-    "clap_backbone": "music_audioset_epoch_15_esc_90.14.pt",
+    "checkpoint": {
+        "repo_id": "Jasonho610/mixjudge-checkpoints",
+        "remote_path":
+            "checkpoints/e644dd4d6ce71d56__b2_joint_stage3_text2_best.pt",
+        "sha256":
+            "e644dd4d6ce71d56e0dcf4649de14991a5567d0603c4777fe47b6f66af20f68f",
+        "bytes": 194834225,
+    },
+    "fusion_only_checkpoint": {
+        "repo_id": "Jasonho610/mixjudge-checkpoints",
+        "remote_path": "checkpoints/d53f2f4d916c0d87__sweep_c4_a6_full_best.pt",
+        "sha256":
+            "d53f2f4d916c0d87fc863d2953c5690e75efaec00c15a16354eeb2e6c75e873a",
+        "bytes": 31481493,
+    },
+    "clap_backbone": {
+        "name": "music_audioset_epoch_15_esc_90.14.pt",
+        "repo_id": "Jasonho610/mixjudge-checkpoints",
+        "remote_path":
+            "checkpoints/fae3e9c087f2909c__music_audioset_epoch_15_esc_90.14.pt",
+        "bytes": 2352471003,
+        "license": "not stated by its publisher",
+    },
     "hyperparameters": {
         "seed": 42,
         "epochs": 60,
