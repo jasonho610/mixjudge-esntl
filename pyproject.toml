@@ -70,6 +70,7 @@ include = ["mixjudge*"]
 
 [tool.setuptools.package-data]
 mixjudge = ["py.typed"]
+"mixjudge.curriculum" = ["curriculum.yaml"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
