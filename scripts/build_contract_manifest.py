@@ -332,17 +332,36 @@ COMPONENTS = {
             "scripts/train_structured.py :: checkpoint save block",
         ],
         "public": ["mixjudge/model/checkpoint.py"],
-        "golden": None,
-        "tolerance": "not_yet_verifiable",
+        "golden": "model.json",
+        "tolerance": 5e-06,
         "tolerance_reason":
-            "UNRESOLVED. No MixJudge checkpoint and no CLAP backbone "
-            "checkpoint is present on the extraction machine, and the archive "
-            "holding them (Jasonho610/mixjudge-checkpoints) is private pending "
-            "the licensing question recorded as T9 in the research "
-            "repository's docs/limitations/threats.md. The loader, its "
-            "key-coverage assertions, and its hash verification are "
-            "implemented and unit-tested against a synthetic checkpoint of the "
-            "same structure; agreement with the released weights is untested.",
+            "RESOLVED in Phase 6: the checkpoint archive became public during "
+            "the rebuild, so the loader is verified against the released "
+            "adapted checkpoint rather than a synthetic stand-in. All three "
+            "released files match the SHA-256 values recorded in the research "
+            "repository's own archive manifest. The comparison is independent "
+            "on the audio side — the golden came through the research "
+            "repository's vendored laion_clap, this package depends on the "
+            "published release — so text embeddings are bit-identical while "
+            "per-issue similarities agree to 4.5e-07. The tolerance is set an "
+            "order of magnitude above that measured worst case, because the "
+            "audio path runs a resampler, a mel transform and a 72M-parameter "
+            "encoder in float32 and two library copies accumulate in "
+            "different orders.",
+        "findings": [
+            "extra_params is None in both released checkpoints: the trained "
+            "SigLIP scale and bias were never persisted. Inference is "
+            "unaffected (cosine similarity never touches them), but "
+            "recomputing the training loss from a released checkpoint uses "
+            "the initialization values.",
+            "the checkpoints carry dim_head and severity_head, auxiliary "
+            "objectives the submitted inference path ignores. This package "
+            "constructs them so the checkpoint loads with zero unexpected "
+            "keys, which is what makes the key-coverage check meaningful.",
+            "laion-clap declares neither torchvision (imported at module "
+            "load) nor torchaudio (the 44.1-to-48 kHz resample at the model "
+            "boundary); both are in the [model] extra.",
+        ],
     },
     "issue_evidence": {
         "paper_claim":
@@ -525,8 +544,8 @@ DECLARED_GAPS = [
             "Phase 0: golden outputs can be regenerated from the source "
             "implementation; Phase 6: the public checkpoint reproduces source "
             "scores",
-        "unsatisfied_for": ["checkpoint_loading", "clap_encoders",
-                            "trained_scores"],
+        "status": "LARGELY CLOSED in Phase 6 — see resolution",
+        "unsatisfied_for": ["gpu_inference", "fusion_only_scores"],
         "finding":
             "no MixJudge checkpoint and no CLAP backbone checkpoint is present "
             "on the extraction machine. Every golden in this contract is "
@@ -540,11 +559,16 @@ DECLARED_GAPS = [
             "/workspace on the GPU server",
         ],
         "resolution":
-            "PASS WITH TODO, which the plan's Phase 0 gate explicitly permits "
-            "for missing checkpoint redistribution permission. The fusion "
-            "equivalence test covers the novel architecture because "
-            "`fuse_embeddings` consumes precomputed slot embeddings and needs "
-            "no encoder.",
+            "The checkpoint archive became public during the rebuild, so "
+            "Phase 6 ran its real gate: the adapted checkpoint, the CLAP "
+            "backbone, and the fusion-only checkpoint were all downloaded and "
+            "hash-verified against the research repository's archive "
+            "manifest, and the public implementation reproduces the research "
+            "implementation's issue similarities to 4.5e-07 on ten fixture "
+            "states, with bit-identical text embeddings. Two items remain: "
+            "GPU inference is untested for want of a CUDA device, and the "
+            "fusion-only checkpoint is hash-verified but not score-verified "
+            "(only the adapted arm has a golden).",
     },
     {
         "requirement": "Phase 3: DSP comparisons byte-exact where the "

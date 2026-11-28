@@ -84,6 +84,8 @@ and the text; learned role embeddings mark each slot, and a relational fusion
 network combines the slots with the vocal-minus-backing and
 blend-minus-backing differences:
 
+![MixJudge architecture](assets/architecture.svg)
+
 ```
 z_A = norm F([h̃_b, h̃_v, h̃_m, h̃_v − h̃_b, h̃_m − h̃_b]),  h̃_r = h_r + e_r
 s(A, q) = z_Aᵀ z_q
@@ -100,6 +102,8 @@ Every training group holds different states of the *same* clip, so song or
 singer identity is not a usable shortcut. A **severity group** holds the clean
 state and every available severity of one recipe; a **comparison group** holds
 the clean state and up to seven recipes at one nominal severity.
+
+![Same-content batch construction](assets/batch_construction.svg)
 
 See [`docs/MODEL_AND_LOSSES.md`](docs/MODEL_AND_LOSSES.md).
 
@@ -226,6 +230,15 @@ See [`docs/LIMITATIONS.md`](docs/LIMITATIONS.md).
 pip install -e ".[dev]"
 ./scripts/self_test.sh         # everything, stops at the first failure
 pytest -q tests/equivalence    # just the comparisons against the research code
+```
+
+The model tests skip unless the weights are present. To run them:
+
+```bash
+pip install -e ".[dev,model]"
+export MIXJUDGE_CLAP_CKPT=.../fae3e9c087f2909c__music_audioset_epoch_15_esc_90.14.pt
+export MIXJUDGE_MODEL_CKPT=.../e644dd4d6ce71d56__b2_joint_stage3_text2_best.pt
+pytest -q -m needs_checkpoint
 ```
 
 The equivalence suite compares this package against outputs frozen from the

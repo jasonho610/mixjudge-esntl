@@ -200,8 +200,8 @@ class TestEndToEndSelection:
     evidence about the model's judgment.
     """
 
-    @staticmethod
     @pytest.fixture(scope="class")
+    @staticmethod
     def scored(golden_selection, mixjudge_model, signals):
         """Render and score the whole menu once for this class."""
         from mixjudge.curriculum import issues as iss

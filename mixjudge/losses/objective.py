@@ -44,9 +44,9 @@ import torch
 
 from mixjudge.curriculum import issues as iss
 from mixjudge.curriculum.grouping import (
-    COMPARISON_GROUP, SEVERITY_GROUP, Group,
+    COMPARISON_GROUP, SEVERITY_GROUP, SEVERITY_RANK, Group,
 )
-from mixjudge.curriculum.targets import severity_ranks, siglip_targets
+from mixjudge.curriculum.targets import siglip_targets
 from mixjudge.losses.opposite_issue import OPPOSITE_MARGIN, opposite_issue_loss
 from mixjudge.losses.ranking import ranking_loss
 from mixjudge.losses.selectivity import SELECTIVITY_MARGIN, selectivity_loss
@@ -93,17 +93,19 @@ class ObjectiveBreakdown:
     def check_decomposition(self, tolerance: float = 1e-6) -> None:
         """Raise unless `total` equals the weighted sum of its parts."""
         rebuilt = sum(self.weighted().values())
-        gap = float(abs(rebuilt - self.total))
+        gap = float(abs(rebuilt - self.total).detach())
         if gap > tolerance:
             raise AssertionError(
                 f"the objective does not decompose: total "
-                f"{float(self.total):.9f} but the weighted sum of its terms is "
-                f"{float(rebuilt):.9f} (difference {gap:.3e})")
+                f"{float(self.total.detach()):.9f} but the weighted sum of its "
+                f"terms is {float(rebuilt.detach()):.9f} "
+                f"(difference {gap:.3e})")
 
     def __repr__(self) -> str:
-        parts = ", ".join(f"{name}={float(value):.6f}"
+        parts = ", ".join(f"{name}={float(value.detach()):.6f}"
                           for name, value in self.terms.items())
-        return f"ObjectiveBreakdown(total={float(self.total):.6f}, {parts})"
+        return (f"ObjectiveBreakdown("
+                f"total={float(self.total.detach()):.6f}, {parts})")
 
 
 def issue_of_record(record: dict) -> str | None:
@@ -196,18 +198,25 @@ def full_objective(
               "opposite_constraints": 0}
 
     for group in groups:
+        # `group.members` index whatever list the groups were built from — a
+        # corpus, typically — while `records` and the embeddings are in batch
+        # order. Everything below reads through `rows`, never through
+        # `group.members` directly: mixing the two indexes the wrong list, and
+        # it happens to work whenever the mapping is the identity, which is
+        # exactly how it survives a narrow test.
         rows = [row[i] for i in group.members]
+        members = [records[r] for r in rows]
 
         if group.kind == SEVERITY_GROUP:
             # The issue comes from the group's most severe member, which is the
             # last one: the ladder is one recipe, so every degraded rung shares
             # an issue, and the clean rung names none.
-            issue = issue_of_record(records[group.members[-1]])
+            issue = issue_of_record(members[-1])
             if issue is None:
                 continue
             counts["severity_groups"] += 1
             scores = anchor_scores[rows, index[issue]]
-            ranks = severity_ranks(group, records)
+            ranks = [SEVERITY_RANK[r["severity"]] for r in members]
             rank_total = rank_total + ranking_loss(
                 scores, ranks, normalize=normalize_auxiliary)
             counts["ranking_pairs"] += sum(
@@ -217,7 +226,7 @@ def full_objective(
         elif group.kind == COMPARISON_GROUP:
             counts["comparison_groups"] += 1
             scores = anchor_scores[rows]
-            issues = [issue_of_record(records[i]) for i in group.members]
+            issues = [issue_of_record(r) for r in members]
             indices = [None if name is None else index[name]
                        for name in issues]
             sel_total = sel_total + selectivity_loss(

@@ -42,7 +42,12 @@
    "tolerance_reason": "caption text is a string; `caption_for` is an md5 over record identity, so it is reproducible without an RNG and has no floating-point surface at all"
   },
   "checkpoint_loading": {
-   "golden": null,
+   "findings": [
+    "extra_params is None in both released checkpoints: the trained SigLIP scale and bias were never persisted. Inference is unaffected (cosine similarity never touches them), but recomputing the training loss from a released checkpoint uses the initialization values.",
+    "the checkpoints carry dim_head and severity_head, auxiliary objectives the submitted inference path ignores. This package constructs them so the checkpoint loads with zero unexpected keys, which is what makes the key-coverage check meaningful.",
+    "laion-clap declares neither torchvision (imported at module load) nor torchaudio (the 44.1-to-48 kHz resample at the model boundary); both are in the [model] extra."
+   ],
+   "golden": "model.json",
    "paper_claim": "fusion-only updates the fusion network, role embeddings, and SigLIP scale and bias; adapted additionally updates the final HTSAT stage, the final two RoBERTa layers, and their projections (Section 3.1)",
    "public": [
     "mixjudge/model/checkpoint.py"
@@ -52,8 +57,8 @@
     "scripts/eval_mixjudge.py::load_fusion_ckpt",
     "scripts/train_structured.py :: checkpoint save block"
    ],
-   "tolerance": "not_yet_verifiable",
-   "tolerance_reason": "UNRESOLVED. No MixJudge checkpoint and no CLAP backbone checkpoint is present on the extraction machine, and the archive holding them (Jasonho610/mixjudge-checkpoints) is private pending the licensing question recorded as T9 in the research repository's docs/limitations/threats.md. The loader, its key-coverage assertions, and its hash verification are implemented and unit-tested against a synthetic checkpoint of the same structure; agreement with the released weights is untested."
+   "tolerance": 5e-06,
+   "tolerance_reason": "RESOLVED in Phase 6: the checkpoint archive became public during the rebuild, so the loader is verified against the released adapted checkpoint rather than a synthetic stand-in. All three released files match the SHA-256 values recorded in the research repository's own archive manifest. The comparison is independent on the audio side \u2014 the golden came through the research repository's vendored laion_clap, this package depends on the published release \u2014 so text embeddings are bit-identical while per-issue similarities agree to 4.5e-07. The tolerance is set an order of magnitude above that measured worst case, because the audio path runs a resampler, a mel transform and a 72M-parameter encoder in float32 and two library copies accumulate in different orders."
   },
   "curriculum_vocabulary": {
    "golden": "curriculum.json",
@@ -297,11 +302,11 @@
    ],
    "finding": "no MixJudge checkpoint and no CLAP backbone checkpoint is present on the extraction machine. Every golden in this contract is therefore generated from a path that does not require trained weights: the recipes, the captions, the grouping, the losses, the fusion forward on fixed weights, the evidence arithmetic, the menu rendering, and the distance metric.",
    "requirement": "Phase 0: golden outputs can be regenerated from the source implementation; Phase 6: the public checkpoint reproduces source scores",
-   "resolution": "PASS WITH TODO, which the plan's Phase 0 gate explicitly permits for missing checkpoint redistribution permission. The fusion equivalence test covers the novel architecture because `fuse_embeddings` consumes precomputed slot embeddings and needs no encoder.",
+   "resolution": "The checkpoint archive became public during the rebuild, so Phase 6 ran its real gate: the adapted checkpoint, the CLAP backbone, and the fusion-only checkpoint were all downloaded and hash-verified against the research repository's archive manifest, and the public implementation reproduces the research implementation's issue similarities to 4.5e-07 on ten fixture states, with bit-identical text embeddings. Two items remain: GPU inference is untested for want of a CUDA device, and the fusion-only checkpoint is hash-verified but not score-verified (only the adapted arm has a golden).",
+   "status": "LARGELY CLOSED in Phase 6 \u2014 see resolution",
    "unsatisfied_for": [
-    "checkpoint_loading",
-    "clap_encoders",
-    "trained_scores"
+    "gpu_inference",
+    "fusion_only_scores"
    ]
   },
   {
@@ -403,10 +408,122 @@
    "path": "tests/fixtures/golden/losses.json",
    "sha256": "89834a1f28af96fed3ba1220bd024e69fb98fc0604cf486af3818bac4e4a39cb"
   },
+  "model": {
+   "bytes": 27248,
+   "path": "tests/fixtures/golden/model.json",
+   "provenance": {
+    "environment": {
+     "numpy": "1.26.4",
+     "pedalboard": "0.9.26",
+     "platform": "macOS-14.2-arm64-arm-64bit-Mach-O",
+     "python": "3.13.14",
+     "scipy": "1.17.1",
+     "torch": "2.15.0"
+    },
+    "generated_from": "source research implementation",
+    "source_file_sha256": {
+     "mixstate/data/captions.py": "9cf2d18b483c27f299bdcc4ba6f2d42e056e8825d1b6c69b13c14f798115be2e",
+     "mixstate/data/eval_templates.py": "835de3fa13e4e1f148835f9124ebe3763371d0dc75d98288595183e41204b852",
+     "mixstate/data/frames.py": "ebed999c1dfeb2799f258b25c9af347923329dc1c54a99d9f89d657401963e4e",
+     "mixstate/dsp/__init__.py": "559f84fac506d3b124e53a7f8c5615f011973f8d0749ae45e295fe7b0b33e47e",
+     "mixstate/dsp/dull.py": "5b703285777d6385811153be4d82c10447bc35a4ed16dc188b3ed74825f18e4e",
+     "mixstate/dsp/eq.py": "755b67aad4fc196f6b62fd85f4a231ec62a2ed1cd2cefe4c1f42cb7ecc06e244",
+     "mixstate/dsp/harsh.py": "54f3f77afced91c4f9072a6274151125899f03586cb6026f7f24d2d0a54f266d",
+     "mixstate/dsp/masking.py": "e0f6343002702366ab5b8bda4c0085101b7a21ca345150c11efe27217c402a2c",
+     "mixstate/dsp/muddy.py": "ac48c30e0bb4bbf310d84241951f9b4c72d69f669932f9fa02285c1e3fae330c",
+     "mixstate/dsp/over_compressed.py": "f2820cb456e489393a6213911bb62ba8309719d4d459e97305441ac3714327e2",
+     "mixstate/dsp/thin.py": "365496266748068707c44085173ab0e158bae74a8eab4902bd7f9199384fe97c",
+     "mixstate/dsp/too_dry.py": "7e99a18c4c41f3893891611c2727fd492af9c8fcc9db0f701cf6ab9887a0ab20",
+     "mixstate/dsp/too_loud.py": "ca22f0cb35ea92a2054d1edb2cde8ccd25361ded4db659eaea389ba48086ee23",
+     "mixstate/dsp/too_quiet.py": "1b634da0dc23685839cbe1a536aa51fa4c6c3160cea0ae7c0b438af5c66771c4",
+     "mixstate/dsp/too_wet.py": "72b3de588cd208113b9a2de8670dd09d25759ff6374aa735cc6670808086b6e0",
+     "mixstate/dsp/under_compressed.py": "56dec720181138200a30cd777fb613314660ba2dd6c6d8ee91607391aeb3a01e",
+     "mixstate/dsp/utils.py": "750c7368f4d42032c8d211d512bc914938058cb17a0c27753b7436c64b38740e",
+     "mixstate/models/backbone.py": "53f0279f2b1ba2fca8aebd71052e73eefafbb6d699e8157ac36c0f72a0f45f82",
+     "mixstate/models/fusion.py": "32c0b6979902e67aac74537c150599ada29b51a003aae604b51ca2af0d515048",
+     "scripts/build_frame_captions.py": "6b343dd00cee1ebd84742716e0c95760e2e7604d54fd6c851ac519c0fdde3183",
+     "scripts/eval4_common.py": "9fa0dced368f4099009b99b5d4922328fe45893fe87038d82f53c920d4304a5f",
+     "scripts/eval4d_selection.py": "d7394f3cc8b9ce6879d225e2c93f6becdb1426074b8c501191f0138b9e9f7ae2",
+     "scripts/eval_dry2wet.py": "4469f21263ba434084ba066280f746b3b4893bc1b75719bc7504bfafe51e3ddd",
+     "scripts/eval_mixjudge.py": "4aec41cff83bb75cac45ff21b6cfc32167009aa5434c41cfb3a26452af59b04a",
+     "scripts/train_structured.py": "752305a581f5080f628d2067c2063a1c16735d48ac9dc15c35325f52b9e24f45"
+    },
+    "source_files_missing": [],
+    "source_git": {
+     "commit": "f65f5966430fd5ee96818013eac528825b010cdc",
+     "dirty_paths": [
+      "?? artifacts/mixjudge_netlify_bundle/audio/",
+      "?? artifacts/release_cleanup/HF_CHECKPOINT_TIERS.md",
+      "?? artifacts/release_cleanup/HF_MODEL_CARD.md",
+      "?? docs/PUBLIC_REPO_REBUILD_PLAN.md",
+      "?? scripts/recover_eval4d_demo_audio.py"
+     ]
+    },
+    "source_repository": "private MixJudge research repository"
+   },
+   "provenance_differs": true,
+   "sha256": "00f6aec76c5428025474d3fca6172af45667475217bb4d1f99f85152d691dd79"
+  },
   "recipes": {
    "bytes": 133403,
    "path": "tests/fixtures/golden/recipes.json",
    "sha256": "16c997b22d17d474851408c130dce960e6a688f9af9607fdf520c3c065727aec"
+  },
+  "selection": {
+   "bytes": 23186,
+   "path": "tests/fixtures/golden/selection.json",
+   "provenance": {
+    "environment": {
+     "numpy": "1.26.4",
+     "pedalboard": "0.9.26",
+     "platform": "macOS-14.2-arm64-arm-64bit-Mach-O",
+     "python": "3.13.14",
+     "scipy": "1.17.1",
+     "torch": "2.15.0"
+    },
+    "generated_from": "source research implementation",
+    "source_file_sha256": {
+     "mixstate/data/captions.py": "9cf2d18b483c27f299bdcc4ba6f2d42e056e8825d1b6c69b13c14f798115be2e",
+     "mixstate/data/eval_templates.py": "835de3fa13e4e1f148835f9124ebe3763371d0dc75d98288595183e41204b852",
+     "mixstate/data/frames.py": "ebed999c1dfeb2799f258b25c9af347923329dc1c54a99d9f89d657401963e4e",
+     "mixstate/dsp/__init__.py": "559f84fac506d3b124e53a7f8c5615f011973f8d0749ae45e295fe7b0b33e47e",
+     "mixstate/dsp/dull.py": "5b703285777d6385811153be4d82c10447bc35a4ed16dc188b3ed74825f18e4e",
+     "mixstate/dsp/eq.py": "755b67aad4fc196f6b62fd85f4a231ec62a2ed1cd2cefe4c1f42cb7ecc06e244",
+     "mixstate/dsp/harsh.py": "54f3f77afced91c4f9072a6274151125899f03586cb6026f7f24d2d0a54f266d",
+     "mixstate/dsp/masking.py": "e0f6343002702366ab5b8bda4c0085101b7a21ca345150c11efe27217c402a2c",
+     "mixstate/dsp/muddy.py": "ac48c30e0bb4bbf310d84241951f9b4c72d69f669932f9fa02285c1e3fae330c",
+     "mixstate/dsp/over_compressed.py": "f2820cb456e489393a6213911bb62ba8309719d4d459e97305441ac3714327e2",
+     "mixstate/dsp/thin.py": "365496266748068707c44085173ab0e158bae74a8eab4902bd7f9199384fe97c",
+     "mixstate/dsp/too_dry.py": "7e99a18c4c41f3893891611c2727fd492af9c8fcc9db0f701cf6ab9887a0ab20",
+     "mixstate/dsp/too_loud.py": "ca22f0cb35ea92a2054d1edb2cde8ccd25361ded4db659eaea389ba48086ee23",
+     "mixstate/dsp/too_quiet.py": "1b634da0dc23685839cbe1a536aa51fa4c6c3160cea0ae7c0b438af5c66771c4",
+     "mixstate/dsp/too_wet.py": "72b3de588cd208113b9a2de8670dd09d25759ff6374aa735cc6670808086b6e0",
+     "mixstate/dsp/under_compressed.py": "56dec720181138200a30cd777fb613314660ba2dd6c6d8ee91607391aeb3a01e",
+     "mixstate/dsp/utils.py": "750c7368f4d42032c8d211d512bc914938058cb17a0c27753b7436c64b38740e",
+     "mixstate/models/backbone.py": "53f0279f2b1ba2fca8aebd71052e73eefafbb6d699e8157ac36c0f72a0f45f82",
+     "mixstate/models/fusion.py": "32c0b6979902e67aac74537c150599ada29b51a003aae604b51ca2af0d515048",
+     "scripts/build_frame_captions.py": "6b343dd00cee1ebd84742716e0c95760e2e7604d54fd6c851ac519c0fdde3183",
+     "scripts/eval4_common.py": "9fa0dced368f4099009b99b5d4922328fe45893fe87038d82f53c920d4304a5f",
+     "scripts/eval4d_selection.py": "d7394f3cc8b9ce6879d225e2c93f6becdb1426074b8c501191f0138b9e9f7ae2",
+     "scripts/eval_dry2wet.py": "4469f21263ba434084ba066280f746b3b4893bc1b75719bc7504bfafe51e3ddd",
+     "scripts/eval_mixjudge.py": "4aec41cff83bb75cac45ff21b6cfc32167009aa5434c41cfb3a26452af59b04a",
+     "scripts/train_structured.py": "752305a581f5080f628d2067c2063a1c16735d48ac9dc15c35325f52b9e24f45"
+    },
+    "source_files_missing": [],
+    "source_git": {
+     "commit": "f65f5966430fd5ee96818013eac528825b010cdc",
+     "dirty_paths": [
+      "?? artifacts/mixjudge_netlify_bundle/audio/",
+      "?? artifacts/release_cleanup/HF_CHECKPOINT_TIERS.md",
+      "?? artifacts/release_cleanup/HF_MODEL_CARD.md",
+      "?? docs/PUBLIC_REPO_REBUILD_PLAN.md",
+      "?? scripts/recover_eval4d_demo_audio.py"
+     ]
+    },
+    "source_repository": "private MixJudge research repository"
+   },
+   "provenance_differs": true,
+   "sha256": "35d8c5e2fae599d37dfd931937d5f67be7babbeb8435f4a0065a0c07b5d2feea"
   }
  },
  "goldens_missing_for_components": [],

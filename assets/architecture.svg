@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" font-family="ui-sans-serif, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">MixJudge architecture</title>
+  <desc id="d">The backing, the vocal, and their blend are each encoded by CLAP's audio tower, marked with a learnable role embedding, and concatenated together with the vocal-minus-backing and blend-minus-backing differences. A fusion network maps the 2560-dimensional concatenation through 2048 and 1024 GELU layers to a normalised 512-dimensional state embedding. A text query naming an issue is encoded by CLAP's text tower, and the judgment is the cosine similarity between the two.</desc>
+
+  <style>
+    .bg   { fill: #ffffff; }
+    .ttl  { font-size: 15px; font-weight: 650; fill: #111827; }
+    .sub  { font-size: 11.5px; fill: #4b5563; }
+    .lab  { font-size: 11.5px; font-weight: 600; fill: #1f2937; }
+    .note { font-size: 10.5px; fill: #6b7280; }
+    .mono { font-size: 10.5px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; fill: #374151; }
+    .monos{ font-size: 9.5px;  font-family: ui-monospace, SFMono-Regular, Menlo, monospace; fill: #6b7280; }
+    .box  { fill: #f9fafb; stroke: #d1d5db; stroke-width: 1.2; }
+    .enc  { fill: #eef2ff; stroke: #6366f1; stroke-width: 1.4; }
+    .fuse { fill: #ecfdf5; stroke: #059669; stroke-width: 1.4; }
+    .txt  { fill: #fff7ed; stroke: #ea580c; stroke-width: 1.4; }
+    .wire { stroke: #9ca3af; stroke-width: 1.3; fill: none; marker-end: url(#a); }
+    .diff { stroke: #059669; stroke-width: 1.3; fill: none; stroke-dasharray: 4 3; marker-end: url(#g); }
+    @media (prefers-color-scheme: dark) {
+      .bg   { fill: #0b0f19; }
+      .ttl  { fill: #f3f4f6; }
+      .sub  { fill: #9ca3af; }
+      .lab  { fill: #e5e7eb; }
+      .note { fill: #9ca3af; }
+      .mono { fill: #d1d5db; }
+      .monos{ fill: #9ca3af; }
+      .box  { fill: #111827; stroke: #374151; }
+      .enc  { fill: #1e1b4b; stroke: #818cf8; }
+      .fuse { fill: #052e2b; stroke: #34d399; }
+      .txt  { fill: #3b1f0b; stroke: #fb923c; }
+      .wire { stroke: #4b5563; }
+    }
+  </style>
+
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#9ca3af"/>
+    </marker>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#059669"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" width="800" height="420"/>
+
+  <text class="ttl" x="24" y="30">MixJudge</text>
+  <text class="sub" x="24" y="49">Does this mix state exhibit the issue named in this text? The answer is one cosine similarity.</text>
+
+  <!-- ── audio inputs ──────────────────────────────────────────────────── -->
+  <g>
+    <rect class="box" x="24" y="76" width="96" height="34" rx="5"/>
+    <text class="mono" x="72" y="98" text-anchor="middle">backing  b</text>
+
+    <rect class="box" x="24" y="124" width="96" height="34" rx="5"/>
+    <text class="mono" x="72" y="146" text-anchor="middle">vocal  v</text>
+
+    <rect class="box" x="24" y="172" width="96" height="34" rx="5"/>
+    <text class="mono" x="72" y="194" text-anchor="middle">blend  m</text>
+  </g>
+  <text class="note" x="24" y="226">mono, 44.1 kHz</text>
+  <text class="note" x="24" y="241">m = b + v, peak-limited</text>
+
+  <!-- ── audio encoder ─────────────────────────────────────────────────── -->
+  <rect class="enc" x="162" y="76" width="104" height="130" rx="6"/>
+  <text class="lab" x="214" y="128" text-anchor="middle">CLAP</text>
+  <text class="lab" x="214" y="144" text-anchor="middle">audio</text>
+  <text class="monos" x="214" y="166" text-anchor="middle">HTSAT-base</text>
+  <path class="wire" d="M 122 93 L 158 93"/>
+  <path class="wire" d="M 122 141 L 158 141"/>
+  <path class="wire" d="M 122 189 L 158 189"/>
+
+  <!-- ── role marking ──────────────────────────────────────────────────── -->
+  <g>
+    <rect class="box" x="300" y="76" width="118" height="34" rx="5"/>
+    <text class="mono" x="359" y="98" text-anchor="middle">h̃_b = h_b + e_b</text>
+    <rect class="box" x="300" y="124" width="118" height="34" rx="5"/>
+    <text class="mono" x="359" y="146" text-anchor="middle">h̃_v = h_v + e_v</text>
+    <rect class="box" x="300" y="172" width="118" height="34" rx="5"/>
+    <text class="mono" x="359" y="194" text-anchor="middle">h̃_m = h_m + e_m</text>
+  </g>
+  <path class="wire" d="M 268 93 L 296 93"/>
+  <path class="wire" d="M 268 141 L 296 141"/>
+  <path class="wire" d="M 268 189 L 296 189"/>
+  <text class="note" x="300" y="226">learnable role embeddings:</text>
+  <text class="note" x="300" y="241">which slot each came from</text>
+
+  <!-- ── difference features ───────────────────────────────────────────── -->
+  <g>
+    <rect class="fuse" x="446" y="252" width="130" height="30" rx="5"/>
+    <text class="mono" x="511" y="272" text-anchor="middle">h̃_v − h̃_b</text>
+    <rect class="fuse" x="446" y="290" width="130" height="30" rx="5"/>
+    <text class="mono" x="511" y="310" text-anchor="middle">h̃_m − h̃_b</text>
+  </g>
+  <path class="diff" d="M 418 141 C 438 141 430 258 442 266"/>
+  <path class="diff" d="M 418 189 C 438 189 430 296 442 304"/>
+  <path class="diff" d="M 418 93 C 452 93 418 250 442 262"/>
+  <path class="diff" d="M 418 100 C 448 110 420 290 442 300"/>
+  <text class="note" x="446" y="338">BOTH differences are against the backing.</text>
+  <text class="note" x="446" y="353">A vocal is not too loud in isolation — only</text>
+  <text class="note" x="446" y="368">relative to what it sits against.</text>
+
+  <!-- ── fusion ────────────────────────────────────────────────────────── -->
+  <rect class="fuse" x="446" y="76" width="130" height="130" rx="6"/>
+  <text class="lab" x="511" y="106" text-anchor="middle">fusion F</text>
+  <text class="monos" x="511" y="128" text-anchor="middle">2560</text>
+  <text class="monos" x="511" y="144" text-anchor="middle">→ 2048 GELU</text>
+  <text class="monos" x="511" y="160" text-anchor="middle">→ 1024 GELU</text>
+  <text class="monos" x="511" y="176" text-anchor="middle">→ 512</text>
+  <text class="monos" x="511" y="194" text-anchor="middle">dropout 0.1</text>
+  <path class="wire" d="M 420 93 L 442 93"/>
+  <path class="wire" d="M 420 141 L 442 141"/>
+  <path class="wire" d="M 420 189 L 442 189"/>
+
+  <!-- ── state embedding ───────────────────────────────────────────────── -->
+  <rect class="fuse" x="612" y="110" width="104" height="44" rx="6"/>
+  <text class="mono" x="664" y="130" text-anchor="middle">z_A</text>
+  <text class="monos" x="664" y="146" text-anchor="middle">512, unit norm</text>
+  <path class="wire" d="M 578 132 L 608 132"/>
+
+  <!-- ── text branch ───────────────────────────────────────────────────── -->
+  <rect class="box" x="24" y="300" width="118" height="34" rx="5"/>
+  <text class="mono" x="83" y="316" text-anchor="middle">query q</text>
+  <text class="monos" x="83" y="329" text-anchor="middle">"sounds muddy"</text>
+
+  <rect class="txt" x="186" y="296" width="104" height="42" rx="6"/>
+  <text class="lab" x="238" y="314" text-anchor="middle">CLAP text</text>
+  <text class="monos" x="238" y="329" text-anchor="middle">RoBERTa</text>
+  <path class="wire" d="M 144 317 L 182 317"/>
+
+  <rect class="txt" x="612" y="212" width="104" height="44" rx="6"/>
+  <text class="mono" x="664" y="232" text-anchor="middle">z_q</text>
+  <text class="monos" x="664" y="248" text-anchor="middle">512, unit norm</text>
+  <path class="wire" d="M 292 310 C 420 310 560 262 608 244"/>
+
+  <!-- ── score ─────────────────────────────────────────────────────────── -->
+  <rect class="box" x="612" y="300" width="164" height="54" rx="6"/>
+  <text class="lab" x="694" y="322" text-anchor="middle">s(A, q) = z_Aᵗ z_q</text>
+  <text class="note" x="694" y="340" text-anchor="middle">cosine similarity</text>
+  <path class="wire" d="M 664 158 C 664 190 600 270 640 296"/>
+  <path class="wire" d="M 664 260 L 664 296"/>
+
+  <!-- ── training scopes ───────────────────────────────────────────────── -->
+  <text class="note" x="24" y="394">What trains:  fusion-only — F, the role embeddings, and SigLIP's scale and bias, with both encoders frozen.</text>
+  <text class="note" x="24" y="409">adapted — additionally the final HTSAT stage, the final two RoBERTa layers, and their projections.</text>
+</svg>
