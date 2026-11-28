@@ -223,7 +223,7 @@
  },
  "coverage": {
   "n_issues": 11,
-  "n_recipe_cases": 111,
+  "n_recipe_cases": 117,
   "n_recipes": 18,
   "recipes_with_accepting_case": [
    "dull_air",
@@ -338,6 +338,7 @@
    "vocal_boxy": "an already-elevated 100-300 Hz zone, which thin_body_deficit refuses to cut",
    "vocal_bright_thin": "almost no low-mid body: the ineligible fixture for muddy_tone and the lacks-energy branch of thin_body_deficit and thin_presence_tilt",
    "vocal_dark": "band-limited, so dull_air has no air to cut and harsh_sibilance finds no sibilant content; also pushes harsh_presence past its headroom gate",
+   "vocal_dynamic": "a 25 dB crest factor, which is what makes over_compressed's limiter actually engage: vocal_full sits near 8 dB, already under even the severe 10 dB ceiling, so the recipe would apply makeup gain only",
    "vocal_flat": "crest factor below 2.0, the gate both compression recipes refuse",
    "vocal_full": "the accepting fixture for most recipes: carries body, presence, air, and sibilant bursts, and peaks at 0.42 so +6 dB stays clean while +10.5 dB clips, which is the boundary too_loud_level and too_loud_level_clipped split on",
    "vocal_mid_body": "a 100-300 Hz zone between thin_body_deficit's two gates, which is the only way to reach that recipe's accepting branch",
@@ -347,7 +348,7 @@
   "redistributable": true,
   "redistribution_basis": "every fixture is synthesized from seeded NumPy; no sample originates from MedleyDB, MoisesDB, or MUSDB18-HQ, all of which are CC BY-NC-SA and whose ShareAlike term constrains redistributing derived audio",
   "sample_rate": 44100,
-  "sha256": "884c9ad03e5e45e571af41113174b0ab2b2aaf842740a1cb3a17e66edca406e0",
+  "sha256": "b8eb26d8e22065c61ded0870f6bf0f81cda6928828bf92cfa83b15d17e57ed7f",
   "signal_sha256": {
    "backing_full": "20eac32af0fa5b9fa2c53b8fb610f9f0e5653dab7f4d7eb8c492f335eb6e616f",
    "backing_incoherent": "d99a1fdcb79c8a9cd65087db39a71c4822ea0b624e6e779633a05bce04f3f675",
@@ -368,6 +369,7 @@
    "vocal_boxy": "480015006212f6c12d88fe1545ccd06cc7831ad5b2d5fc4ebe86999ef5c8e6ce",
    "vocal_bright_thin": "2b5de4fc70a442a09f5016ceb4ce9971bd215be7ce119337bd0f703e617f3576",
    "vocal_dark": "1df8451bd7ec70a653e2fd10a838caf93302562c2928e55eca6f1235b38838eb",
+   "vocal_dynamic": "268995dac5cba07e2fa0f64dfabb2322d2e70f67ec4f6dc616c7a05f8aebefa1",
    "vocal_flat": "987a5252f868a5e00ab433ef1680ec846bfa02affadecac4a5d6b77e6f441d2c",
    "vocal_full": "25e21cb5167527881975a50df423f02664ef2b1813aa570594f9ca8e3536de6a",
    "vocal_mid_body": "8b8275421815f17a57c2a6ee879d8c7cd0a8e8aea4fd2a8bc961f2dc37ca90bf",
@@ -377,34 +379,34 @@
  },
  "goldens": {
   "curriculum": {
-   "bytes": 80537,
+   "bytes": 80649,
    "path": "tests/fixtures/golden/curriculum.json",
-   "sha256": "e9ffc53dba4a5b67bcc2a379eb85c261d3d563fac11979b54b2fcc3d178c4612"
+   "sha256": "c43d7602143a6fed6344569964b90bb1285e540cb71f9254c18fedf282b63664"
   },
   "fusion": {
-   "bytes": 33079,
+   "bytes": 33191,
    "path": "tests/fixtures/golden/fusion.json",
-   "sha256": "f998931303c24f4cff30cfacb3fbae4e8202bbc333ee088dce073d7614540146"
+   "sha256": "75476446ccff596c3e864a02487d27d40328b5379903b2610787a40178cf85e9"
   },
   "grouping": {
-   "bytes": 74765,
+   "bytes": 74877,
    "path": "tests/fixtures/golden/grouping.json",
-   "sha256": "baa33178b6b69bb49f42c30a6eaeffff99f7e185016714e1beeb654d5cb666a2"
+   "sha256": "b8d51cf92e68146b2599e3ce97d2165ad0f48b712169415dadbbe4901f870014"
   },
   "inference": {
-   "bytes": 12667,
+   "bytes": 12779,
    "path": "tests/fixtures/golden/inference.json",
-   "sha256": "4cbedd52408c7eccb55914c374adb51411b1b5957056e6f3e79e5af1e5318409"
+   "sha256": "f954f29354319d49ccf377e59950b16c08a4de378777c1ed29cbd6fdf6e567cc"
   },
   "losses": {
-   "bytes": 295859,
+   "bytes": 295971,
    "path": "tests/fixtures/golden/losses.json",
-   "sha256": "a492b73db1faa68cc8dc64778132ad8308b9b2b6b5e17fce9a8f680b635d1bdf"
+   "sha256": "89834a1f28af96fed3ba1220bd024e69fb98fc0604cf486af3818bac4e4a39cb"
   },
   "recipes": {
-   "bytes": 126968,
+   "bytes": 133403,
    "path": "tests/fixtures/golden/recipes.json",
-   "sha256": "4987661246249658429978a376b106416bdb46d99cc9d40c253b0d1d820c8a4c"
+   "sha256": "16c997b22d17d474851408c130dce960e6a688f9af9607fdf520c3c065727aec"
   }
  },
  "goldens_missing_for_components": [],
@@ -465,6 +467,8 @@
    "commit": "f65f5966430fd5ee96818013eac528825b010cdc",
    "dirty_paths": [
     "?? artifacts/mixjudge_netlify_bundle/audio/",
+    "?? artifacts/release_cleanup/HF_CHECKPOINT_TIERS.md",
+    "?? artifacts/release_cleanup/HF_MODEL_CARD.md",
     "?? docs/PUBLIC_REPO_REBUILD_PLAN.md",
     "?? scripts/recover_eval4d_demo_audio.py"
    ]

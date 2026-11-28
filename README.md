@@ -164,12 +164,15 @@ Verify before use — the loader checks the hash and refuses a mismatch:
 python -m mixjudge.model.checkpoint --verify <path-to-checkpoint>
 ```
 
-> **Access.** At the time of writing this repository, the checkpoint archive is
-> private. The weights were trained on MoisesDB and MUSDB18-HQ and evaluated on
-> MedleyDB, all of which are non-commercial with ShareAlike, and ShareAlike is
-> what constrains redistributing a derived model. If the link 404s, the
-> visibility question is still open — open an issue or contact the authors. The
-> hashes above let you verify a copy obtained any other way.
+The archive also carries a post-paper `b3_lora_joint_r8` checkpoint. It is a
+LoRA variant, not a row in the paper's Table 1 — do not compare it against the
+table as though it were.
+
+> **Licence.** The archive is published under "other" terms rather than a named
+> licence, because the weights were trained on MoisesDB and MUSDB18-HQ and
+> evaluated on MedleyDB, all of which are non-commercial with ShareAlike. Treat
+> the checkpoints as non-commercial and ShareAlike-encumbered, and read
+> [`NOTICE`](NOTICE) before redistributing anything derived from them.
 
 ## Datasets
 

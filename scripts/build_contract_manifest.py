@@ -432,6 +432,10 @@ FIXTURE_RATIONALE = {
     "vocal_peaky_3k":
         "an extreme 2.5-3 kHz resonance, which thin_presence_tilt's "
         "pre-condition rejects",
+    "vocal_dynamic":
+        "a 25 dB crest factor, which is what makes over_compressed's limiter "
+        "actually engage: vocal_full sits near 8 dB, already under even the "
+        "severe 10 dB ceiling, so the recipe would apply makeup gain only",
     "vocal_flat":
         "crest factor below 2.0, the gate both compression recipes refuse",
     "vocal_reverberant":

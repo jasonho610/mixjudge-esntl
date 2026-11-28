@@ -202,6 +202,45 @@ def vocal_flat() -> np.ndarray:
     return _norm(out, 0.40)
 
 
+def vocal_dynamic() -> np.ndarray:
+    """Vocal with a wide crest factor: soft phrases and hard transients.
+
+    The eligible fixture for `over_compressed`, whose compressor solves to a
+    peak-to-RMS ceiling of 16/13/10 dB. `vocal_full` sits at about 8 dB crest,
+    already under even the severe ceiling, so the limiter returns early there
+    and the recipe applies makeup gain only. This fixture exceeds all three
+    ceilings, so the compression actually engages at every severity.
+    """
+    rng = np.random.default_rng(17)
+    t = _t()
+    body = _harmonics(196.0, [1.0, 0.55, 0.32, 0.20, 0.13, 0.09])
+    presence = 0.18 * _bandnoise(rng, 1800, 5200)
+    voiced = body + presence
+
+    # Phrases at widely different levels, so the quiet ones sit far below the
+    # peaks instead of being gated to the same loudness.
+    env = np.zeros(N, dtype=np.float64)
+    for i, (start_s, dur_s, level) in enumerate([
+            (0.05, 0.55, 0.22), (0.80, 0.50, 1.00), (1.55, 0.60, 0.16),
+            (2.35, 0.45, 0.85), (3.05, 0.65, 0.30)]):
+        a, b = int(start_s * SR), int(min(N, (start_s + dur_s) * SR))
+        if a >= b:
+            continue
+        env[a:b] = level * np.hanning(b - a)
+
+    # Short consonant transients, which is where the peaks come from.
+    spikes = np.zeros(N, dtype=np.float64)
+    click = _bandnoise(rng, 1500, 12000)
+    for start_s in (0.07, 0.82, 1.57, 2.37, 3.07):
+        a = int(start_s * SR)
+        b = min(N, a + int(0.012 * SR))
+        if a >= b:
+            continue
+        spikes[a:b] += 2.2 * click[a:b] * np.hanning(b - a)
+
+    return _norm(voiced * env + spikes, 0.40)
+
+
 def vocal_reverberant() -> np.ndarray:
     """`vocal_full` with a synthetic exponential tail added.
 
@@ -431,6 +470,7 @@ GENERATORS = {
     "vocal_bright_thin": vocal_bright_thin,
     "vocal_mid_body": vocal_mid_body,
     "vocal_peaky_3k": vocal_peaky_3k,
+    "vocal_dynamic": vocal_dynamic,
     "vocal_flat": vocal_flat,
     "vocal_reverberant": vocal_reverberant,
     "backing_full": backing_full,

@@ -3421,6 +3421,8 @@
    "commit": "f65f5966430fd5ee96818013eac528825b010cdc",
    "dirty_paths": [
     "?? artifacts/mixjudge_netlify_bundle/audio/",
+    "?? artifacts/release_cleanup/HF_CHECKPOINT_TIERS.md",
+    "?? artifacts/release_cleanup/HF_MODEL_CARD.md",
     "?? docs/PUBLIC_REPO_REBUILD_PLAN.md",
     "?? scripts/recover_eval4d_demo_audio.py"
    ]

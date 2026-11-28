@@ -2406,6 +2406,102 @@
     "bed_sha256": "20eac32af0fa5b9fa2c53b8fb610f9f0e5653dab7f4d7eb8c492f335eb6e616f",
     "case": "eligible",
     "dimension": "over_compressed",
+    "fig_sha256": "3f9161b60a2e5b11f9191cb2fe2e0c457ea8b722e6ec9fb5c6331cd8b1cbe42b",
+    "kwargs": {
+     "seed": 0
+    },
+    "measurements": {
+     "bed_lufs": -25.007944987677643,
+     "bed_rms_db": -23.816642351456274,
+     "contribution_db": 0.4815112158723984,
+     "fig_air_db": -49.980882759499025,
+     "fig_body_db": -35.22004801577381,
+     "fig_clip_fraction": 0.0,
+     "fig_crest_db": 16.00000312477871,
+     "fig_low_mid_db": -33.955562927956805,
+     "fig_lufs": -32.60111899140394,
+     "fig_peak": 0.13915793597698212,
+     "fig_presence_db": -48.50962802019309,
+     "fig_rms_db": -33.129843553456666,
+     "fig_tail_db": -11.197498346269377
+    },
+    "n_samples_bed": 176400,
+    "n_samples_fig": 176400,
+    "ok": true,
+    "reason": "",
+    "recipe": "over_compressed",
+    "severity": "mild",
+    "vocal": "vocal_dynamic"
+   },
+   {
+    "backing": "backing_full",
+    "bed_sha256": "20eac32af0fa5b9fa2c53b8fb610f9f0e5653dab7f4d7eb8c492f335eb6e616f",
+    "case": "eligible",
+    "dimension": "over_compressed",
+    "fig_sha256": "057c59154d551cccdabb6abc069adfb928f10028df6d62f8e0e735afe87d8670",
+    "kwargs": {
+     "seed": 0
+    },
+    "measurements": {
+     "bed_lufs": -25.007944987677643,
+     "bed_rms_db": -23.816642351456274,
+     "contribution_db": 0.5161037605804317,
+     "fig_air_db": -52.06123461976499,
+     "fig_body_db": -34.59169790601956,
+     "fig_clip_fraction": 0.0,
+     "fig_crest_db": 13.00000136443616,
+     "fig_low_mid_db": -33.425589631866266,
+     "fig_lufs": -32.60111866327225,
+     "fig_peak": 0.10218031704425812,
+     "fig_presence_db": -49.84428178619952,
+     "fig_rms_db": -32.81265644696161,
+     "fig_tail_db": -11.26625310083523
+    },
+    "n_samples_bed": 176400,
+    "n_samples_fig": 176400,
+    "ok": true,
+    "reason": "",
+    "recipe": "over_compressed",
+    "severity": "medium",
+    "vocal": "vocal_dynamic"
+   },
+   {
+    "backing": "backing_full",
+    "bed_sha256": "20eac32af0fa5b9fa2c53b8fb610f9f0e5653dab7f4d7eb8c492f335eb6e616f",
+    "case": "eligible",
+    "dimension": "over_compressed",
+    "fig_sha256": "faa43175f0acf74b0017eb07630e973898a2b891eec327f231059f2e07196015",
+    "kwargs": {
+     "seed": 0
+    },
+    "measurements": {
+     "bed_lufs": -25.007944987677643,
+     "bed_rms_db": -23.816642351456274,
+     "contribution_db": 0.5451994476372164,
+     "fig_air_db": -54.31681387072362,
+     "fig_body_db": -33.93126768277474,
+     "fig_clip_fraction": 0.0,
+     "fig_crest_db": 10.000000044384652,
+     "fig_low_mid_db": -33.02923046538321,
+     "fig_lufs": -32.60111917295533,
+     "fig_peak": 0.0745454877614975,
+     "fig_presence_db": -50.992912660327924,
+     "fig_rms_db": -32.55157282960773,
+     "fig_tail_db": -8.845016359817413
+    },
+    "n_samples_bed": 176400,
+    "n_samples_fig": 176400,
+    "ok": true,
+    "reason": "",
+    "recipe": "over_compressed",
+    "severity": "severe",
+    "vocal": "vocal_dynamic"
+   },
+   {
+    "backing": "backing_full",
+    "bed_sha256": "20eac32af0fa5b9fa2c53b8fb610f9f0e5653dab7f4d7eb8c492f335eb6e616f",
+    "case": "low_crest",
+    "dimension": "over_compressed",
     "fig_sha256": "222b070021a6bd372a6f85678e12e6658b0e36f7b2715d179f50c30b86b3c122",
     "kwargs": {
      "seed": 0
@@ -2436,7 +2532,7 @@
    {
     "backing": "backing_full",
     "bed_sha256": "20eac32af0fa5b9fa2c53b8fb610f9f0e5653dab7f4d7eb8c492f335eb6e616f",
-    "case": "eligible",
+    "case": "low_crest",
     "dimension": "over_compressed",
     "fig_sha256": "222b070021a6bd372a6f85678e12e6658b0e36f7b2715d179f50c30b86b3c122",
     "kwargs": {
@@ -2468,7 +2564,7 @@
    {
     "backing": "backing_full",
     "bed_sha256": "20eac32af0fa5b9fa2c53b8fb610f9f0e5653dab7f4d7eb8c492f335eb6e616f",
-    "case": "eligible",
+    "case": "low_crest",
     "dimension": "over_compressed",
     "fig_sha256": "222b070021a6bd372a6f85678e12e6658b0e36f7b2715d179f50c30b86b3c122",
     "kwargs": {
@@ -2597,6 +2693,102 @@
     "backing": "backing_full",
     "bed_sha256": "20eac32af0fa5b9fa2c53b8fb610f9f0e5653dab7f4d7eb8c492f335eb6e616f",
     "case": "eligible",
+    "dimension": "over_compressed",
+    "fig_sha256": "7e5d5906f26648eee23da5e9d0ca20824ba300e36b164c0387a15128c341163b",
+    "kwargs": {
+     "seed": 0
+    },
+    "measurements": {
+     "bed_lufs": -25.007944987677643,
+     "bed_rms_db": -23.816642351456274,
+     "contribution_db": 0.43436498742416774,
+     "fig_air_db": -49.84406801129065,
+     "fig_body_db": -35.55022135859205,
+     "fig_clip_fraction": 0.0,
+     "fig_crest_db": 22.99144721504739,
+     "fig_low_mid_db": -34.48384533400402,
+     "fig_lufs": -33.51359217633451,
+     "fig_peak": 0.2947680652141571,
+     "fig_presence_db": -48.35125644565263,
+     "fig_rms_db": -33.60183859823556,
+     "fig_tail_db": -8.916099949180861
+    },
+    "n_samples_bed": 176400,
+    "n_samples_fig": 176400,
+    "ok": true,
+    "reason": "",
+    "recipe": "over_compressed_parallel",
+    "severity": "mild",
+    "vocal": "vocal_dynamic"
+   },
+   {
+    "backing": "backing_full",
+    "bed_sha256": "20eac32af0fa5b9fa2c53b8fb610f9f0e5653dab7f4d7eb8c492f335eb6e616f",
+    "case": "eligible",
+    "dimension": "over_compressed",
+    "fig_sha256": "724e17eb62c0a281f604b063922fdba5bd3388d16085438af2f6633a10c1a7e6",
+    "kwargs": {
+     "seed": 0
+    },
+    "measurements": {
+     "bed_lufs": -25.007944987677643,
+     "bed_rms_db": -23.816642351456274,
+     "contribution_db": 0.44691287992387885,
+     "fig_air_db": -51.06986983032542,
+     "fig_body_db": -35.16428886728938,
+     "fig_clip_fraction": 0.0,
+     "fig_crest_db": 21.152221881210842,
+     "fig_low_mid_db": -34.18746006851697,
+     "fig_lufs": -33.53744280363735,
+     "fig_peak": 0.2421521097421646,
+     "fig_presence_db": -49.31333142020404,
+     "fig_rms_db": -33.47045673770678,
+     "fig_tail_db": -8.105004033833934
+    },
+    "n_samples_bed": 176400,
+    "n_samples_fig": 176400,
+    "ok": true,
+    "reason": "",
+    "recipe": "over_compressed_parallel",
+    "severity": "medium",
+    "vocal": "vocal_dynamic"
+   },
+   {
+    "backing": "backing_full",
+    "bed_sha256": "20eac32af0fa5b9fa2c53b8fb610f9f0e5653dab7f4d7eb8c492f335eb6e616f",
+    "case": "eligible",
+    "dimension": "over_compressed",
+    "fig_sha256": "5be91f5f8476d3946b9ffb8daf20317876b19a41715bde067926fb1a6ac9f66d",
+    "kwargs": {
+     "seed": 0
+    },
+    "measurements": {
+     "bed_lufs": -25.007944987677643,
+     "bed_rms_db": -23.816642351456274,
+     "contribution_db": 0.47148553402532656,
+     "fig_air_db": -52.45982053538708,
+     "fig_body_db": -34.706765508992724,
+     "fig_clip_fraction": 0.0,
+     "fig_crest_db": 18.7780323392346,
+     "fig_low_mid_db": -33.80619550130675,
+     "fig_lufs": -33.43030775219888,
+     "fig_peak": 0.18953615427017212,
+     "fig_presence_db": -50.26833453624398,
+     "fig_rms_db": -33.22419105026229,
+     "fig_tail_db": -7.425175290808274
+    },
+    "n_samples_bed": 176400,
+    "n_samples_fig": 176400,
+    "ok": true,
+    "reason": "",
+    "recipe": "over_compressed_parallel",
+    "severity": "severe",
+    "vocal": "vocal_dynamic"
+   },
+   {
+    "backing": "backing_full",
+    "bed_sha256": "20eac32af0fa5b9fa2c53b8fb610f9f0e5653dab7f4d7eb8c492f335eb6e616f",
+    "case": "low_crest",
     "dimension": "over_compressed",
     "fig_sha256": "4cef182c41cc606010b66c585a9e8f93cdaa97b31f8caeea60b449d098c23b6a",
     "kwargs": {
@@ -2628,7 +2820,7 @@
    {
     "backing": "backing_full",
     "bed_sha256": "20eac32af0fa5b9fa2c53b8fb610f9f0e5653dab7f4d7eb8c492f335eb6e616f",
-    "case": "eligible",
+    "case": "low_crest",
     "dimension": "over_compressed",
     "fig_sha256": "016ad2ca98bd5ecc3972c6897f0bc4c5a78e9fe519d210376742d971965ead83",
     "kwargs": {
@@ -2660,7 +2852,7 @@
    {
     "backing": "backing_full",
     "bed_sha256": "20eac32af0fa5b9fa2c53b8fb610f9f0e5653dab7f4d7eb8c492f335eb6e616f",
-    "case": "eligible",
+    "case": "low_crest",
     "dimension": "over_compressed",
     "fig_sha256": "38043a84e4933a4239a59855ffbefc39697bcd372167640064879839a70a6b94",
     "kwargs": {
@@ -3587,6 +3779,7 @@
    "vocal_boxy": "480015006212f6c12d88fe1545ccd06cc7831ad5b2d5fc4ebe86999ef5c8e6ce",
    "vocal_bright_thin": "2b5de4fc70a442a09f5016ceb4ce9971bd215be7ce119337bd0f703e617f3576",
    "vocal_dark": "1df8451bd7ec70a653e2fd10a838caf93302562c2928e55eca6f1235b38838eb",
+   "vocal_dynamic": "268995dac5cba07e2fa0f64dfabb2322d2e70f67ec4f6dc616c7a05f8aebefa1",
    "vocal_flat": "987a5252f868a5e00ab433ef1680ec846bfa02affadecac4a5d6b77e6f441d2c",
    "vocal_full": "25e21cb5167527881975a50df423f02664ef2b1813aa570594f9ca8e3536de6a",
    "vocal_mid_body": "8b8275421815f17a57c2a6ee879d8c7cd0a8e8aea4fd2a8bc961f2dc37ca90bf",
@@ -3698,6 +3891,8 @@
    "commit": "f65f5966430fd5ee96818013eac528825b010cdc",
    "dirty_paths": [
     "?? artifacts/mixjudge_netlify_bundle/audio/",
+    "?? artifacts/release_cleanup/HF_CHECKPOINT_TIERS.md",
+    "?? artifacts/release_cleanup/HF_MODEL_CARD.md",
     "?? docs/PUBLIC_REPO_REBUILD_PLAN.md",
     "?? scripts/recover_eval4d_demo_audio.py"
    ]
