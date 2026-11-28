@@ -1,0 +1,214 @@
+{
+ "checkpoints": {
+  "files": {
+   "d53f2f4d916c0d87__sweep_c4_a6_full_best.pt": {
+    "arm": "siglip_rank_full",
+    "bytes": 31481493,
+    "role": "fusion-only \u2014 both CLAP encoders frozen",
+    "sha256": "d53f2f4d916c0d87fc863d2953c5690e75efaec00c15a16354eeb2e6c75e873a"
+   },
+   "e644dd4d6ce71d56__b2_joint_stage3_text2_best.pt": {
+    "arm": "b2_joint_stage3_text2",
+    "bytes": 194834225,
+    "role": "adapted \u2014 the paper's main result",
+    "sha256": "e644dd4d6ce71d56e0dcf4649de14991a5567d0603c4777fe47b6f66af20f68f"
+   },
+   "fae3e9c087f2909c__music_audioset_epoch_15_esc_90.14.pt": {
+    "arm": null,
+    "bytes": 2352471003,
+    "role": "the frozen CLAP backbone both arms are built on",
+    "sha256": "fae3e9c087f2909c28a09dc31c8dfcdacbc42ba44c70e972b58c1bd1caf6dedd"
+   }
+  },
+  "hashes_are": "recorded from the research repository's archive verification record, not computed here \u2014 the weights are not in this repository",
+  "hosted_at": "https://huggingface.co/Jasonho610/mixjudge-checkpoints",
+  "licence": "published under 'other' terms; the weights derive from MoisesDB, MUSDB18-HQ and MedleyDB, which are non-commercial with ShareAlike. See NOTICE.",
+  "verify_with": "python -m mixjudge.model.checkpoint --verify PATH"
+ },
+ "demo": "https://mixjudge.netlify.app/demo",
+ "demo_audio": {
+  "files": [],
+  "why_none": "The research repository's demo audio is derived from MedleyDB, which is CC BY-NC-SA; ShareAlike constrains redistributing derived audio. Every fixture here is synthesized from seeded NumPy instead, so the suite needs no corpus and this release redistributes nothing licensed. Listening demos are at https://mixjudge.netlify.app/demo ."
+ },
+ "equivalence": {
+  "captions": "exact",
+  "fusion": "within 1e-6",
+  "grouping_and_targets": "exact",
+  "losses": "within 1e-6",
+  "menu_selection": "same candidate chosen under both policies",
+  "recipes": "bit-exact (SHA-256) under numpy 2.4.6 / scipy 1.17.1 / pedalboard 0.9.23; accept/reject decisions, reason strings and acoustic measurements under any versions",
+  "trained_model_similarities": "within 4.5e-07 against the released adapted checkpoint"
+ },
+ "git": {
+  "branch": "main",
+  "commit": "df0c15a679ed61ba0c68baeafaaef91eb9145eeb",
+  "dirty_paths": [
+   "?? RELEASE_MANIFEST.json",
+   "?? docs/rebuild_reports/phase_9.md",
+   "?? scripts/build_release_manifest.py"
+  ],
+  "n_tracked_files": 97
+ },
+ "golden_provenance": {
+  "environment": {
+   "numpy": "2.4.6",
+   "pedalboard": "0.9.23",
+   "platform": "macOS-14.2-arm64-arm-64bit-Mach-O",
+   "python": "3.13.14",
+   "scipy": "1.17.1",
+   "torch": "2.12.1"
+  },
+  "generated_from": "source research implementation",
+  "source_file_sha256": {
+   "mixstate/data/captions.py": "9cf2d18b483c27f299bdcc4ba6f2d42e056e8825d1b6c69b13c14f798115be2e",
+   "mixstate/data/eval_templates.py": "835de3fa13e4e1f148835f9124ebe3763371d0dc75d98288595183e41204b852",
+   "mixstate/data/frames.py": "ebed999c1dfeb2799f258b25c9af347923329dc1c54a99d9f89d657401963e4e",
+   "mixstate/dsp/__init__.py": "559f84fac506d3b124e53a7f8c5615f011973f8d0749ae45e295fe7b0b33e47e",
+   "mixstate/dsp/dull.py": "5b703285777d6385811153be4d82c10447bc35a4ed16dc188b3ed74825f18e4e",
+   "mixstate/dsp/eq.py": "755b67aad4fc196f6b62fd85f4a231ec62a2ed1cd2cefe4c1f42cb7ecc06e244",
+   "mixstate/dsp/harsh.py": "54f3f77afced91c4f9072a6274151125899f03586cb6026f7f24d2d0a54f266d",
+   "mixstate/dsp/masking.py": "e0f6343002702366ab5b8bda4c0085101b7a21ca345150c11efe27217c402a2c",
+   "mixstate/dsp/muddy.py": "ac48c30e0bb4bbf310d84241951f9b4c72d69f669932f9fa02285c1e3fae330c",
+   "mixstate/dsp/over_compressed.py": "f2820cb456e489393a6213911bb62ba8309719d4d459e97305441ac3714327e2",
+   "mixstate/dsp/thin.py": "365496266748068707c44085173ab0e158bae74a8eab4902bd7f9199384fe97c",
+   "mixstate/dsp/too_dry.py": "7e99a18c4c41f3893891611c2727fd492af9c8fcc9db0f701cf6ab9887a0ab20",
+   "mixstate/dsp/too_loud.py": "ca22f0cb35ea92a2054d1edb2cde8ccd25361ded4db659eaea389ba48086ee23",
+   "mixstate/dsp/too_quiet.py": "1b634da0dc23685839cbe1a536aa51fa4c6c3160cea0ae7c0b438af5c66771c4",
+   "mixstate/dsp/too_wet.py": "72b3de588cd208113b9a2de8670dd09d25759ff6374aa735cc6670808086b6e0",
+   "mixstate/dsp/under_compressed.py": "56dec720181138200a30cd777fb613314660ba2dd6c6d8ee91607391aeb3a01e",
+   "mixstate/dsp/utils.py": "750c7368f4d42032c8d211d512bc914938058cb17a0c27753b7436c64b38740e",
+   "mixstate/models/backbone.py": "53f0279f2b1ba2fca8aebd71052e73eefafbb6d699e8157ac36c0f72a0f45f82",
+   "mixstate/models/fusion.py": "32c0b6979902e67aac74537c150599ada29b51a003aae604b51ca2af0d515048",
+   "scripts/build_frame_captions.py": "6b343dd00cee1ebd84742716e0c95760e2e7604d54fd6c851ac519c0fdde3183",
+   "scripts/eval4_common.py": "9fa0dced368f4099009b99b5d4922328fe45893fe87038d82f53c920d4304a5f",
+   "scripts/eval4d_selection.py": "d7394f3cc8b9ce6879d225e2c93f6becdb1426074b8c501191f0138b9e9f7ae2",
+   "scripts/eval_dry2wet.py": "4469f21263ba434084ba066280f746b3b4893bc1b75719bc7504bfafe51e3ddd",
+   "scripts/eval_mixjudge.py": "4aec41cff83bb75cac45ff21b6cfc32167009aa5434c41cfb3a26452af59b04a",
+   "scripts/train_structured.py": "752305a581f5080f628d2067c2063a1c16735d48ac9dc15c35325f52b9e24f45"
+  },
+  "source_files_missing": [],
+  "source_git": {
+   "commit": "f65f5966430fd5ee96818013eac528825b010cdc",
+   "dirty_paths": [
+    "?? artifacts/mixjudge_netlify_bundle/audio/",
+    "?? artifacts/release_cleanup/HF_CHECKPOINT_TIERS.md",
+    "?? artifacts/release_cleanup/HF_MODEL_CARD.md",
+    "?? docs/PUBLIC_REPO_REBUILD_PLAN.md",
+    "?? scripts/recover_eval4d_demo_audio.py"
+   ]
+  },
+  "source_repository": "private MixJudge research repository"
+ },
+ "headline_result_sources": {
+  "note": "Keys are not the paper's symbols. Mean evidence is `mean_margin` and maximum evidence is `margin`; the `mean` and `maxfault` keys are different policies the paper does not report.",
+  "table_1_main_systems": "artifacts/core_eval/aggregates.json",
+  "table_2_infonce_row": "artifacts/core_eval_extensions/b2_infonce_objective_control_v1/core_eval_output/aggregates.json",
+  "table_2_objective_rows": "artifacts/core_eval_extensions/final_b2_language_v1/core_eval_output/aggregates.json"
+ },
+ "n_tracked_files_hashed": 21,
+ "paper": "https://arxiv.org/abs/2610.30783",
+ "presentation": "https://mixjudge.netlify.app/",
+ "repository": "https://github.com/jasonho610/mixjudge-esntl",
+ "schema": "mixjudge/release_manifest/1",
+ "tracked_files": {
+  "configs": {
+   "configs/curriculum.yaml": {
+    "bytes": 12939,
+    "sha256": "e6a339d2402079a92361ef4c1632f0d589a830439b777d43b6ba1c00e137c3d2"
+   },
+   "mixjudge/curriculum/curriculum.yaml": {
+    "bytes": 12939,
+    "sha256": "e6a339d2402079a92361ef4c1632f0d589a830439b777d43b6ba1c00e137c3d2"
+   }
+  },
+  "contract": {
+   "tests/fixtures/contract_manifest.json": {
+    "bytes": 37456,
+    "sha256": "197391e49e14b2d1c91dfad02b30d3b1278d1347f1a48a47da98b2cd8079c357"
+   }
+  },
+  "figures": {
+   "assets/architecture.svg": {
+    "bytes": 9701,
+    "sha256": "7e56372638f7b9b06b582fa5a15a0b64c77f7f5a6c161e65d434a9f5a3cd6fca"
+   },
+   "assets/batch_construction.svg": {
+    "bytes": 9284,
+    "sha256": "f34e287b1c09e8d0df0a8f9ecb8e93e3965a42320e7d930161cf275e1cd011cb"
+   }
+  },
+  "fixture_generator": {
+   "tests/fixtures/signals.py": {
+    "bytes": 20346,
+    "sha256": "b8eb26d8e22065c61ded0870f6bf0f81cda6928828bf92cfa83b15d17e57ed7f"
+   }
+  },
+  "golden_fixtures": {
+   "tests/fixtures/golden/curriculum.json": {
+    "bytes": 80649,
+    "sha256": "c43d7602143a6fed6344569964b90bb1285e540cb71f9254c18fedf282b63664"
+   },
+   "tests/fixtures/golden/fusion.json": {
+    "bytes": 33191,
+    "sha256": "75476446ccff596c3e864a02487d27d40328b5379903b2610787a40178cf85e9"
+   },
+   "tests/fixtures/golden/grouping.json": {
+    "bytes": 74877,
+    "sha256": "b8d51cf92e68146b2599e3ce97d2165ad0f48b712169415dadbbe4901f870014"
+   },
+   "tests/fixtures/golden/inference.json": {
+    "bytes": 12779,
+    "sha256": "f954f29354319d49ccf377e59950b16c08a4de378777c1ed29cbd6fdf6e567cc"
+   },
+   "tests/fixtures/golden/losses.json": {
+    "bytes": 295971,
+    "sha256": "89834a1f28af96fed3ba1220bd024e69fb98fc0604cf486af3818bac4e4a39cb"
+   },
+   "tests/fixtures/golden/model.json": {
+    "bytes": 27248,
+    "sha256": "00f6aec76c5428025474d3fca6172af45667475217bb4d1f99f85152d691dd79"
+   },
+   "tests/fixtures/golden/recipes.json": {
+    "bytes": 133403,
+    "sha256": "16c997b22d17d474851408c130dce960e6a688f9af9607fdf520c3c065727aec"
+   },
+   "tests/fixtures/golden/selection.json": {
+    "bytes": 23186,
+    "sha256": "35d8c5e2fae599d37dfd931937d5f67be7babbeb8435f4a0065a0c07b5d2feea"
+   }
+  },
+  "legal": {
+   "CITATION.cff": {
+    "bytes": 1615,
+    "sha256": "95789f1bde3fc4da6220b8ae4cb51146c1003ad0a35976a462dc2a6dd2d8fd34"
+   },
+   "LICENSE": {
+    "bytes": 1333,
+    "sha256": "f55f6fbcbbf239b3586a5518416e8b4a647524984a9852fc3cae87e10fa3f605"
+   },
+   "NOTICE": {
+    "bytes": 4654,
+    "sha256": "2ca80d2413e2d27a199d17d7bba78712b58cc1d1067c7bce394f6fa05aa42600"
+   }
+  },
+  "split_manifests": {
+   "data_manifests/eval_clips_frozen_songs.json": {
+    "bytes": 1042,
+    "sha256": "24a3a64619d42b5cb883dc7a392b1c6b37ccc6af8009de704ca07127a146b63c"
+   },
+   "data_manifests/medley_test_nonclassical.json": {
+    "bytes": 1001,
+    "sha256": "5c46129be3e7622f6398586e75a4f2348895309f739af6ca12643bd2bc7ab87c"
+   },
+   "data_manifests/moises_train_239.json": {
+    "bytes": 10070,
+    "sha256": "346e34314cba10409c0cc49558a8a847b6e85609c9e07d4810033cd2bc9565ea"
+   },
+   "data_manifests/musdb_train_135.json": {
+    "bytes": 6562,
+    "sha256": "9d184e25d90481516dfee9117ccfbd3efbffcfc8ada7676dd473ffc6d861970e"
+   }
+  }
+ },
+ "version": "0.1.0"
+}
